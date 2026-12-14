@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "$EXTRACTED_RELEASE/revision_replay.py", line 137, in <module>
+    with threadpool_limits(limits=2):main(a.root,a.out)
+                                     ~~~~^^^^^^^^^^^^^^
+  File "$EXTRACTED_RELEASE/revision_replay.py", line 12, in main
+    out.mkdir(parents=True,exist_ok=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 724, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '$RUNS/revision/replay'

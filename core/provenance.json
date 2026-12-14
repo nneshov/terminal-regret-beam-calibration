@@ -1,0 +1,653 @@
+{
+  "origin": "Supplied sensors_research_source_20261127 research snapshot",
+  "source_package_manifest_sha256": "d5d6a19790c7a445b0f4a84eea95eb0b3fc68ea576932f7c7da82ca92fe423c2",
+  "original_evidence_modified": false,
+  "records": [
+    {
+      "source": "research/encore6g_sensors_stage2/benchmark/primitives.py",
+      "source_sha256": "ff968457315cc81379d36c6d28ceb4b6ebe703338844f36f3827ae3f974c1566",
+      "release": "vienna/benchmark/primitives.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "924f1c0fefdca5d70e5db640f9d1fbabecd65ed7a17e21f043ff93f5c77f84ec",
+      "release_sha256": "8bb4947a938fea959a99149e21eb1545a97cba03e578aff303bb039799493889"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/calibration.py",
+      "source_sha256": "a0bbca946ff7d3f7e3a3c840fbbef04ddd714078dfd4c9c15a3d2950de5cab4d",
+      "release": "vienna/calibration.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "92d859b91a691be777ecfcd8770fb6f31a4f673535263921698cfae743b584a0",
+      "release_sha256": "eb1d095c172a66c3bb6b0884a908fec97fcb3a0e2a2ed64649dc793e863b97c2"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/mixture_model.py",
+      "source_sha256": "c35a9fb530c6b384a3a7bd914bc8529fcbb260ff4c0961bf02f51680f01a04e9",
+      "release": "vienna/mixture_model.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "9dd5fecf8bf7f29cb5a9a9f6ce5bb935002eda421b8ef5e3fb5894c4b6a69e27",
+      "release_sha256": "46b8c042560eed81431137b56d906cea1c4ff5b404e87f7d66aea01b1c88e972"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/learned_baseline.py",
+      "source_sha256": "15a203b00b31c6b3e245a928929ecad68525ed04a3648fa47b066be8201860c1",
+      "release": "vienna/learned_baseline.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "a195a6d5376e679c71beeb7cea30fc60dc7402a8d7d2e594106df07b4741ce95",
+      "release_sha256": "f815fbea0d50fe9b6a092d990a8d8c5a024ef90e86bf3dc2cd953905e1b04321"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/batch_baseline.py",
+      "source_sha256": "52a313dac44ba566eb2b64217c4bf3a4b5e9a9226aebc787c48016c0c17a72db",
+      "release": "vienna/batch_baseline.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "11e095ec6855ee79ef989c48401e48e998084ea7c4c8a7b850babe9715eb4266",
+      "release_sha256": "7feb29f6dc9bcacd80e43afc0ed3a7527766fa16b740e567fc54b5e10c2c57da"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/online_policy.py",
+      "source_sha256": "64e9f5a8559267a466f144c7ac82fe12be81741a500d5e881a77daa1e7e8523b",
+      "release": "vienna/online_policy.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "74232a29a1c38b8007ac84d2e008f099f94481ee920cbf2a65deba46d7c1b426",
+      "release_sha256": "151d28858cea3b542c50d33a13ecb9fc6845eb4110e8f3fd51664e7c89602b73"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/generalized_replay.py",
+      "source_sha256": "217693a1738a38348678dcd810f02dc128d87dac4c3f2711f101b6edca28ee97",
+      "release": "deepsense/generalized_replay.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "b3206155541683d24e0a0850a34f46009cef59eb1797e6c1f63420089b9358d1",
+      "release_sha256": "9a328f4e6009c5542b64f2bf9220f90ebe267a2f6a58f336c404f3a8a888210e"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/general_mixture.py",
+      "source_sha256": "9bef1f7018cd20dce0121cc043407d008ea5151c5c7d0a38ed4321981efd3339",
+      "release": "deepsense/general_mixture.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "7c221a610f6f3d08cafc441cc36884c1352b701efb4e35b7b5fcc36084ab07e5",
+      "release_sha256": "dbf9819e65510e748fc6322f59b5ed5e390b2721ddebc10e6470dc0fdc7306c3"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/external_comparators.py",
+      "source_sha256": "c31d820042604eb9f5102fda3f66569be10bd92497792434991af4bb3c3d32ef",
+      "release": "deepsense/external_comparators.py",
+      "change": "Remove comments and docstrings, reformat with ast.unparse; executable AST unchanged",
+      "executable_ast_sha256": "95c4aa5d01308084c8d69c9e5cf8fd0f8eae40644e3e010bb3e2c20b48feab72",
+      "release_sha256": "bfc35850cd89f58314b0529096977de1bbd6135e155738be48815f4137d314f5"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/booster_A.joblib",
+      "source_sha256": "117db8b2e96cdeced2ed1326f1acdde760f94f798deb7d694ebf3930d8a5efd2",
+      "release": "vienna/models/booster_A.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "117db8b2e96cdeced2ed1326f1acdde760f94f798deb7d694ebf3930d8a5efd2"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k2_r0.25.joblib",
+      "source_sha256": "ad4474160df4af0d936c834d4c4be9ba6421666cd1f3fc9bc7fc0354de12b75f",
+      "release": "vienna/models/B/mixture_relative_k2_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "ad4474160df4af0d936c834d4c4be9ba6421666cd1f3fc9bc7fc0354de12b75f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_relative_s0.01.joblib",
+      "source_sha256": "0d4c341def0cd69f83fb15a574af00d1b7fed7946732470b92b6c27aaf56fc73",
+      "release": "vienna/models/B/gaussian_relative_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "0d4c341def0cd69f83fb15a574af00d1b7fed7946732470b92b6c27aaf56fc73"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k8_r1.joblib",
+      "source_sha256": "93ba67e56bc8da3798ef7ef9aa65f6fb1778ece774745570284589dbf5a55937",
+      "release": "vienna/models/B/mixture_relative_k8_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "93ba67e56bc8da3798ef7ef9aa65f6fb1778ece774745570284589dbf5a55937"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/masked_boosting.joblib",
+      "source_sha256": "45becb180289dc2323bc4ac38ebd668b8a3c0faa522f738dd2561a2f7ced597b",
+      "release": "vienna/models/B/masked_boosting.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "45becb180289dc2323bc4ac38ebd668b8a3c0faa522f738dd2561a2f7ced597b"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_absolute_s0.1.joblib",
+      "source_sha256": "4cd07fef141075816ab0b078b82f2beabdee2945131b5268a81f4a776616e5a6",
+      "release": "vienna/models/B/gaussian_absolute_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "4cd07fef141075816ab0b078b82f2beabdee2945131b5268a81f4a776616e5a6"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_relative_s0.3.joblib",
+      "source_sha256": "94eb481ec7920115e28474789209954a36589655417db1074fa2a0c15b37d525",
+      "release": "vienna/models/B/gaussian_relative_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "94eb481ec7920115e28474789209954a36589655417db1074fa2a0c15b37d525"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k4_r1.joblib",
+      "source_sha256": "6ff3d9b777d8809986aede3a668997071d9b4e17a974ab366e0e81bfed29ce3c",
+      "release": "vienna/models/B/mixture_relative_k4_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "6ff3d9b777d8809986aede3a668997071d9b4e17a974ab366e0e81bfed29ce3c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_absolute_s0.01.joblib",
+      "source_sha256": "2322f893bec68328fac31dd6d2bb4af46f7a253023d7af02323a4831fafd31c0",
+      "release": "vienna/models/B/gaussian_absolute_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "2322f893bec68328fac31dd6d2bb4af46f7a253023d7af02323a4831fafd31c0"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k2_r1.joblib",
+      "source_sha256": "015f83050ed761912fa0f7d0b11feed679ef8bfc6412cff15ec246c8a2786d46",
+      "release": "vienna/models/B/mixture_relative_k2_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "015f83050ed761912fa0f7d0b11feed679ef8bfc6412cff15ec246c8a2786d46"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k4_r0.25.joblib",
+      "source_sha256": "e6624187bd96c45cca9533973236ab9a74203d5bf2ddcd1c37f669bd2f8cafb6",
+      "release": "vienna/models/B/mixture_relative_k4_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "e6624187bd96c45cca9533973236ab9a74203d5bf2ddcd1c37f669bd2f8cafb6"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k1_r1.joblib",
+      "source_sha256": "8223ef2a393b43fb9351ea168e11ed2f2c582ecaf5e8db04d5d18f975539a201",
+      "release": "vienna/models/B/mixture_relative_k1_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "8223ef2a393b43fb9351ea168e11ed2f2c582ecaf5e8db04d5d18f975539a201"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_relative_s0.1.joblib",
+      "source_sha256": "64d50411e897c8544721d36dada566b0486ac80d15cb28cd4bd6a1e46639dcf7",
+      "release": "vienna/models/B/gaussian_relative_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "64d50411e897c8544721d36dada566b0486ac80d15cb28cd4bd6a1e46639dcf7"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k8_r0.25.joblib",
+      "source_sha256": "5e5a100d4971e235bf102691a44658bcdd71709939dd63bc7afa8d31559ad6f7",
+      "release": "vienna/models/B/mixture_relative_k8_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "5e5a100d4971e235bf102691a44658bcdd71709939dd63bc7afa8d31559ad6f7"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/gaussian_absolute_s0.3.joblib",
+      "source_sha256": "67ad2de821049b1b89a6a28ce9dd2827eaef80b740896f479e7e6fd3f51243ac",
+      "release": "vienna/models/B/gaussian_absolute_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "67ad2de821049b1b89a6a28ce9dd2827eaef80b740896f479e7e6fd3f51243ac"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/B/mixture_relative_k1_r0.25.joblib",
+      "source_sha256": "0d4cd1d8592ffffbeda2e1c3132f8fcbd33a2809714e55d2246168afca3f31ff",
+      "release": "vienna/models/B/mixture_relative_k1_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "0d4cd1d8592ffffbeda2e1c3132f8fcbd33a2809714e55d2246168afca3f31ff"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k2_r0.25.joblib",
+      "source_sha256": "4560eb196db7bbc884a7a86dbc4fd0a9bc0e3bae4bf00c40623615d923c1885a",
+      "release": "vienna/models/A/mixture_relative_k2_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "4560eb196db7bbc884a7a86dbc4fd0a9bc0e3bae4bf00c40623615d923c1885a"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_relative_s0.01.joblib",
+      "source_sha256": "daefee6080c63e3804915bf5ff3a4f05c05c996bc7016491cf6fe066cbef302e",
+      "release": "vienna/models/A/gaussian_relative_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "daefee6080c63e3804915bf5ff3a4f05c05c996bc7016491cf6fe066cbef302e"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k8_r1.joblib",
+      "source_sha256": "3998fbf2d3febd548b44c200fa31482f6ceaf8169ba5e75f1c84c6b3e20e6860",
+      "release": "vienna/models/A/mixture_relative_k8_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "3998fbf2d3febd548b44c200fa31482f6ceaf8169ba5e75f1c84c6b3e20e6860"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/masked_boosting.joblib",
+      "source_sha256": "d8adb0d36f2f7fda002507dfa5800ece42697ea02cc2680c73df0037218b6d73",
+      "release": "vienna/models/A/masked_boosting.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "d8adb0d36f2f7fda002507dfa5800ece42697ea02cc2680c73df0037218b6d73"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_absolute_s0.1.joblib",
+      "source_sha256": "3f86649bfb97fb64d6bacb55d4aa369da7eaa90ee65440edf663a791b190a83c",
+      "release": "vienna/models/A/gaussian_absolute_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "3f86649bfb97fb64d6bacb55d4aa369da7eaa90ee65440edf663a791b190a83c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_relative_s0.3.joblib",
+      "source_sha256": "e103d322dd8dd26c8aa132a241ed05d4e3a49d22d336b508a0dfd8391b41b1b1",
+      "release": "vienna/models/A/gaussian_relative_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "e103d322dd8dd26c8aa132a241ed05d4e3a49d22d336b508a0dfd8391b41b1b1"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k4_r1.joblib",
+      "source_sha256": "65be55c03c98dc608e2ae6a843859990673ac4fe14313182697a7ade7febfb65",
+      "release": "vienna/models/A/mixture_relative_k4_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "65be55c03c98dc608e2ae6a843859990673ac4fe14313182697a7ade7febfb65"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_absolute_s0.01.joblib",
+      "source_sha256": "6dfddb695064de7b596d3ab12f7fa04cec0941f540f57ffb8665a4cef3e4c98e",
+      "release": "vienna/models/A/gaussian_absolute_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "6dfddb695064de7b596d3ab12f7fa04cec0941f540f57ffb8665a4cef3e4c98e"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k2_r1.joblib",
+      "source_sha256": "09ac0de8034589234bde610abfcd435fef09f7020b86484599e9e7efa6700540",
+      "release": "vienna/models/A/mixture_relative_k2_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "09ac0de8034589234bde610abfcd435fef09f7020b86484599e9e7efa6700540"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k4_r0.25.joblib",
+      "source_sha256": "87cd4480cf461fb283af8e03f19b73f6a256545bb9f788f131c01a01619d6cf2",
+      "release": "vienna/models/A/mixture_relative_k4_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "87cd4480cf461fb283af8e03f19b73f6a256545bb9f788f131c01a01619d6cf2"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k1_r1.joblib",
+      "source_sha256": "786c5dd39cf5806191a407f2af05f86e2eae757e6b34098dbeabb5d14ff34338",
+      "release": "vienna/models/A/mixture_relative_k1_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "786c5dd39cf5806191a407f2af05f86e2eae757e6b34098dbeabb5d14ff34338"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_relative_s0.1.joblib",
+      "source_sha256": "456d689a8eda577d5a8837333ac49611937ea59f3d857075b9e79e54837b3358",
+      "release": "vienna/models/A/gaussian_relative_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "456d689a8eda577d5a8837333ac49611937ea59f3d857075b9e79e54837b3358"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k8_r0.25.joblib",
+      "source_sha256": "aa569b3c468e75749e08f4e367974c7a9b072ac48736e2c7fccd262407e5af66",
+      "release": "vienna/models/A/mixture_relative_k8_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "aa569b3c468e75749e08f4e367974c7a9b072ac48736e2c7fccd262407e5af66"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/gaussian_absolute_s0.3.joblib",
+      "source_sha256": "c7202cfe4bd735310383cf2ce832c16e62d58bb7704bc4feafdccd3663862dbf",
+      "release": "vienna/models/A/gaussian_absolute_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "c7202cfe4bd735310383cf2ce832c16e62d58bb7704bc4feafdccd3663862dbf"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/A/mixture_relative_k1_r0.25.joblib",
+      "source_sha256": "3f890f229b9827318f8255dc37e048918adf19ef3c47318a6fe0127e471d9a8b",
+      "release": "vienna/models/A/mixture_relative_k1_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "3f890f229b9827318f8255dc37e048918adf19ef3c47318a6fe0127e471d9a8b"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k2_r0.25.joblib",
+      "source_sha256": "b654588c28577090043b81cd711c07ee2cefaee504cb04a60a96b6702782159c",
+      "release": "vienna/models/C/mixture_relative_k2_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "b654588c28577090043b81cd711c07ee2cefaee504cb04a60a96b6702782159c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_relative_s0.01.joblib",
+      "source_sha256": "87fa43090bace4b0c46e7bd7c0c645ff1f73a9e924f1cc83549b0c04cdf4a6a2",
+      "release": "vienna/models/C/gaussian_relative_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "87fa43090bace4b0c46e7bd7c0c645ff1f73a9e924f1cc83549b0c04cdf4a6a2"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k8_r1.joblib",
+      "source_sha256": "b23c8eb5552e16264a0c31656284099a32568e7084716219747f9d77e00d7557",
+      "release": "vienna/models/C/mixture_relative_k8_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "b23c8eb5552e16264a0c31656284099a32568e7084716219747f9d77e00d7557"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/masked_boosting.joblib",
+      "source_sha256": "8e05c45be2d05765e92732c71ecd3903a2b98e24d95d4530eb9c8f38e5b1f58f",
+      "release": "vienna/models/C/masked_boosting.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "8e05c45be2d05765e92732c71ecd3903a2b98e24d95d4530eb9c8f38e5b1f58f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_absolute_s0.1.joblib",
+      "source_sha256": "f03c5b08993fb30210c527c3e86be0c9d95729655c8ebe828d58c8489c3a85fc",
+      "release": "vienna/models/C/gaussian_absolute_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "f03c5b08993fb30210c527c3e86be0c9d95729655c8ebe828d58c8489c3a85fc"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_relative_s0.3.joblib",
+      "source_sha256": "24dfb5563ce30357690be052a5ccd3e7a003d4f95a1ba1f576509a553e3e155c",
+      "release": "vienna/models/C/gaussian_relative_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "24dfb5563ce30357690be052a5ccd3e7a003d4f95a1ba1f576509a553e3e155c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k4_r1.joblib",
+      "source_sha256": "202c4754099defe7e1ffe39186328c37daa7e8b27d92a46a4ced67d486dbb000",
+      "release": "vienna/models/C/mixture_relative_k4_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "202c4754099defe7e1ffe39186328c37daa7e8b27d92a46a4ced67d486dbb000"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_absolute_s0.01.joblib",
+      "source_sha256": "584d3a9f89d32e75412e73ee622eade67c13e5f5e37ffa951838bf1214c4a755",
+      "release": "vienna/models/C/gaussian_absolute_s0.01.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "584d3a9f89d32e75412e73ee622eade67c13e5f5e37ffa951838bf1214c4a755"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k2_r1.joblib",
+      "source_sha256": "0d7dac23d572bb1b4b5321c5ec247123845fd0eae2fbcea2487ff078048e0629",
+      "release": "vienna/models/C/mixture_relative_k2_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "0d7dac23d572bb1b4b5321c5ec247123845fd0eae2fbcea2487ff078048e0629"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k4_r0.25.joblib",
+      "source_sha256": "d3d6620b3561271ee614454fd39a3d3a3dc8ca81971133b68276d800d62297f5",
+      "release": "vienna/models/C/mixture_relative_k4_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "d3d6620b3561271ee614454fd39a3d3a3dc8ca81971133b68276d800d62297f5"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k1_r1.joblib",
+      "source_sha256": "a9a49172117df5dafb2d2d41edcd6fcac73f381f32d85a1864b6e7a4d3959485",
+      "release": "vienna/models/C/mixture_relative_k1_r1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "a9a49172117df5dafb2d2d41edcd6fcac73f381f32d85a1864b6e7a4d3959485"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_relative_s0.1.joblib",
+      "source_sha256": "65c88fd56f971822e373e8a5b63aa2daea82e5b165bdf420535d09447c38ab7a",
+      "release": "vienna/models/C/gaussian_relative_s0.1.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "65c88fd56f971822e373e8a5b63aa2daea82e5b165bdf420535d09447c38ab7a"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k8_r0.25.joblib",
+      "source_sha256": "01aa19fc27d7132fe895536749c8ef1800d38fc41e930642ddaac5c2b1c2c5f8",
+      "release": "vienna/models/C/mixture_relative_k8_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "01aa19fc27d7132fe895536749c8ef1800d38fc41e930642ddaac5c2b1c2c5f8"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/gaussian_absolute_s0.3.joblib",
+      "source_sha256": "c4672222a8b25b76d1cdd16ea3ff0d71fd48ba6c3296e11af206522197df5a24",
+      "release": "vienna/models/C/gaussian_absolute_s0.3.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "c4672222a8b25b76d1cdd16ea3ff0d71fd48ba6c3296e11af206522197df5a24"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/models/C/mixture_relative_k1_r0.25.joblib",
+      "source_sha256": "127038a9bf62dca3ad989f15078bd31dc457689e7ae5ae40b22615ca906d6484",
+      "release": "vienna/models/C/mixture_relative_k1_r0.25.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "127038a9bf62dca3ad989f15078bd31dc457689e7ae5ae40b22615ca906d6484"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/frozen/POLICIES.json",
+      "source_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33",
+      "release": "vienna/frozen/POLICIES.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/results/all_metrics.csv",
+      "source_sha256": "24dac8b0d2444126099fdbc061b86617fcc42f094823a7c93c733ad1d85b0092",
+      "release": "vienna/results/all_metrics.csv",
+      "change": "Byte-identical copy",
+      "release_sha256": "24dac8b0d2444126099fdbc061b86617fcc42f094823a7c93c733ad1d85b0092"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/models/8/gaussian_relative.joblib",
+      "source_sha256": "f2daf3190c07ebba7b453c3747660cf1d73e4cb918f1908cf1e1e779550a330b",
+      "release": "deepsense/models/8/gaussian_relative.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "f2daf3190c07ebba7b453c3747660cf1d73e4cb918f1908cf1e1e779550a330b"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/models/8/gmm4_relative.joblib",
+      "source_sha256": "ce6c247670bfb5d0713a835cb308cb4c247db556df2c6c8320c5fd2fd0fe7d07",
+      "release": "deepsense/models/8/gmm4_relative.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "ce6c247670bfb5d0713a835cb308cb4c247db556df2c6c8320c5fd2fd0fe7d07"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/models/1/gaussian_relative.joblib",
+      "source_sha256": "ac825c46f701f7d11c898b69fed1d97a2983da73d5a6596acb51b121e1c23e68",
+      "release": "deepsense/models/1/gaussian_relative.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "ac825c46f701f7d11c898b69fed1d97a2983da73d5a6596acb51b121e1c23e68"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/models/1/gmm4_relative.joblib",
+      "source_sha256": "7a35571ee008c7132787471f03241b31c502f4bb14ad51035555f705393974eb",
+      "release": "deepsense/models/1/gmm4_relative.joblib",
+      "change": "Byte-identical copy",
+      "release_sha256": "7a35571ee008c7132787471f03241b31c502f4bb14ad51035555f705393974eb"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/frozen/POLICIES.json",
+      "source_sha256": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c",
+      "release": "deepsense/frozen/POLICIES.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/results/all_metrics.csv",
+      "source_sha256": "74be32e6693f715d69191310ebab1049e0fa668f15e8306c4f505dd79018a6e8",
+      "release": "deepsense/results/all_metrics.csv",
+      "change": "Byte-identical copy",
+      "release_sha256": "74be32e6693f715d69191310ebab1049e0fa668f15e8306c4f505dd79018a6e8"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/locked/C_test.npz",
+      "source_sha256": "df42a40a8f960e9f25bcc78fd74a564a8167c3f71efce7e7c673241e66d16330",
+      "release": "vienna/data/locked/C_test.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "df42a40a8f960e9f25bcc78fd74a564a8167c3f71efce7e7c673241e66d16330"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/locked/B_test.npz",
+      "source_sha256": "0136285613fb5b0fc33228993ce71d2850f9205cd38450f19d8943574640004a",
+      "release": "vienna/data/locked/B_test.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "0136285613fb5b0fc33228993ce71d2850f9205cd38450f19d8943574640004a"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/B_train.npz",
+      "source_sha256": "c62673ff6e4208f64159520be5404abf57ca2a319d69df788dc6c6e53da1137e",
+      "release": "vienna/data/ready/B_train.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "c62673ff6e4208f64159520be5404abf57ca2a319d69df788dc6c6e53da1137e"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/C_train.npz",
+      "source_sha256": "3ce72bfc31f32672c51f14d1cf0c49bf3fce5279e082d794387a661078d1ecc1",
+      "release": "vienna/data/ready/C_train.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "3ce72bfc31f32672c51f14d1cf0c49bf3fce5279e082d794387a661078d1ecc1"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/C_validation.npz",
+      "source_sha256": "d035092567ef0cccce74385f12f499d953770af5bbdc9361ab1318e76c61dd8f",
+      "release": "vienna/data/ready/C_validation.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "d035092567ef0cccce74385f12f499d953770af5bbdc9361ab1318e76c61dd8f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/A_validation.npz",
+      "source_sha256": "dc8049998e0d6cdfaf6ed5e60a9f64960f03073c2f6983c9fa6412fbb24504eb",
+      "release": "vienna/data/ready/A_validation.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "dc8049998e0d6cdfaf6ed5e60a9f64960f03073c2f6983c9fa6412fbb24504eb"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/B_validation.npz",
+      "source_sha256": "2f21b3e099d43c6cc9bf8ae2308d3a8686d4e0fbd7d1fa1e790b16053fb232cd",
+      "release": "vienna/data/ready/B_validation.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "2f21b3e099d43c6cc9bf8ae2308d3a8686d4e0fbd7d1fa1e790b16053fb232cd"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/A_train.npz",
+      "source_sha256": "34c49be9d087e01dee9f1000b76c560c3bcf07c63c32aed81fd24e9db56927f4",
+      "release": "vienna/data/ready/A_train.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "34c49be9d087e01dee9f1000b76c560c3bcf07c63c32aed81fd24e9db56927f4"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/ready/A_test.npz",
+      "source_sha256": "aad89cb62a1066c4bb6d55efa5c9ad5987eea2e489d25e429e61697ed7839666",
+      "release": "vienna/data/ready/A_test.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "aad89cb62a1066c4bb6d55efa5c9ad5987eea2e489d25e429e61697ed7839666"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/file_catalog.json",
+      "source_sha256": "dbbff0f42a1fab1ad3e61be060e55e7664c9368b18ca03063240b8f9e9a23dbb",
+      "release": "vienna/data/file_catalog.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "dbbff0f42a1fab1ad3e61be060e55e7664c9368b18ca03063240b8f9e9a23dbb"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/preparation_metadata.json",
+      "source_sha256": "74cc2b425670f62d25d70ec293fec2d08222f6bcea3500cdfb7c1676593d54c7",
+      "release": "vienna/data/preparation_metadata.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "74cc2b425670f62d25d70ec293fec2d08222f6bcea3500cdfb7c1676593d54c7"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/source_documentation_provenance.json",
+      "source_sha256": "44e54eb53e517b0fbc2ca819011b5e391416fa4b2ae55bdb2959d5eb410c4eed",
+      "release": "vienna/data/source_documentation_provenance.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "44e54eb53e517b0fbc2ca819011b5e391416fa4b2ae55bdb2959d5eb410c4eed"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/source_scanner_README.md",
+      "source_sha256": "509c042e59ce4d04e1a0a90726ca2d01ee123e6424f0e300c16d45e95ae5c95f",
+      "release": "vienna/data/source_scanner_README.md",
+      "change": "Byte-identical copy",
+      "release_sha256": "509c042e59ce4d04e1a0a90726ca2d01ee123e6424f0e300c16d45e95ae5c95f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/manifests/split_A.json",
+      "source_sha256": "20b4b6238e666fa9a9c83b2915747835b44446ca5f768f6cd3cacc3d7707a434",
+      "release": "vienna/data/manifests/split_A.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "20b4b6238e666fa9a9c83b2915747835b44446ca5f768f6cd3cacc3d7707a434"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/manifests/split_B.json",
+      "source_sha256": "67573ca75964cc422c6538c7cc87e3c5b5fc5fb4f454848ef4b751388e93dd43",
+      "release": "vienna/data/manifests/split_B.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "67573ca75964cc422c6538c7cc87e3c5b5fc5fb4f454848ef4b751388e93dd43"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/data/manifests/split_C.json",
+      "source_sha256": "ce6def05afcf52a2e2336d1ea844f8501478ec24befc9da0c869ca943437a74c",
+      "release": "vienna/data/manifests/split_C.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "ce6def05afcf52a2e2336d1ea844f8501478ec24befc9da0c869ca943437a74c"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/results/A/policy_outcomes.npz",
+      "source_sha256": "21f4e9bbfc042e70e4eb512b8aeedf17543556834310be0b566616be10e0fa42",
+      "release": "vienna/results/A/policy_outcomes.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "21f4e9bbfc042e70e4eb512b8aeedf17543556834310be0b566616be10e0fa42"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/results/B/policy_outcomes.npz",
+      "source_sha256": "3c37d764426b4317cd38759110f1637de78b5e3e39d3f3596bd6c1f50c938cb8",
+      "release": "vienna/results/B/policy_outcomes.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "3c37d764426b4317cd38759110f1637de78b5e3e39d3f3596bd6c1f50c938cb8"
+    },
+    {
+      "source": "research/encore6g_sensors_stage2/results/C/policy_outcomes.npz",
+      "source_sha256": "fbdfbc4b0e3591300cc9e7ba7bbac10c50d6e99b26df0486429feb5e94d96a81",
+      "release": "vienna/results/C/policy_outcomes.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "fbdfbc4b0e3591300cc9e7ba7bbac10c50d6e99b26df0486429feb5e94d96a81"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/data/manifests/scenario1_split.json",
+      "source_sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f",
+      "release": "deepsense/data/manifests/scenario1_split.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/results/scenario1_outcomes.npz",
+      "source_sha256": "72c58d559d59f6aa25acf2f33629da88722280543fb9b0e4f2f5e36986270818",
+      "release": "deepsense/results/scenario1_outcomes.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "72c58d559d59f6aa25acf2f33629da88722280543fb9b0e4f2f5e36986270818"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/data/manifests/scenario8_split.json",
+      "source_sha256": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e",
+      "release": "deepsense/data/manifests/scenario8_split.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/results/scenario8_outcomes.npz",
+      "source_sha256": "ad715b1905f3633879d74c0d214ff6613c739ec45886265ec05e1992a8fb241f",
+      "release": "deepsense/results/scenario8_outcomes.npz",
+      "change": "Byte-identical copy",
+      "release_sha256": "ad715b1905f3633879d74c0d214ff6613c739ec45886265ec05e1992a8fb241f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/data/SOURCE_FILES.json",
+      "source_sha256": "ee7b9ba1e1ad8747369ffa3ab753d4c03b2b6248918ee72beafe41ed0b665ea9",
+      "release": "deepsense/data/SOURCE_FILES.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "ee7b9ba1e1ad8747369ffa3ab753d4c03b2b6248918ee72beafe41ed0b665ea9"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/data/FILE_VERIFICATION.json",
+      "source_sha256": "46cf97ea23978f1573f5ca430ce62c0e912a6776cf428a82098ed99213f1113f",
+      "release": "deepsense/data/FILE_VERIFICATION.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "46cf97ea23978f1573f5ca430ce62c0e912a6776cf428a82098ed99213f1113f"
+    },
+    {
+      "source": "research/encore6g_sensors_stage3/PROTOCOL.json",
+      "source_sha256": "a2c4363506a498171d4eaa748f35ba2351828e9cbcc56ed1be4224dccec66966",
+      "release": "deepsense/PROTOCOL.json",
+      "change": "Byte-identical copy",
+      "release_sha256": "a2c4363506a498171d4eaa748f35ba2351828e9cbcc56ed1be4224dccec66966"
+    },
+    {
+      "source": "requirements.txt",
+      "source_sha256": "bdefa3c13a3f0d131271024eb7c856e9810c7e944b5370ba96ee8577572a245d",
+      "release": "requirements.txt",
+      "change": "Byte-identical copy",
+      "release_sha256": "bdefa3c13a3f0d131271024eb7c856e9810c7e944b5370ba96ee8577572a245d"
+    },
+    {
+      "source": "research/encore6g_sensors_article/make_tables_figures.py",
+      "source_sha256": "092d774387429b2cf3b37b7236603e8e86dce4591db69339653a68c67978e8bf",
+      "release": "displays.py",
+      "release_sha256": "906477f46f4dc4fdfe303c9d8398f63e0738420d32b2b53367038066328c4224",
+      "change": "Remove comments/docstrings and adapt root paths to the release layout"
+    }
+  ]
+}

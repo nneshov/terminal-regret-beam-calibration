@@ -1,0 +1,7 @@
+model_id,calibration,mean_queries_cap16,mean_queries_uncapped64,query_difference_uncapped_minus_cap,row_failures_cap16,row_failures_uncapped64,sequence_failures_cap16,sequence_failures_uncapped64
+gaussian_relative,critical,6.269018743109151,6.269018743109151,0.0,0,0,0,0
+gaussian_relative,path_residual,40.33076074972437,16.561190738699008,-23.769570011025362,0,0,0,0
+gaussian_relative,sufficient_cost_rank,12.0,12.0,0.0,0,0,0,0
+gmm4_relative,critical,4.880926130099228,4.880926130099228,0.0,3,3,3,3
+gmm4_relative,path_residual,9.93495038588754,9.532524807056229,-0.4024255788313109,0,0,0,0
+gmm4_relative,sufficient_cost_rank,7.0,7.0,0.0,1,1,1,1

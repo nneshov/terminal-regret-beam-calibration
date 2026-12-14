@@ -1,0 +1,27 @@
+\begin{table}[H]
+	\caption{Sensitivity to the acquisition cap at a 3 dB tolerance and nominal 5\% sequence target. Mean query counts include initialization. The original rule permits costs 1-16 and 64. The secondary full-path analysis permits every cost from 1 to 64 and recalibrates both scores and fixed budgets. Sequence-failure counts are identical under the two acquisition rules. The analysis reuses the 21 previously examined test sequences. Bold policy labels and numerical entries identify the proposed terminal-critical stopping rule under both acquisition rules.}
+	\label{tab:uncapped-sensitivity}
+	\centering
+	\small
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabularx}{\linewidth}{c>{\raggedright\arraybackslash}Xccc}
+		\toprule
+		\multirow{2}{*}{\textbf{Model}}
+		& \multirow{2}{*}{\textbf{Policy}}
+		& \multicolumn{2}{c}{\textbf{Mean queries}}
+		& \textbf{Violating}\\
+		\cmidrule(lr){3-4}
+		& & \textbf{Original rule} & \textbf{Full path} & \textbf{sequences}\\
+		\midrule
+		\multirow{3}{*}{Gaussian}
+		& \textbf{Critical (proposed)} & \textbf{6.269} & \textbf{6.269} & \textbf{0/21}\\
+		& Path residual & 40.331 & 16.561 & 0/21\\
+		& Fixed budget & 12.000 & 12.000 & 0/21\\
+		\midrule
+		\multirow{3}{*}{GMM}
+		& \textbf{Critical (proposed)} & \textbf{4.881} & \textbf{4.881} & \textbf{3/21}\\
+		& Path residual & 9.935 & 9.533 & 0/21\\
+		& Fixed budget & 7.000 & 7.000 & 1/21\\
+		\bottomrule
+	\end{tabularx}
+\end{table}

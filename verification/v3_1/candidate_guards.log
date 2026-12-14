@@ -1,0 +1,10 @@
+crc_diagnostics: exit 0, expected success, PASS
+crc_threshold: exit 1, expected failure, PASS
+crc_failure_count: exit 1, expected failure, PASS
+crc_outcome_flag: exit 1, expected failure, PASS
+crc_configuration: exit 1, expected failure, PASS
+crc_rank: exit 1, expected failure, PASS
+vienna_positive: exit 0, expected success, PASS
+deepsense_positive: exit 0, expected success, PASS
+vienna_policy_config: exit 1, expected failure, PASS
+deepsense_policy_id: exit 1, expected failure, PASS

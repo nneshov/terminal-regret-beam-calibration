@@ -1,0 +1,53 @@
+{
+  "operator": "C",
+  "source_sha256": "a8afb7aa81eaf622d93ba0f7e6e83edfc4c484445834690470c1667df53b0883",
+  "created_date": "2026-11-27",
+  "calendar_dates": [
+    "2024-06-27",
+    "2024-07-01",
+    "2024-07-04",
+    "2024-07-05",
+    "2024-10-13",
+    "2024-10-14",
+    "2024-10-26",
+    "2024-10-27",
+    "2025-02-08",
+    "2025-03-08"
+  ],
+  "train_dates": [
+    "2024-06-27",
+    "2024-07-01",
+    "2024-07-04",
+    "2024-07-05",
+    "2024-10-13",
+    "2024-10-14"
+  ],
+  "validation_dates": [
+    "2024-10-26",
+    "2024-10-27"
+  ],
+  "test_dates": [
+    "2025-02-08",
+    "2025-03-08"
+  ],
+  "n_dates": 10,
+  "expected_dates": 10,
+  "expected_date_count_matches": true,
+  "split_rule": "Calendar boundaries floor(0.6*N) and floor(0.8*N)",
+  "status": "LOCKED_TEST: no stage2 model fitting or evaluation on these test vectors",
+  "freeze_uses_powers": false,
+  "prior_exposure": "A prior descriptive source-data audit included B/C aggregate availability and margins; no B/C model scores were evaluated",
+  "channel_number": 649920,
+  "frequency_khz": 3748800,
+  "candidate_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "candidate_definition": "All globally observed indices; full configured SSB codebook not independently verified"
+}

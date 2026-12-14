@@ -1,0 +1,156 @@
+{
+  "created_date": "2026-11-27",
+  "source_url": "https://zenodo.org/records/21372657/files/Vienna-full-4G-5G-dataset-v1.0.5.zip",
+  "source_member": "Vienna-full-4G-5G-dataset-main/scanner/scanner_data_5g.csv",
+  "source_sha256": "a8afb7aa81eaf622d93ba0f7e6e83edfc4c484445834690470c1667df53b0883",
+  "source_bytes": 193318325,
+  "source_total_nr_rows": 1602718,
+  "operators": {
+    "A": {
+      "candidate_count": 6,
+      "candidate_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_raw_rows": 850298,
+      "observed_snapshot_cell_groups": 320023,
+      "complete_vectors": 33387,
+      "incomplete_observed_groups": 286636,
+      "complete_fraction": 0.10432687650575115,
+      "duplicate_extra_raw_rows": 21,
+      "split_counts": {
+        "train": {
+          "vectors": 24804,
+          "calendar_days": 10,
+          "days_with_complete_vectors": 10,
+          "physical_cells": 105,
+          "locked_test": false
+        },
+        "validation": {
+          "vectors": 5118,
+          "calendar_days": 3,
+          "days_with_complete_vectors": 3,
+          "physical_cells": 51,
+          "locked_test": false
+        },
+        "test": {
+          "vectors": 3465,
+          "calendar_days": 4,
+          "days_with_complete_vectors": 4,
+          "physical_cells": 74,
+          "locked_test": false
+        }
+      }
+    },
+    "B": {
+      "candidate_count": 8,
+      "candidate_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_raw_rows": 335543,
+      "observed_snapshot_cell_groups": 75009,
+      "complete_vectors": 17338,
+      "incomplete_observed_groups": 57671,
+      "complete_fraction": 0.23114559586182992,
+      "duplicate_extra_raw_rows": 84,
+      "split_counts": {
+        "train": {
+          "vectors": 11204,
+          "calendar_days": 6,
+          "days_with_complete_vectors": 6,
+          "physical_cells": 157,
+          "locked_test": false
+        },
+        "validation": {
+          "vectors": 3455,
+          "calendar_days": 2,
+          "days_with_complete_vectors": 2,
+          "physical_cells": 105,
+          "locked_test": false
+        },
+        "test": {
+          "vectors": 2679,
+          "calendar_days": 2,
+          "days_with_complete_vectors": 2,
+          "physical_cells": 71,
+          "locked_test": true
+        }
+      }
+    },
+    "C": {
+      "candidate_count": 8,
+      "candidate_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "selected_raw_rows": 287109,
+      "observed_snapshot_cell_groups": 89767,
+      "complete_vectors": 7795,
+      "incomplete_observed_groups": 81972,
+      "complete_fraction": 0.08683591965867189,
+      "duplicate_extra_raw_rows": 27,
+      "split_counts": {
+        "train": {
+          "vectors": 4335,
+          "calendar_days": 6,
+          "days_with_complete_vectors": 6,
+          "physical_cells": 58,
+          "locked_test": false
+        },
+        "validation": {
+          "vectors": 1996,
+          "calendar_days": 2,
+          "days_with_complete_vectors": 2,
+          "physical_cells": 59,
+          "locked_test": false
+        },
+        "test": {
+          "vectors": 1464,
+          "calendar_days": 2,
+          "days_with_complete_vectors": 2,
+          "physical_cells": 39,
+          "locked_test": true
+        }
+      }
+    }
+  },
+  "duplicate_aggregation": "Median RSRP within measurement ID, timestamp, physical cell and beam",
+  "snapshot_identity": [
+    "measurement_id",
+    "time",
+    "cell_id"
+  ],
+  "scope": "Static partial-query replay conditional on observed complete candidate vectors",
+  "no_temporal_episode_requirement": true,
+  "identification_warning": "Beam indices are local to a cell. Global candidate counts are not independently verified configured codebooks.",
+  "lock_status": "B/C test values prepared for future scoring but no model/policy was fitted or evaluated on them",
+  "prior_exposure": "The preceding descriptive public-data audit included aggregate availability and power-margin statistics; no B/C method-specific test scores existed.",
+  "metadata_use": "Time, identities and GPS are diagnostics only by default, not implicit prediction inputs",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "prepare_script_sha256": "5da56e51ed8dc6ed192e04753b4eaa74dbbe0e13d15484cdfb856018e07900b2",
+  "calendar_manifest_sha256": {
+    "A": "20b4b6238e666fa9a9c83b2915747835b44446ca5f768f6cd3cacc3d7707a434",
+    "B": "67573ca75964cc422c6538c7cc87e3c5b5fc5fb4f454848ef4b751388e93dd43",
+    "C": "ce6def05afcf52a2e2336d1ea844f8501478ec24befc9da0c869ca943437a74c"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "vienna_A": {
+    "arrays": 1512,
+    "elements": 5239080,
+    "absolute_tolerance": 1e-09
+  },
+  "vienna_B": {
+    "arrays": 1512,
+    "elements": 4050648,
+    "absolute_tolerance": 1e-09
+  },
+  "vienna_C": {
+    "arrays": 1512,
+    "elements": 2213568,
+    "absolute_tolerance": 1e-09
+  },
+  "deepsense_1": {
+    "arrays": 569,
+    "elements": 210530,
+    "absolute_tolerance": 1e-09
+  },
+  "deepsense_8": {
+    "arrays": 569,
+    "elements": 516083,
+    "absolute_tolerance": 1e-09
+  }
+}

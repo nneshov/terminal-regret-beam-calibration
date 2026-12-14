@@ -1,0 +1,108 @@
+{
+  "ready_split_checks": {
+    "A_train": {
+      "shape": [
+        24804,
+        6
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "A_validation": {
+      "shape": [
+        5118,
+        6
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "A_test": {
+      "shape": [
+        3465,
+        6
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "B_train": {
+      "shape": [
+        11204,
+        8
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "B_validation": {
+      "shape": [
+        3455,
+        8
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "C_train": {
+      "shape": [
+        4335,
+        8
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    },
+    "C_validation": {
+      "shape": [
+        1996,
+        8
+      ],
+      "hash_verified_by_loader": true,
+      "finite": true,
+      "unique_rows": true,
+      "calendar_match": true
+    }
+  },
+  "locked_test_guard_checks": [
+    {
+      "operator": "B",
+      "allow_locked": false,
+      "rejected_before_opening_test_file": true,
+      "reason": "B/C test is locked: freeze the method and parameters before explicit root unlock."
+    },
+    {
+      "operator": "B",
+      "allow_locked": true,
+      "rejected_before_opening_test_file": true,
+      "reason": "Missing root-written UNLOCK_MANIFEST.json."
+    },
+    {
+      "operator": "C",
+      "allow_locked": false,
+      "rejected_before_opening_test_file": true,
+      "reason": "B/C test is locked: freeze the method and parameters before explicit root unlock."
+    },
+    {
+      "operator": "C",
+      "allow_locked": true,
+      "rejected_before_opening_test_file": true,
+      "reason": "Missing root-written UNLOCK_MANIFEST.json."
+    }
+  ],
+  "a_stage1_reproduction": {
+    "same_identifiers": true,
+    "same_all_six_powers": true,
+    "same_dates_and_split": true,
+    "rows": 33387
+  },
+  "b_c_test_power_access": false,
+  "loader_sha256": "64b7feb18fc11b33e4a628b9bcb7e5f204d82c26516518250c2a9df0d8d32d55"
+}

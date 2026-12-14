@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "date": "2026-11-27",
+  "status": "Fixed from metadata and primary documentation before any stage3 power-value analysis",
+  "purpose": "Prospective external confirmation and scaling of terminal-regret calibration on independently collected 64-beam received-power measurements; preserve all failed Vienna primary outcomes",
+  "source": "Author-maintained jmoraispk/Position-Beam-Prediction Gathered_data_DEV, pinned commit and SHA256 recorded by data preparation",
+  "scenarios": {
+    "1": {"role": "development only, including its test-labelled partition", "split": "whole sequences in preserved source order, floor(.6N), floor(.8N)", "expected_sequence_counts": [17,6,6]},
+    "8": {"role": "external confirmatory scenario", "split": "whole sequences in preserved source order, floor(.5N), floor(.75N)", "expected_sequence_counts": [41,21,21], "last_21_sequences_locked": true}
+  },
+  "ordering": "Source order is retained; global timestamp chronology is not established and will not be claimed",
+  "signal": "Raw linear received powers converted to 10log10 units; absolute calibration to dBm is not assumed. Regret is 10log10(Pmax/Pselected), including recorded noise floor. No current-vector noise-floor subtraction or normalization using hidden powers",
+  "invalid_values": "Reject a requested split containing nonpositive or nonfinite power; do not silently clip, drop or choose eligible rows using test outcomes",
+  "candidate_universe": "All64 measured receive-combining beams, scalar cost1 per distinct revealed value; this is a60GHz measurement study, not a live5G SSB execution",
+  "models": {
+    "primary": {"family": "relative Gaussian mixture", "components": 4, "reg_covar_db2": 0.25, "seed": 20261127, "n_init": 1, "max_iter": 200, "cache_max_masks": 256},
+    "ablation": {"family": "relative Gaussian", "shrinkage": 0.1, "cache_max_masks": 256}
+  },
+  "model_selection": "None on scenario8 calibration/test. Both model families and all settings fixed here; training is per scenario on its training sequences only",
+  "acquisition": {"rule": "UCB", "beta": 1.0, "initial_beam": "largest training mean log-power", "max_adaptive_queries": 16, "count_includes_initial": true, "unresolved_after_query16": "Acquire all remaining48 powers, charge64total and return measured maximum", "q_independent_path": true},
+  "primary_target": {"delta_db": 3.0, "alpha": 0.05, "unit": "complete vehicle sequence", "failure_event": "At least one row in the sequence has returned-beam regret>3dB", "calibration": "Take maximum row critical score within each calibration sequence, then corrected conformal rank over21 sequence scores. At5%, rank21 equals the largest calibration sequence score, with a strict numerical guard"},
+  "formal_assumption": "Exchangeability of calibration and new vehicle sequences conditional on fixed training; no independence of rows within a sequence is required. Source-order separation alone does not establish this assumption",
+  "comparators": [
+    "Same fixed model/path with simultaneous path residual score, maximized within each calibration sequence",
+    "Fixed relative Gaussian with exactly the same terminal and path calibration rules",
+    "One-shot candidate-set adapter after two paid training-ranked beams, same models and group-calibrated own terminal critical score",
+    "Fixed-budget adaptive policy on each same UCB path; choose the corrected sequence-rank of minimum sufficient prefix costs, allowed costs1..16 or64",
+    "Training mean-power rank, with sequence-calibrated prefix length",
+    "Training-only greedy coverage rank, with sequence-calibrated prefix length",
+    "Full64scan"
+  ],
+  "greedy_static_rank": "For each predeclared delta, add the beam covering most still-uncovered training vectors within delta of their measured best; ties lower training mean regret, then beam index. Once no new vectors are covered, retain the same deterministic tie rule. Calibration chooses prefix length only, not order",
+  "secondary": {
+    "delta_db": [1.0,3.0,6.0],
+    "alpha": [0.01,0.05,0.10],
+    "row_pooled_calibration_ablation": "Also apply corrected rank to individual row critical scores and path residuals, explicitly without a group guarantee; report both row and sequence risks",
+    "small_group_fallback": "If corrected sequence rank exceeds the number of calibration sequences, return fullscan as the known zero-recorded-loss fallback",
+    "metrics": ["mean scalar queries", "fraction of64 saved", "fullscan fallback fraction", "row violation count/rate", "sequence-any-failure count/rate", "per-sequence cost/risk", "mean/p95/p99/max regret"]
+  },
+  "fairness": "All methods use the same rows,64 candidates, training/calibration partitions and charge initialization. No GPS, true-best label, hidden current powers or free verification at inference. Batch rounds and sequential feedback latency are not equated with scalar-query counts",
+  "freezing": "Before opening scenario8 test powers, seal code/model hashes and all calibration-selected thresholds/budgets. Scenario1 remains development; do not silently change the declared scenario8 configuration based on it",
+  "success_reporting": "Report primary sequence5% target and all failures. Do not select a new threshold or model from test curves. A secondary success cannot replace a failed primary. No claim of first general CRC, generic GMM or Bayesian beam search",
+  "data_handling": "Use the publicly provided author arrays for research, retain source and licence wording, and provide a pinned downloader for reproduction without assuming an unrestricted blanket data redistribution licence"
+}

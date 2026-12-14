@@ -1,0 +1,40 @@
+{
+  "operators": [
+    "A",
+    "B",
+    "C"
+  ],
+  "data_splits_loaded": [
+    "validation"
+  ],
+  "models_fitted": 0,
+  "test_data_accessed": false,
+  "initial_counts": [
+    1,
+    2
+  ],
+  "deltas": [
+    1.0,
+    3.0,
+    6.0
+  ],
+  "alphas": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "calibration_modes": [
+    "critical",
+    "worst_day_critical"
+  ],
+  "model_grid": "6 Gaussian + 8 relative GMM + 1 masked boosting, existing fitted models",
+  "source_sha256": {
+    "batch_baseline.py": "52a313dac44ba566eb2b64217c4bf3a4b5e9a9226aebc787c48016c0c17a72db",
+    "run_batch_development.py": "4a5144d951026503b767299e4bffc7dc2ee566d45495db581e604404b2d9faee",
+    "calibration.py": "a0bbca946ff7d3f7e3a3c840fbbef04ddd714078dfd4c9c15a3d2950de5cab4d",
+    "benchmark/primitives.py": "ff968457315cc81379d36c6d28ceb4b6ebe703338844f36f3827ae3f974c1566",
+    "run_development.py": "70bd838e896adf45cdb200c74f54459c8713d1e26efac8505197c19b580e448b"
+  },
+  "elapsed_seconds": 7.016110163000121,
+  "not_reproduction": "One-shot candidate-set adapter inspired by SCAN-BEST; scalar paid power inputs and dB regret replace the original sub-6 GHz channel input and rate loss"
+}

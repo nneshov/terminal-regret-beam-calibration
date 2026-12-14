@@ -1,0 +1,8 @@
+[
+  {
+    "id": "masked_boosting",
+    "family": "masked_boosting",
+    "kind": "boosting",
+    "fit_seconds": 3.3349469650001993
+  }
+]

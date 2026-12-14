@@ -1,0 +1,17 @@
+{
+  "development/A/validation_selected.csv": "6b345f606c8c986c43205b8bd2e103cddf4753dbbe66ab48b7ee30322c3f5d04",
+  "development_boosting/A/validation_selected.csv": "7285574fcee19e5d241586506aeaccde814e9969409adeb904d6fb2b2ed025b4",
+  "development_mixture_exact/A/validation_selected.csv": "ab1e26167157f1eb0ef836e35e59d4ebe5d4fad6f2f7a66dabdd26b5b740bb93",
+  "development_batch/A/validation_selected.json": "48440cb4f9ea599da6e36593c99f61adc52f523a67dd570b804892630381f976",
+  "development/A/static_validation_selected.csv": "b6159a176884b3c1c0ac0d3b1622a789521a1cef789652738d410bc9df064b8c",
+  "development/B/validation_selected.csv": "581530a3cca28a3e722b276c3e4af15b3834b6008335f8093bd5e8b0c3e7786a",
+  "development_boosting/B/validation_selected.csv": "3f5aee7ed82e70ac5706a94424c3cbd9abee8679690b09a0982f2ae3e059a7cb",
+  "development_mixture_exact/B/validation_selected.csv": "93a82259b5d4ca3b86914052c43abd7b742120d863b681be6d22ff5e3ef20245",
+  "development_batch/B/validation_selected.json": "41ed893af710556be85afe684917b6a6c3e46517334d7fa073a6d76cd709c5a9",
+  "development/B/static_validation_selected.csv": "b70fadf0a814c76398968fe23e2ee6f7bd2893beb12bf3dead675feda2029ec8",
+  "development/C/validation_selected.csv": "65c15573781f02b4018863f1983deca21e4a3e2ababd72662ad141ae293b0922",
+  "development_boosting/C/validation_selected.csv": "a06b702d197cc9a50b54070060aebecab1e481ac6f12cfc859e063f971cefc66",
+  "development_mixture_exact/C/validation_selected.csv": "643f27d12fd7ea7b6e7dd5eb671405d60ad0f5cdb6f7c6c773a6088ef9319403",
+  "development_batch/C/validation_selected.json": "183c3dc803543429098ed175190fb20e1627a649678bbe71b48de85d6706ad7f",
+  "development/C/static_validation_selected.csv": "1f63753a3e3c9110701e6b071ff443f953683141f4901f5da287bcf310df3625"
+}

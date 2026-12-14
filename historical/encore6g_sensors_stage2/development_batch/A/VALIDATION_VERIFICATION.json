@@ -1,0 +1,744 @@
+{
+  "operator": "A",
+  "split": "validation",
+  "n_rows": 5118,
+  "n_beams": 6,
+  "dates": [
+    "2024-08-30",
+    "2024-10-13",
+    "2024-10-14"
+  ],
+  "models_loaded": 15,
+  "models_fitted": 0,
+  "test_data_accessed": false,
+  "configurations": 30,
+  "result_rows": 540,
+  "selected_rows": 72,
+  "identity_comparisons": 4145580,
+  "identity_checks": [
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 1,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 1,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 1,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 2,
+      "delta": 1.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 2,
+      "delta": 3.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    },
+    {
+      "model_id": "masked_boosting",
+      "initial_count": 2,
+      "delta": 6.0,
+      "identity_passed": true,
+      "comparisons": 46062
+    }
+  ],
+  "model_sources": [
+    {
+      "model_id": "gaussian_absolute_s0.01",
+      "family": "gaussian_absolute",
+      "sha256": "6dfddb695064de7b596d3ab12f7fa04cec0941f540f57ffb8665a4cef3e4c98e",
+      "path": "models/A/gaussian_absolute_s0.01.joblib"
+    },
+    {
+      "model_id": "gaussian_absolute_s0.1",
+      "family": "gaussian_absolute",
+      "sha256": "3f86649bfb97fb64d6bacb55d4aa369da7eaa90ee65440edf663a791b190a83c",
+      "path": "models/A/gaussian_absolute_s0.1.joblib"
+    },
+    {
+      "model_id": "gaussian_absolute_s0.3",
+      "family": "gaussian_absolute",
+      "sha256": "c7202cfe4bd735310383cf2ce832c16e62d58bb7704bc4feafdccd3663862dbf",
+      "path": "models/A/gaussian_absolute_s0.3.joblib"
+    },
+    {
+      "model_id": "gaussian_relative_s0.01",
+      "family": "gaussian_relative",
+      "sha256": "daefee6080c63e3804915bf5ff3a4f05c05c996bc7016491cf6fe066cbef302e",
+      "path": "models/A/gaussian_relative_s0.01.joblib"
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "family": "gaussian_relative",
+      "sha256": "456d689a8eda577d5a8837333ac49611937ea59f3d857075b9e79e54837b3358",
+      "path": "models/A/gaussian_relative_s0.1.joblib"
+    },
+    {
+      "model_id": "gaussian_relative_s0.3",
+      "family": "gaussian_relative",
+      "sha256": "e103d322dd8dd26c8aa132a241ed05d4e3a49d22d336b508a0dfd8391b41b1b1",
+      "path": "models/A/gaussian_relative_s0.3.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k1_r0.25",
+      "family": "mixture_relative",
+      "sha256": "3f890f229b9827318f8255dc37e048918adf19ef3c47318a6fe0127e471d9a8b",
+      "path": "models/A/mixture_relative_k1_r0.25.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k1_r1",
+      "family": "mixture_relative",
+      "sha256": "786c5dd39cf5806191a407f2af05f86e2eae757e6b34098dbeabb5d14ff34338",
+      "path": "models/A/mixture_relative_k1_r1.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k2_r0.25",
+      "family": "mixture_relative",
+      "sha256": "4560eb196db7bbc884a7a86dbc4fd0a9bc0e3bae4bf00c40623615d923c1885a",
+      "path": "models/A/mixture_relative_k2_r0.25.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k2_r1",
+      "family": "mixture_relative",
+      "sha256": "09ac0de8034589234bde610abfcd435fef09f7020b86484599e9e7efa6700540",
+      "path": "models/A/mixture_relative_k2_r1.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "family": "mixture_relative",
+      "sha256": "87cd4480cf461fb283af8e03f19b73f6a256545bb9f788f131c01a01619d6cf2",
+      "path": "models/A/mixture_relative_k4_r0.25.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k4_r1",
+      "family": "mixture_relative",
+      "sha256": "65be55c03c98dc608e2ae6a843859990673ac4fe14313182697a7ade7febfb65",
+      "path": "models/A/mixture_relative_k4_r1.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k8_r0.25",
+      "family": "mixture_relative",
+      "sha256": "aa569b3c468e75749e08f4e367974c7a9b072ac48736e2c7fccd262407e5af66",
+      "path": "models/A/mixture_relative_k8_r0.25.joblib"
+    },
+    {
+      "model_id": "mixture_relative_k8_r1",
+      "family": "mixture_relative",
+      "sha256": "3998fbf2d3febd548b44c200fa31482f6ceaf8169ba5e75f1c84c6b3e20e6860",
+      "path": "models/A/mixture_relative_k8_r1.joblib"
+    },
+    {
+      "model_id": "masked_boosting",
+      "family": "masked_boosting",
+      "sha256": "d8adb0d36f2f7fda002507dfa5800ece42697ea02cc2680c73df0037218b6d73",
+      "path": "models/A/masked_boosting.joblib"
+    }
+  ],
+  "selection_rule": "Within model family/calibration/delta/alpha: feasible risk, then minimum mean queries, violation rate, mean regret, configuration order",
+  "interpretation": "Empirical choices: validation data both calibrates q and selects configuration"
+}

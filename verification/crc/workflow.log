@@ -1,0 +1,3 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+direct_crc : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/verify_direct_crc_equivalence.py --stage2 $EXTRACTED_RELEASE/historical/encore6g_sensors_stage2 --out $RUNS/crc/diagnostic
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

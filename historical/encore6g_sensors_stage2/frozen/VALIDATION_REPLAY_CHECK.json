@@ -1,0 +1,7757 @@
+{
+  "passed": true,
+  "checked_policies": 1107,
+  "policies_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33",
+  "data_access": "validation only, no test arrays",
+  "checks": [
+    {
+      "policy_id": "p0000",
+      "operator": "A",
+      "mean_queries": 4.613716295427902,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0001",
+      "operator": "A",
+      "mean_queries": 4.05978898007034,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0002",
+      "operator": "A",
+      "mean_queries": 3.659046502540055,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0003",
+      "operator": "A",
+      "mean_queries": 4.415396639312231,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0004",
+      "operator": "A",
+      "mean_queries": 3.8446658851113718,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0005",
+      "operator": "A",
+      "mean_queries": 3.4036733098866745,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0006",
+      "operator": "A",
+      "mean_queries": 4.19030871434154,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0007",
+      "operator": "A",
+      "mean_queries": 3.36146932395467,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0008",
+      "operator": "A",
+      "mean_queries": 2.8993747557639704,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0009",
+      "operator": "A",
+      "mean_queries": 5.740132864400156,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0010",
+      "operator": "A",
+      "mean_queries": 5.450566627588902,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0011",
+      "operator": "A",
+      "mean_queries": 5.27178585384916,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0012",
+      "operator": "A",
+      "mean_queries": 5.622899570144588,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0013",
+      "operator": "A",
+      "mean_queries": 5.254982415005862,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0014",
+      "operator": "A",
+      "mean_queries": 5.026182102383744,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0015",
+      "operator": "A",
+      "mean_queries": 5.346424384525205,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0016",
+      "operator": "A",
+      "mean_queries": 4.816139116842517,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0017",
+      "operator": "A",
+      "mean_queries": 4.476944118796405,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0018",
+      "operator": "A",
+      "mean_queries": 4.649667838999609,
+      "violation_rate": 0.009378663540445486,
+      "passed": true
+    },
+    {
+      "policy_id": "p0019",
+      "operator": "A",
+      "mean_queries": 4.0803048065650644,
+      "violation_rate": 0.04669792887846815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0020",
+      "operator": "A",
+      "mean_queries": 3.656506447831184,
+      "violation_rate": 0.09984368894099258,
+      "passed": true
+    },
+    {
+      "policy_id": "p0021",
+      "operator": "A",
+      "mean_queries": 4.458772958186792,
+      "violation_rate": 0.008597108245408363,
+      "passed": true
+    },
+    {
+      "policy_id": "p0022",
+      "operator": "A",
+      "mean_queries": 3.8501367721766315,
+      "violation_rate": 0.04904259476357952,
+      "passed": true
+    },
+    {
+      "policy_id": "p0023",
+      "operator": "A",
+      "mean_queries": 3.4529112934740134,
+      "violation_rate": 0.09671746776084408,
+      "passed": true
+    },
+    {
+      "policy_id": "p0024",
+      "operator": "A",
+      "mean_queries": 4.232317311449785,
+      "violation_rate": 0.00996483001172333,
+      "passed": true
+    },
+    {
+      "policy_id": "p0025",
+      "operator": "A",
+      "mean_queries": 3.4077764751856194,
+      "violation_rate": 0.04669792887846815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0026",
+      "operator": "A",
+      "mean_queries": 2.9357170769831966,
+      "violation_rate": 0.09456819069949199,
+      "passed": true
+    },
+    {
+      "policy_id": "p0027",
+      "operator": "A",
+      "mean_queries": 4.756545525595936,
+      "violation_rate": 0.00605705353653771,
+      "passed": true
+    },
+    {
+      "policy_id": "p0028",
+      "operator": "A",
+      "mean_queries": 4.1205549042594765,
+      "violation_rate": 0.047479484173505275,
+      "passed": true
+    },
+    {
+      "policy_id": "p0029",
+      "operator": "A",
+      "mean_queries": 3.7381789761625637,
+      "violation_rate": 0.0974990230558812,
+      "passed": true
+    },
+    {
+      "policy_id": "p0030",
+      "operator": "A",
+      "mean_queries": 4.647713950762016,
+      "violation_rate": 0.0042985541227041815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0031",
+      "operator": "A",
+      "mean_queries": 3.898007033997655,
+      "violation_rate": 0.04806565064478312,
+      "passed": true
+    },
+    {
+      "policy_id": "p0032",
+      "operator": "A",
+      "mean_queries": 3.463266901133255,
+      "violation_rate": 0.09495896834701055,
+      "passed": true
+    },
+    {
+      "policy_id": "p0033",
+      "operator": "A",
+      "mean_queries": 4.570926143024619,
+      "violation_rate": 0.0023446658851113715,
+      "passed": true
+    },
+    {
+      "policy_id": "p0034",
+      "operator": "A",
+      "mean_queries": 3.5021492770613523,
+      "violation_rate": 0.04689331770222743,
+      "passed": true
+    },
+    {
+      "policy_id": "p0035",
+      "operator": "A",
+      "mean_queries": 3.040250097694412,
+      "violation_rate": 0.09671746776084408,
+      "passed": true
+    },
+    {
+      "policy_id": "p0036",
+      "operator": "A",
+      "mean_queries": 5.115084017194216,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0037",
+      "operator": "A",
+      "mean_queries": 4.49452911293474,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0038",
+      "operator": "A",
+      "mean_queries": 4.175849941383353,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0039",
+      "operator": "A",
+      "mean_queries": 4.985345838218054,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0040",
+      "operator": "A",
+      "mean_queries": 4.345447440406409,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0041",
+      "operator": "A",
+      "mean_queries": 3.942360296991012,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0042",
+      "operator": "A",
+      "mean_queries": 4.6867917155138725,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0043",
+      "operator": "A",
+      "mean_queries": 4.064282923016804,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0044",
+      "operator": "A",
+      "mean_queries": 3.7256740914419697,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0045",
+      "operator": "A",
+      "mean_queries": 5.953302071121532,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0046",
+      "operator": "A",
+      "mean_queries": 5.86674482219617,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0047",
+      "operator": "A",
+      "mean_queries": 5.7780382962094565,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0048",
+      "operator": "A",
+      "mean_queries": 5.92399374755764,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0049",
+      "operator": "A",
+      "mean_queries": 5.794646346228996,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0050",
+      "operator": "A",
+      "mean_queries": 5.67663149667839,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0051",
+      "operator": "A",
+      "mean_queries": 5.849159828057835,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0052",
+      "operator": "A",
+      "mean_queries": 5.651426338413443,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0053",
+      "operator": "A",
+      "mean_queries": 5.491402891754592,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0054",
+      "operator": "A",
+      "mean_queries": 5.1205549042594765,
+      "violation_rate": 0.009378663540445486,
+      "passed": true
+    },
+    {
+      "policy_id": "p0055",
+      "operator": "A",
+      "mean_queries": 4.576787807737397,
+      "violation_rate": 0.04298554122704181,
+      "passed": true
+    },
+    {
+      "policy_id": "p0056",
+      "operator": "A",
+      "mean_queries": 4.176436107854631,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0057",
+      "operator": "A",
+      "mean_queries": 5.019538882375928,
+      "violation_rate": 0.008597108245408363,
+      "passed": true
+    },
+    {
+      "policy_id": "p0058",
+      "operator": "A",
+      "mean_queries": 4.363032434544744,
+      "violation_rate": 0.047674872997264556,
+      "passed": true
+    },
+    {
+      "policy_id": "p0059",
+      "operator": "A",
+      "mean_queries": 4.060179757717859,
+      "violation_rate": 0.08264947245017586,
+      "passed": true
+    },
+    {
+      "policy_id": "p0060",
+      "operator": "A",
+      "mean_queries": 4.716100039077765,
+      "violation_rate": 0.009183274716686205,
+      "passed": true
+    },
+    {
+      "policy_id": "p0061",
+      "operator": "A",
+      "mean_queries": 4.0930050801094175,
+      "violation_rate": 0.04650254005470887,
+      "passed": true
+    },
+    {
+      "policy_id": "p0062",
+      "operator": "A",
+      "mean_queries": 3.7416959749902308,
+      "violation_rate": 0.0974990230558812,
+      "passed": true
+    },
+    {
+      "policy_id": "p0063",
+      "operator": "A",
+      "mean_queries": 5.153184837827276,
+      "violation_rate": 0.008401719421649082,
+      "passed": true
+    },
+    {
+      "policy_id": "p0064",
+      "operator": "A",
+      "mean_queries": 4.781555295037124,
+      "violation_rate": 0.02637749120750293,
+      "passed": true
+    },
+    {
+      "policy_id": "p0065",
+      "operator": "A",
+      "mean_queries": 4.373778819851505,
+      "violation_rate": 0.06604142243063697,
+      "passed": true
+    },
+    {
+      "policy_id": "p0066",
+      "operator": "A",
+      "mean_queries": 5.1180148495506055,
+      "violation_rate": 0.005861664712778429,
+      "passed": true
+    },
+    {
+      "policy_id": "p0067",
+      "operator": "A",
+      "mean_queries": 4.493942946463462,
+      "violation_rate": 0.0359515435717077,
+      "passed": true
+    },
+    {
+      "policy_id": "p0068",
+      "operator": "A",
+      "mean_queries": 4.090660414224306,
+      "violation_rate": 0.07776475185619383,
+      "passed": true
+    },
+    {
+      "policy_id": "p0069",
+      "operator": "A",
+      "mean_queries": 4.957014458772958,
+      "violation_rate": 0.0037123876514263384,
+      "passed": true
+    },
+    {
+      "policy_id": "p0070",
+      "operator": "A",
+      "mean_queries": 4.080695584212583,
+      "violation_rate": 0.04806565064478312,
+      "passed": true
+    },
+    {
+      "policy_id": "p0071",
+      "operator": "A",
+      "mean_queries": 3.7442360296991013,
+      "violation_rate": 0.09671746776084408,
+      "passed": true
+    },
+    {
+      "policy_id": "p0072",
+      "operator": "A",
+      "mean_queries": 4.594763579523251,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0073",
+      "operator": "A",
+      "mean_queries": 4.004689331770223,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0074",
+      "operator": "A",
+      "mean_queries": 3.6344275107463853,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0075",
+      "operator": "A",
+      "mean_queries": 4.398788589292693,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0076",
+      "operator": "A",
+      "mean_queries": 3.7985541227041812,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0077",
+      "operator": "A",
+      "mean_queries": 3.3751465416178195,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0078",
+      "operator": "A",
+      "mean_queries": 4.142243063696757,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0079",
+      "operator": "A",
+      "mean_queries": 3.3438843298163343,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0080",
+      "operator": "A",
+      "mean_queries": 2.8669402110199296,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0081",
+      "operator": "A",
+      "mean_queries": 5.706721375537319,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0082",
+      "operator": "A",
+      "mean_queries": 5.403673309886674,
+      "violation_rate": 0.0005861664712778429,
+      "passed": true
+    },
+    {
+      "policy_id": "p0083",
+      "operator": "A",
+      "mean_queries": 5.2026182102383745,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0084",
+      "operator": "A",
+      "mean_queries": 5.591832747166862,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0085",
+      "operator": "A",
+      "mean_queries": 5.199882766705745,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0086",
+      "operator": "A",
+      "mean_queries": 4.937866354044549,
+      "violation_rate": 0.0015631105900742479,
+      "passed": true
+    },
+    {
+      "policy_id": "p0087",
+      "operator": "A",
+      "mean_queries": 5.3432981633450565,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0088",
+      "operator": "A",
+      "mean_queries": 4.742477530285267,
+      "violation_rate": 0.0015631105900742479,
+      "passed": true
+    },
+    {
+      "policy_id": "p0089",
+      "operator": "A",
+      "mean_queries": 4.37749120750293,
+      "violation_rate": 0.006643220007815553,
+      "passed": true
+    },
+    {
+      "policy_id": "p0090",
+      "operator": "A",
+      "mean_queries": 4.620945681906995,
+      "violation_rate": 0.009183274716686205,
+      "passed": true
+    },
+    {
+      "policy_id": "p0091",
+      "operator": "A",
+      "mean_queries": 4.025595935912466,
+      "violation_rate": 0.047284095349745994,
+      "passed": true
+    },
+    {
+      "policy_id": "p0092",
+      "operator": "A",
+      "mean_queries": 3.6949980461117624,
+      "violation_rate": 0.09026963657678781,
+      "passed": true
+    },
+    {
+      "policy_id": "p0093",
+      "operator": "A",
+      "mean_queries": 4.43493552168816,
+      "violation_rate": 0.009378663540445486,
+      "passed": true
+    },
+    {
+      "policy_id": "p0094",
+      "operator": "A",
+      "mean_queries": 3.7979679562329034,
+      "violation_rate": 0.049824150058616644,
+      "passed": true
+    },
+    {
+      "policy_id": "p0095",
+      "operator": "A",
+      "mean_queries": 3.430441578741696,
+      "violation_rate": 0.09222352481438062,
+      "passed": true
+    },
+    {
+      "policy_id": "p0096",
+      "operator": "A",
+      "mean_queries": 4.184447049628761,
+      "violation_rate": 0.009183274716686205,
+      "passed": true
+    },
+    {
+      "policy_id": "p0097",
+      "operator": "A",
+      "mean_queries": 3.352286049237984,
+      "violation_rate": 0.04865181711606096,
+      "passed": true
+    },
+    {
+      "policy_id": "p0098",
+      "operator": "A",
+      "mean_queries": 2.8784681516217274,
+      "violation_rate": 0.09867135599843689,
+      "passed": true
+    },
+    {
+      "policy_id": "p0099",
+      "operator": "A",
+      "mean_queries": 4.9773348964439235,
+      "violation_rate": 0.0015631105900742479,
+      "passed": true
+    },
+    {
+      "policy_id": "p0100",
+      "operator": "A",
+      "mean_queries": 4.136381398983978,
+      "violation_rate": 0.0359515435717077,
+      "passed": true
+    },
+    {
+      "policy_id": "p0101",
+      "operator": "A",
+      "mean_queries": 3.8094958968347012,
+      "violation_rate": 0.07502930832356389,
+      "passed": true
+    },
+    {
+      "policy_id": "p0102",
+      "operator": "A",
+      "mean_queries": 4.668229777256741,
+      "violation_rate": 0.0029308323563892145,
+      "passed": true
+    },
+    {
+      "policy_id": "p0103",
+      "operator": "A",
+      "mean_queries": 3.9531066822977725,
+      "violation_rate": 0.03477921062915201,
+      "passed": true
+    },
+    {
+      "policy_id": "p0104",
+      "operator": "A",
+      "mean_queries": 3.5181711606096133,
+      "violation_rate": 0.07737397420867527,
+      "passed": true
+    },
+    {
+      "policy_id": "p0105",
+      "operator": "A",
+      "mean_queries": 4.494333724110981,
+      "violation_rate": 0.0035169988276670576,
+      "passed": true
+    },
+    {
+      "policy_id": "p0106",
+      "operator": "A",
+      "mean_queries": 3.630128956623681,
+      "violation_rate": 0.028917545916373584,
+      "passed": true
+    },
+    {
+      "policy_id": "p0107",
+      "operator": "A",
+      "mean_queries": 3.18483782727628,
+      "violation_rate": 0.07405236420476749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0108",
+      "operator": "A",
+      "mean_queries": 4.741500586166471,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0109",
+      "operator": "A",
+      "mean_queries": 4.081086361860102,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0110",
+      "operator": "A",
+      "mean_queries": 3.6901133255177805,
+      "violation_rate": 0.09867135599843689,
+      "passed": true
+    },
+    {
+      "policy_id": "p0111",
+      "operator": "A",
+      "mean_queries": 4.617819460726847,
+      "violation_rate": 0.009574052364204768,
+      "passed": true
+    },
+    {
+      "policy_id": "p0112",
+      "operator": "A",
+      "mean_queries": 3.8335287221570926,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0113",
+      "operator": "A",
+      "mean_queries": 3.4300508010941773,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0114",
+      "operator": "A",
+      "mean_queries": 4.383743649863228,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0115",
+      "operator": "A",
+      "mean_queries": 3.431223134036733,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0116",
+      "operator": "A",
+      "mean_queries": 2.9572098475967175,
+      "violation_rate": 0.09515435717076984,
+      "passed": true
+    },
+    {
+      "policy_id": "p0117",
+      "operator": "A",
+      "mean_queries": 5.962094568190699,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0118",
+      "operator": "A",
+      "mean_queries": 5.816334505666276,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0119",
+      "operator": "A",
+      "mean_queries": 5.70379054318093,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0120",
+      "operator": "A",
+      "mean_queries": 5.929855412270419,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0121",
+      "operator": "A",
+      "mean_queries": 5.72020320437671,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0122",
+      "operator": "A",
+      "mean_queries": 5.554708870652599,
+      "violation_rate": 0.0013677217663149667,
+      "passed": true
+    },
+    {
+      "policy_id": "p0123",
+      "operator": "A",
+      "mean_queries": 5.831379445095741,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0124",
+      "operator": "A",
+      "mean_queries": 5.49198905822587,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0125",
+      "operator": "A",
+      "mean_queries": 5.264556467370066,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0126",
+      "operator": "A",
+      "mean_queries": 4.771004298554122,
+      "violation_rate": 0.009574052364204768,
+      "passed": true
+    },
+    {
+      "policy_id": "p0127",
+      "operator": "A",
+      "mean_queries": 4.095349745994529,
+      "violation_rate": 0.047870261821023836,
+      "passed": true
+    },
+    {
+      "policy_id": "p0128",
+      "operator": "A",
+      "mean_queries": 3.7227432590855805,
+      "violation_rate": 0.09261430246189918,
+      "passed": true
+    },
+    {
+      "policy_id": "p0129",
+      "operator": "A",
+      "mean_queries": 4.637749120750293,
+      "violation_rate": 0.008401719421649082,
+      "passed": true
+    },
+    {
+      "policy_id": "p0130",
+      "operator": "A",
+      "mean_queries": 3.860296991012114,
+      "violation_rate": 0.04650254005470887,
+      "passed": true
+    },
+    {
+      "policy_id": "p0131",
+      "operator": "A",
+      "mean_queries": 3.4476357952325127,
+      "violation_rate": 0.09769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0132",
+      "operator": "A",
+      "mean_queries": 4.391754591637358,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0133",
+      "operator": "A",
+      "mean_queries": 3.477725674091442,
+      "violation_rate": 0.04552559593591247,
+      "passed": true
+    },
+    {
+      "policy_id": "p0134",
+      "operator": "A",
+      "mean_queries": 2.990230558812036,
+      "violation_rate": 0.09085580304806565,
+      "passed": true
+    },
+    {
+      "policy_id": "p0135",
+      "operator": "A",
+      "mean_queries": 5.166471277842907,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0136",
+      "operator": "A",
+      "mean_queries": 4.356193825713169,
+      "violation_rate": 0.029308323563892145,
+      "passed": true
+    },
+    {
+      "policy_id": "p0137",
+      "operator": "A",
+      "mean_queries": 3.7964048456428294,
+      "violation_rate": 0.08225869480265728,
+      "passed": true
+    },
+    {
+      "policy_id": "p0138",
+      "operator": "A",
+      "mean_queries": 4.990816725283314,
+      "violation_rate": 0.0035169988276670576,
+      "passed": true
+    },
+    {
+      "policy_id": "p0139",
+      "operator": "A",
+      "mean_queries": 4.243259085580305,
+      "violation_rate": 0.021297381789761625,
+      "passed": true
+    },
+    {
+      "policy_id": "p0140",
+      "operator": "A",
+      "mean_queries": 3.495701445877296,
+      "violation_rate": 0.09183274716686206,
+      "passed": true
+    },
+    {
+      "policy_id": "p0141",
+      "operator": "A",
+      "mean_queries": 4.707112153184838,
+      "violation_rate": 0.0035169988276670576,
+      "passed": true
+    },
+    {
+      "policy_id": "p0142",
+      "operator": "A",
+      "mean_queries": 3.7473622508792497,
+      "violation_rate": 0.038491598280578354,
+      "passed": true
+    },
+    {
+      "policy_id": "p0143",
+      "operator": "A",
+      "mean_queries": 3.0498241500586167,
+      "violation_rate": 0.08304025009769442,
+      "passed": true
+    },
+    {
+      "policy_id": "p0144",
+      "operator": "A",
+      "mean_queries": 4.448221961703791,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0145",
+      "operator": "A",
+      "mean_queries": 3.8452520515826496,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0146",
+      "operator": "A",
+      "mean_queries": 3.500781555295037,
+      "violation_rate": 0.09867135599843689,
+      "passed": true
+    },
+    {
+      "policy_id": "p0147",
+      "operator": "A",
+      "mean_queries": 4.237983587338804,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0148",
+      "operator": "A",
+      "mean_queries": 3.6096131301289565,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0149",
+      "operator": "A",
+      "mean_queries": 3.260062524423603,
+      "violation_rate": 0.09906213364595545,
+      "passed": true
+    },
+    {
+      "policy_id": "p0150",
+      "operator": "A",
+      "mean_queries": 3.9525205158264947,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0151",
+      "operator": "A",
+      "mean_queries": 3.239937475576397,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0152",
+      "operator": "A",
+      "mean_queries": 2.82883939038687,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0153",
+      "operator": "A",
+      "mean_queries": 5.184447049628761,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0154",
+      "operator": "A",
+      "mean_queries": 4.860687768659632,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0155",
+      "operator": "A",
+      "mean_queries": 4.615670183665494,
+      "violation_rate": 0.006447831184056272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0156",
+      "operator": "A",
+      "mean_queries": 5.033606877686596,
+      "violation_rate": 0.0005861664712778429,
+      "passed": true
+    },
+    {
+      "policy_id": "p0157",
+      "operator": "A",
+      "mean_queries": 4.617233294255569,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0158",
+      "operator": "A",
+      "mean_queries": 4.3458382180539274,
+      "violation_rate": 0.007033997655334115,
+      "passed": true
+    },
+    {
+      "policy_id": "p0159",
+      "operator": "A",
+      "mean_queries": 4.77999218444705,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0160",
+      "operator": "A",
+      "mean_queries": 4.257717858538491,
+      "violation_rate": 0.004103165298944901,
+      "passed": true
+    },
+    {
+      "policy_id": "p0161",
+      "operator": "A",
+      "mean_queries": 4.00801094177413,
+      "violation_rate": 0.008010941774130519,
+      "passed": true
+    },
+    {
+      "policy_id": "p0162",
+      "operator": "A",
+      "mean_queries": 4.440797186400938,
+      "violation_rate": 0.00996483001172333,
+      "passed": true
+    },
+    {
+      "policy_id": "p0163",
+      "operator": "A",
+      "mean_queries": 3.8501367721766315,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0164",
+      "operator": "A",
+      "mean_queries": 3.501367721766315,
+      "violation_rate": 0.0984759671746776,
+      "passed": true
+    },
+    {
+      "policy_id": "p0165",
+      "operator": "A",
+      "mean_queries": 4.239546697928878,
+      "violation_rate": 0.00996483001172333,
+      "passed": true
+    },
+    {
+      "policy_id": "p0166",
+      "operator": "A",
+      "mean_queries": 3.6422430636967564,
+      "violation_rate": 0.04611176240719031,
+      "passed": true
+    },
+    {
+      "policy_id": "p0167",
+      "operator": "A",
+      "mean_queries": 3.28800312622118,
+      "violation_rate": 0.09280969128565845,
+      "passed": true
+    },
+    {
+      "policy_id": "p0168",
+      "operator": "A",
+      "mean_queries": 3.926143024618992,
+      "violation_rate": 0.00996483001172333,
+      "passed": true
+    },
+    {
+      "policy_id": "p0169",
+      "operator": "A",
+      "mean_queries": 3.265728800312622,
+      "violation_rate": 0.04669792887846815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0170",
+      "operator": "A",
+      "mean_queries": 2.829620945681907,
+      "violation_rate": 0.09984368894099258,
+      "passed": true
+    },
+    {
+      "policy_id": "p0171",
+      "operator": "A",
+      "mean_queries": 4.734857366158656,
+      "violation_rate": 0.004689331770222743,
+      "passed": true
+    },
+    {
+      "policy_id": "p0172",
+      "operator": "A",
+      "mean_queries": 3.9560375146541618,
+      "violation_rate": 0.03966393122313404,
+      "passed": true
+    },
+    {
+      "policy_id": "p0173",
+      "operator": "A",
+      "mean_queries": 3.6135209066041423,
+      "violation_rate": 0.07737397420867527,
+      "passed": true
+    },
+    {
+      "policy_id": "p0174",
+      "operator": "A",
+      "mean_queries": 4.425166080500196,
+      "violation_rate": 0.005861664712778429,
+      "passed": true
+    },
+    {
+      "policy_id": "p0175",
+      "operator": "A",
+      "mean_queries": 3.6895271590465026,
+      "violation_rate": 0.04650254005470887,
+      "passed": true
+    },
+    {
+      "policy_id": "p0176",
+      "operator": "A",
+      "mean_queries": 3.3423212192262604,
+      "violation_rate": 0.08304025009769442,
+      "passed": true
+    },
+    {
+      "policy_id": "p0177",
+      "operator": "A",
+      "mean_queries": 4.091246580695584,
+      "violation_rate": 0.006447831184056272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0178",
+      "operator": "A",
+      "mean_queries": 3.3094958968347012,
+      "violation_rate": 0.04239937475576397,
+      "passed": true
+    },
+    {
+      "policy_id": "p0179",
+      "operator": "A",
+      "mean_queries": 2.897616256350137,
+      "violation_rate": 0.09222352481438062,
+      "passed": true
+    },
+    {
+      "policy_id": "p0180",
+      "operator": "A",
+      "mean_queries": 5.682493161391168,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0181",
+      "operator": "A",
+      "mean_queries": 5.0863618601016025,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0182",
+      "operator": "A",
+      "mean_queries": 4.598866744822196,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0183",
+      "operator": "A",
+      "mean_queries": 5.621727237202032,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0184",
+      "operator": "A",
+      "mean_queries": 4.985932004689332,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0185",
+      "operator": "A",
+      "mean_queries": 4.46463462289957,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0186",
+      "operator": "A",
+      "mean_queries": 5.490425947635795,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0187",
+      "operator": "A",
+      "mean_queries": 4.710042985541227,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0188",
+      "operator": "A",
+      "mean_queries": 4.1817116060961315,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0189",
+      "operator": "A",
+      "mean_queries": 5.692457991402891,
+      "violation_rate": 0.008987885892926924,
+      "passed": true
+    },
+    {
+      "policy_id": "p0190",
+      "operator": "A",
+      "mean_queries": 5.1842516608050015,
+      "violation_rate": 0.03946854239937476,
+      "passed": true
+    },
+    {
+      "policy_id": "p0191",
+      "operator": "A",
+      "mean_queries": 4.62250879249707,
+      "violation_rate": 0.09593591246580696,
+      "passed": true
+    },
+    {
+      "policy_id": "p0192",
+      "operator": "A",
+      "mean_queries": 5.657874169597499,
+      "violation_rate": 0.008792497069167644,
+      "passed": true
+    },
+    {
+      "policy_id": "p0193",
+      "operator": "A",
+      "mean_queries": 5.0074247753028525,
+      "violation_rate": 0.047479484173505275,
+      "passed": true
+    },
+    {
+      "policy_id": "p0194",
+      "operator": "A",
+      "mean_queries": 4.50801094177413,
+      "violation_rate": 0.0933958577569363,
+      "passed": true
+    },
+    {
+      "policy_id": "p0195",
+      "operator": "A",
+      "mean_queries": 5.500390777647518,
+      "violation_rate": 0.008987885892926924,
+      "passed": true
+    },
+    {
+      "policy_id": "p0196",
+      "operator": "A",
+      "mean_queries": 4.760453302071122,
+      "violation_rate": 0.04611176240719031,
+      "passed": true
+    },
+    {
+      "policy_id": "p0197",
+      "operator": "A",
+      "mean_queries": 4.251856193825713,
+      "violation_rate": 0.0924189136381399,
+      "passed": true
+    },
+    {
+      "policy_id": "p0198",
+      "operator": "A",
+      "mean_queries": 5.604142243063697,
+      "violation_rate": 0.009574052364204768,
+      "passed": true
+    },
+    {
+      "policy_id": "p0199",
+      "operator": "A",
+      "mean_queries": 4.938257131692067,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0200",
+      "operator": "A",
+      "mean_queries": 4.451738960531458,
+      "violation_rate": 0.09925752246971473,
+      "passed": true
+    },
+    {
+      "policy_id": "p0201",
+      "operator": "A",
+      "mean_queries": 5.570730754200859,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0202",
+      "operator": "A",
+      "mean_queries": 4.7295818679171555,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0203",
+      "operator": "A",
+      "mean_queries": 4.248534583821805,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0204",
+      "operator": "A",
+      "mean_queries": 5.227627979679562,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0205",
+      "operator": "A",
+      "mean_queries": 4.384915982805784,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0206",
+      "operator": "A",
+      "mean_queries": 3.6447831184056274,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0207",
+      "operator": "A",
+      "mean_queries": 5.841344275107464,
+      "violation_rate": 0.0027354435326299334,
+      "passed": true
+    },
+    {
+      "policy_id": "p0208",
+      "operator": "A",
+      "mean_queries": 5.1557248925361465,
+      "violation_rate": 0.03477921062915201,
+      "passed": true
+    },
+    {
+      "policy_id": "p0209",
+      "operator": "A",
+      "mean_queries": 4.689722547870262,
+      "violation_rate": 0.07131692067213756,
+      "passed": true
+    },
+    {
+      "policy_id": "p0210",
+      "operator": "A",
+      "mean_queries": 5.756936303243455,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0211",
+      "operator": "A",
+      "mean_queries": 4.944118796404846,
+      "violation_rate": 0.03380226651035561,
+      "passed": true
+    },
+    {
+      "policy_id": "p0212",
+      "operator": "A",
+      "mean_queries": 4.442555685814772,
+      "violation_rate": 0.07659241891363815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0213",
+      "operator": "A",
+      "mean_queries": 5.245017584994138,
+      "violation_rate": 0.009378663540445486,
+      "passed": true
+    },
+    {
+      "policy_id": "p0214",
+      "operator": "A",
+      "mean_queries": 4.464243845252051,
+      "violation_rate": 0.043767096522078934,
+      "passed": true
+    },
+    {
+      "policy_id": "p0215",
+      "operator": "A",
+      "mean_queries": 4.143415396639313,
+      "violation_rate": 0.07327080890973037,
+      "passed": true
+    },
+    {
+      "policy_id": "p0216",
+      "operator": "A",
+      "mean_queries": 5.6348182883939035,
+      "violation_rate": 0.009574052364204768,
+      "passed": true
+    },
+    {
+      "policy_id": "p0217",
+      "operator": "A",
+      "mean_queries": 4.985932004689332,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0218",
+      "operator": "A",
+      "mean_queries": 4.396053145760063,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0219",
+      "operator": "A",
+      "mean_queries": 5.534779210629152,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0220",
+      "operator": "A",
+      "mean_queries": 4.751270027354435,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0221",
+      "operator": "A",
+      "mean_queries": 4.169792887846815,
+      "violation_rate": 0.09925752246971473,
+      "passed": true
+    },
+    {
+      "policy_id": "p0222",
+      "operator": "A",
+      "mean_queries": 5.278819851504494,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0223",
+      "operator": "A",
+      "mean_queries": 4.376514263384134,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0224",
+      "operator": "A",
+      "mean_queries": 3.606486908948808,
+      "violation_rate": 0.09906213364595545,
+      "passed": true
+    },
+    {
+      "policy_id": "p0225",
+      "operator": "A",
+      "mean_queries": 5.7612348573661585,
+      "violation_rate": 0.003907776475185619,
+      "passed": true
+    },
+    {
+      "policy_id": "p0226",
+      "operator": "A",
+      "mean_queries": 5.262993356779992,
+      "violation_rate": 0.027354435326299335,
+      "passed": true
+    },
+    {
+      "policy_id": "p0227",
+      "operator": "A",
+      "mean_queries": 4.71199687377882,
+      "violation_rate": 0.0697538100820633,
+      "passed": true
+    },
+    {
+      "policy_id": "p0228",
+      "operator": "A",
+      "mean_queries": 5.703204376709652,
+      "violation_rate": 0.004493942946463462,
+      "passed": true
+    },
+    {
+      "policy_id": "p0229",
+      "operator": "A",
+      "mean_queries": 5.040250097694412,
+      "violation_rate": 0.03380226651035561,
+      "passed": true
+    },
+    {
+      "policy_id": "p0230",
+      "operator": "A",
+      "mean_queries": 4.337827276279797,
+      "violation_rate": 0.08030480656506447,
+      "passed": true
+    },
+    {
+      "policy_id": "p0231",
+      "operator": "A",
+      "mean_queries": 5.549237983587338,
+      "violation_rate": 0.0042985541227041815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0232",
+      "operator": "A",
+      "mean_queries": 4.4003516998827665,
+      "violation_rate": 0.04630715123094959,
+      "passed": true
+    },
+    {
+      "policy_id": "p0233",
+      "operator": "A",
+      "mean_queries": 3.852676826885502,
+      "violation_rate": 0.08284486127393513,
+      "passed": true
+    },
+    {
+      "policy_id": "p0234",
+      "operator": "A",
+      "mean_queries": 5.607659241891364,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0235",
+      "operator": "A",
+      "mean_queries": 4.911488862837046,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0236",
+      "operator": "A",
+      "mean_queries": 4.383939038686987,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0237",
+      "operator": "A",
+      "mean_queries": 5.506643220007816,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0238",
+      "operator": "A",
+      "mean_queries": 4.688940992575224,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0239",
+      "operator": "A",
+      "mean_queries": 4.124267291910903,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0240",
+      "operator": "A",
+      "mean_queries": 5.2118014849550605,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0241",
+      "operator": "A",
+      "mean_queries": 4.30441578741696,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0242",
+      "operator": "A",
+      "mean_queries": 3.5705353653771006,
+      "violation_rate": 0.09925752246971473,
+      "passed": true
+    },
+    {
+      "policy_id": "p0243",
+      "operator": "A",
+      "mean_queries": 5.8042203985932,
+      "violation_rate": 0.0035169988276670576,
+      "passed": true
+    },
+    {
+      "policy_id": "p0244",
+      "operator": "A",
+      "mean_queries": 5.1567018366549435,
+      "violation_rate": 0.03438843298163345,
+      "passed": true
+    },
+    {
+      "policy_id": "p0245",
+      "operator": "A",
+      "mean_queries": 4.615084017194216,
+      "violation_rate": 0.07346619773348964,
+      "passed": true
+    },
+    {
+      "policy_id": "p0246",
+      "operator": "A",
+      "mean_queries": 5.636186010160219,
+      "violation_rate": 0.0062524423602969914,
+      "passed": true
+    },
+    {
+      "policy_id": "p0247",
+      "operator": "A",
+      "mean_queries": 4.866354044548652,
+      "violation_rate": 0.037905431809300505,
+      "passed": true
+    },
+    {
+      "policy_id": "p0248",
+      "operator": "A",
+      "mean_queries": 4.315162172723721,
+      "violation_rate": 0.08167252833137945,
+      "passed": true
+    },
+    {
+      "policy_id": "p0249",
+      "operator": "A",
+      "mean_queries": 5.523642047674873,
+      "violation_rate": 0.004493942946463462,
+      "passed": true
+    },
+    {
+      "policy_id": "p0250",
+      "operator": "A",
+      "mean_queries": 4.3157483391949985,
+      "violation_rate": 0.0492379835873388,
+      "passed": true
+    },
+    {
+      "policy_id": "p0251",
+      "operator": "A",
+      "mean_queries": 3.7891754591637357,
+      "violation_rate": 0.088315748339195,
+      "passed": true
+    },
+    {
+      "policy_id": "p0252",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0253",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0254",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0255",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0256",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0257",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0258",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0259",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0260",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.07307542008597108,
+      "passed": true
+    },
+    {
+      "policy_id": "p0261",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0262",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0263",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0264",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0265",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.028722157092614303,
+      "passed": true
+    },
+    {
+      "policy_id": "p0266",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.06643220007815553,
+      "passed": true
+    },
+    {
+      "policy_id": "p0267",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0268",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0269",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.07971864009378664,
+      "passed": true
+    },
+    {
+      "policy_id": "p0279",
+      "operator": "A",
+      "mean_queries": 4.610590074247753,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0280",
+      "operator": "A",
+      "mean_queries": 5.7612348573661585,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0281",
+      "operator": "A",
+      "mean_queries": 5.043962485345838,
+      "violation_rate": 0.0015631105900742479,
+      "passed": true
+    },
+    {
+      "policy_id": "p0282",
+      "operator": "A",
+      "mean_queries": 5.815943728018757,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0283",
+      "operator": "A",
+      "mean_queries": 4.067213755373193,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0284",
+      "operator": "A",
+      "mean_queries": 5.487104337631887,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0285",
+      "operator": "A",
+      "mean_queries": 4.213169206721376,
+      "violation_rate": 0.03223915592028136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0286",
+      "operator": "A",
+      "mean_queries": 5.59241891363814,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0287",
+      "operator": "A",
+      "mean_queries": 3.680343884329816,
+      "violation_rate": 0.09925752246971473,
+      "passed": true
+    },
+    {
+      "policy_id": "p0288",
+      "operator": "A",
+      "mean_queries": 5.285658460336069,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0289",
+      "operator": "A",
+      "mean_queries": 3.842907385697538,
+      "violation_rate": 0.07698319656115671,
+      "passed": true
+    },
+    {
+      "policy_id": "p0290",
+      "operator": "A",
+      "mean_queries": 5.457209847596718,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0291",
+      "operator": "A",
+      "mean_queries": 4.4136381398983975,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0292",
+      "operator": "A",
+      "mean_queries": 5.6506447831184055,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0293",
+      "operator": "A",
+      "mean_queries": 4.692067213755373,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0294",
+      "operator": "A",
+      "mean_queries": 5.711606096131301,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0295",
+      "operator": "A",
+      "mean_queries": 3.82610394685424,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0296",
+      "operator": "A",
+      "mean_queries": 5.294060179757718,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0297",
+      "operator": "A",
+      "mean_queries": 4.025009769441188,
+      "violation_rate": 0.033020711215318486,
+      "passed": true
+    },
+    {
+      "policy_id": "p0298",
+      "operator": "A",
+      "mean_queries": 5.438452520515827,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0299",
+      "operator": "A",
+      "mean_queries": 3.4114888628370457,
+      "violation_rate": 0.09828057835091833,
+      "passed": true
+    },
+    {
+      "policy_id": "p0300",
+      "operator": "A",
+      "mean_queries": 5.04904259476358,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0301",
+      "operator": "A",
+      "mean_queries": 3.626611957796014,
+      "violation_rate": 0.0738569753810082,
+      "passed": true
+    },
+    {
+      "policy_id": "p0302",
+      "operator": "A",
+      "mean_queries": 5.25556858147714,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0303",
+      "operator": "A",
+      "mean_queries": 4.2118014849550605,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0304",
+      "operator": "A",
+      "mean_queries": 5.42672919109027,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0305",
+      "operator": "A",
+      "mean_queries": 4.560375146541618,
+      "violation_rate": 0.0019538882375928096,
+      "passed": true
+    },
+    {
+      "policy_id": "p0306",
+      "operator": "A",
+      "mean_queries": 5.521297381789761,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0307",
+      "operator": "A",
+      "mean_queries": 3.3718249316139115,
+      "violation_rate": 0.04943337241109808,
+      "passed": true
+    },
+    {
+      "policy_id": "p0308",
+      "operator": "A",
+      "mean_queries": 4.90758108636186,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0309",
+      "operator": "A",
+      "mean_queries": 3.766510355607659,
+      "violation_rate": 0.02598671355998437,
+      "passed": true
+    },
+    {
+      "policy_id": "p0310",
+      "operator": "A",
+      "mean_queries": 5.12504884720594,
+      "violation_rate": 0.00019538882375928098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0311",
+      "operator": "A",
+      "mean_queries": 2.9058225869480268,
+      "violation_rate": 0.09964830011723329,
+      "passed": true
+    },
+    {
+      "policy_id": "p0312",
+      "operator": "A",
+      "mean_queries": 4.5058616647127785,
+      "violation_rate": 0.0033216100039077765,
+      "passed": true
+    },
+    {
+      "policy_id": "p0313",
+      "operator": "A",
+      "mean_queries": 3.2147323173114497,
+      "violation_rate": 0.06291520125048847,
+      "passed": true
+    },
+    {
+      "policy_id": "p0314",
+      "operator": "A",
+      "mean_queries": 4.84251660805002,
+      "violation_rate": 0.0009769441187964048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0315",
+      "operator": "A",
+      "mean_queries": 4.51621727237202,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0316",
+      "operator": "A",
+      "mean_queries": 5.2010550996483005,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0317",
+      "operator": "A",
+      "mean_queries": 4.950371238765142,
+      "violation_rate": 0.0025400547088706526,
+      "passed": true
+    },
+    {
+      "policy_id": "p0318",
+      "operator": "A",
+      "mean_queries": 3.889214536928488,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0319",
+      "operator": "A",
+      "mean_queries": 4.86967565455256,
+      "violation_rate": 0.0031262211801484957,
+      "passed": true
+    },
+    {
+      "policy_id": "p0320",
+      "operator": "A",
+      "mean_queries": 3.970691676436108,
+      "violation_rate": 0.041422430636967565,
+      "passed": true
+    },
+    {
+      "policy_id": "p0321",
+      "operator": "A",
+      "mean_queries": 3.5388823759280967,
+      "violation_rate": 0.09906213364595545,
+      "passed": true
+    },
+    {
+      "policy_id": "p0322",
+      "operator": "A",
+      "mean_queries": 4.68210238374365,
+      "violation_rate": 0.006643220007815553,
+      "passed": true
+    },
+    {
+      "policy_id": "p0323",
+      "operator": "A",
+      "mean_queries": 3.670379054318093,
+      "violation_rate": 0.07659241891363815,
+      "passed": true
+    },
+    {
+      "policy_id": "p0324",
+      "operator": "A",
+      "mean_queries": 4.30988667448222,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0325",
+      "operator": "A",
+      "mean_queries": 5.050605705353654,
+      "violation_rate": 0.00039077764751856197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0326",
+      "operator": "A",
+      "mean_queries": 4.664712778429074,
+      "violation_rate": 0.0033216100039077765,
+      "passed": true
+    },
+    {
+      "policy_id": "p0327",
+      "operator": "A",
+      "mean_queries": 3.6484955060570536,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0328",
+      "operator": "A",
+      "mean_queries": 4.694021101992966,
+      "violation_rate": 0.0029308323563892145,
+      "passed": true
+    },
+    {
+      "policy_id": "p0329",
+      "operator": "A",
+      "mean_queries": 3.6903087143415396,
+      "violation_rate": 0.04572098475967175,
+      "passed": true
+    },
+    {
+      "policy_id": "p0330",
+      "operator": "A",
+      "mean_queries": 3.299726455646737,
+      "violation_rate": 0.09945291129347401,
+      "passed": true
+    },
+    {
+      "policy_id": "p0331",
+      "operator": "A",
+      "mean_queries": 4.490816725283314,
+      "violation_rate": 0.005666275889019148,
+      "passed": true
+    },
+    {
+      "policy_id": "p0332",
+      "operator": "A",
+      "mean_queries": 3.392145369284877,
+      "violation_rate": 0.08245408362641657,
+      "passed": true
+    },
+    {
+      "policy_id": "p0333",
+      "operator": "A",
+      "mean_queries": 3.9853458382180538,
+      "violation_rate": 0.009769441187964049,
+      "passed": true
+    },
+    {
+      "policy_id": "p0334",
+      "operator": "A",
+      "mean_queries": 4.816334505666276,
+      "violation_rate": 0.0007815552950371239,
+      "passed": true
+    },
+    {
+      "policy_id": "p0335",
+      "operator": "A",
+      "mean_queries": 4.685228604923799,
+      "violation_rate": 0.0013677217663149667,
+      "passed": true
+    },
+    {
+      "policy_id": "p0336",
+      "operator": "A",
+      "mean_queries": 3.301875732708089,
+      "violation_rate": 0.04962876123485736,
+      "passed": true
+    },
+    {
+      "policy_id": "p0337",
+      "operator": "A",
+      "mean_queries": 4.42653380226651,
+      "violation_rate": 0.0033216100039077765,
+      "passed": true
+    },
+    {
+      "policy_id": "p0338",
+      "operator": "A",
+      "mean_queries": 3.4482219617037906,
+      "violation_rate": 0.034974599452911294,
+      "passed": true
+    },
+    {
+      "policy_id": "p0339",
+      "operator": "A",
+      "mean_queries": 2.8382180539273154,
+      "violation_rate": 0.09925752246971473,
+      "passed": true
+    },
+    {
+      "policy_id": "p0340",
+      "operator": "A",
+      "mean_queries": 4.168034388432981,
+      "violation_rate": 0.005666275889019148,
+      "passed": true
+    },
+    {
+      "policy_id": "p0341",
+      "operator": "A",
+      "mean_queries": 2.9560375146541618,
+      "violation_rate": 0.08558030480656506,
+      "passed": true
+    },
+    {
+      "policy_id": "p0342",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0343",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.023055881203595155,
+      "passed": true
+    },
+    {
+      "policy_id": "p0344",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.023055881203595155,
+      "passed": true
+    },
+    {
+      "policy_id": "p0345",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0346",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.011332551778038297,
+      "passed": true
+    },
+    {
+      "policy_id": "p0347",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.06955842125830403,
+      "passed": true
+    },
+    {
+      "policy_id": "p0348",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.004103165298944901,
+      "passed": true
+    },
+    {
+      "policy_id": "p0349",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.03028526768268855,
+      "passed": true
+    },
+    {
+      "policy_id": "p0350",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.03028526768268855,
+      "passed": true
+    },
+    {
+      "policy_id": "p0351",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0352",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.02442360296991012,
+      "passed": true
+    },
+    {
+      "policy_id": "p0353",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.02442360296991012,
+      "passed": true
+    },
+    {
+      "policy_id": "p0354",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0355",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.012504884720593983,
+      "passed": true
+    },
+    {
+      "policy_id": "p0356",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.06350136772176632,
+      "passed": true
+    },
+    {
+      "policy_id": "p0357",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.004493942946463462,
+      "passed": true
+    },
+    {
+      "policy_id": "p0358",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.027549824150058615,
+      "passed": true
+    },
+    {
+      "policy_id": "p0359",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.027549824150058615,
+      "passed": true
+    },
+    {
+      "policy_id": "p0360",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0361",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.028722157092614303,
+      "passed": true
+    },
+    {
+      "policy_id": "p0362",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.028722157092614303,
+      "passed": true
+    },
+    {
+      "policy_id": "p0363",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0364",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.016021883548261038,
+      "passed": true
+    },
+    {
+      "policy_id": "p0365",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.0719030871434154,
+      "passed": true
+    },
+    {
+      "policy_id": "p0366",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.005861664712778429,
+      "passed": true
+    },
+    {
+      "policy_id": "p0367",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.031652989449003514,
+      "passed": true
+    },
+    {
+      "policy_id": "p0368",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.031652989449003514,
+      "passed": true
+    },
+    {
+      "policy_id": "p0369",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0370",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.023055881203595155,
+      "passed": true
+    },
+    {
+      "policy_id": "p0371",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.09710824540836265,
+      "passed": true
+    },
+    {
+      "policy_id": "p0372",
+      "operator": "A",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0373",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.01211410707307542,
+      "passed": true
+    },
+    {
+      "policy_id": "p0374",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.0625244236029699,
+      "passed": true
+    },
+    {
+      "policy_id": "p0375",
+      "operator": "A",
+      "mean_queries": 5.0,
+      "violation_rate": 0.003907776475185619,
+      "passed": true
+    },
+    {
+      "policy_id": "p0376",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.02618210238374365,
+      "passed": true
+    },
+    {
+      "policy_id": "p0377",
+      "operator": "A",
+      "mean_queries": 4.0,
+      "violation_rate": 0.02618210238374365,
+      "passed": true
+    },
+    {
+      "policy_id": "p0378",
+      "operator": "B",
+      "mean_queries": 6.32301013024602,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0379",
+      "operator": "B",
+      "mean_queries": 5.316642547033285,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0380",
+      "operator": "B",
+      "mean_queries": 4.721562952243126,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0381",
+      "operator": "B",
+      "mean_queries": 5.84081041968162,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0382",
+      "operator": "B",
+      "mean_queries": 4.744138929088278,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0383",
+      "operator": "B",
+      "mean_queries": 4.0503617945007235,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0384",
+      "operator": "B",
+      "mean_queries": 4.896671490593343,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0385",
+      "operator": "B",
+      "mean_queries": 3.501302460202605,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0386",
+      "operator": "B",
+      "mean_queries": 2.737192474674385,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0387",
+      "operator": "B",
+      "mean_queries": 7.749348769898697,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0388",
+      "operator": "B",
+      "mean_queries": 7.36671490593343,
+      "violation_rate": 0.0002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0389",
+      "operator": "B",
+      "mean_queries": 7.076700434153401,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0390",
+      "operator": "B",
+      "mean_queries": 7.486830680173662,
+      "violation_rate": 0.0002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0391",
+      "operator": "B",
+      "mean_queries": 6.8298118668596235,
+      "violation_rate": 0.0020260492040520984,
+      "passed": true
+    },
+    {
+      "policy_id": "p0392",
+      "operator": "B",
+      "mean_queries": 6.410130246020261,
+      "violation_rate": 0.0037626628075253256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0393",
+      "operator": "B",
+      "mean_queries": 6.7771345875542695,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0394",
+      "operator": "B",
+      "mean_queries": 5.611866859623734,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0395",
+      "operator": "B",
+      "mean_queries": 4.910564399421129,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0396",
+      "operator": "B",
+      "mean_queries": 6.2882778581765555,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0397",
+      "operator": "B",
+      "mean_queries": 5.349638205499277,
+      "violation_rate": 0.04775687409551375,
+      "passed": true
+    },
+    {
+      "policy_id": "p0398",
+      "operator": "B",
+      "mean_queries": 4.788133140376266,
+      "violation_rate": 0.09261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0399",
+      "operator": "B",
+      "mean_queries": 5.850940665701882,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0400",
+      "operator": "B",
+      "mean_queries": 4.749927641099855,
+      "violation_rate": 0.04891461649782923,
+      "passed": true
+    },
+    {
+      "policy_id": "p0401",
+      "operator": "B",
+      "mean_queries": 4.157742402315485,
+      "violation_rate": 0.09001447178002894,
+      "passed": true
+    },
+    {
+      "policy_id": "p0402",
+      "operator": "B",
+      "mean_queries": 4.9895803183791605,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0403",
+      "operator": "B",
+      "mean_queries": 3.6054992764109985,
+      "violation_rate": 0.04602026049204052,
+      "passed": true
+    },
+    {
+      "policy_id": "p0404",
+      "operator": "B",
+      "mean_queries": 2.807235890014472,
+      "violation_rate": 0.09261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0405",
+      "operator": "B",
+      "mean_queries": 6.518089725036179,
+      "violation_rate": 0.005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0406",
+      "operator": "B",
+      "mean_queries": 5.334587554269175,
+      "violation_rate": 0.048046309696092616,
+      "passed": true
+    },
+    {
+      "policy_id": "p0407",
+      "operator": "B",
+      "mean_queries": 4.749059334298119,
+      "violation_rate": 0.09609261939218523,
+      "passed": true
+    },
+    {
+      "policy_id": "p0408",
+      "operator": "B",
+      "mean_queries": 5.849782923299566,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0409",
+      "operator": "B",
+      "mean_queries": 4.762373371924746,
+      "violation_rate": 0.04775687409551375,
+      "passed": true
+    },
+    {
+      "policy_id": "p0410",
+      "operator": "B",
+      "mean_queries": 4.081331403762663,
+      "violation_rate": 0.09667149059334298,
+      "passed": true
+    },
+    {
+      "policy_id": "p0411",
+      "operator": "B",
+      "mean_queries": 4.953690303907381,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0412",
+      "operator": "B",
+      "mean_queries": 3.5629522431259044,
+      "violation_rate": 0.047178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0413",
+      "operator": "B",
+      "mean_queries": 2.770767004341534,
+      "violation_rate": 0.09609261939218523,
+      "passed": true
+    },
+    {
+      "policy_id": "p0414",
+      "operator": "B",
+      "mean_queries": 7.038784370477568,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0415",
+      "operator": "B",
+      "mean_queries": 6.231837916063676,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0416",
+      "operator": "B",
+      "mean_queries": 5.640231548480463,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0417",
+      "operator": "B",
+      "mean_queries": 6.810998552821997,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0418",
+      "operator": "B",
+      "mean_queries": 5.88712011577424,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0419",
+      "operator": "B",
+      "mean_queries": 5.199710564399421,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0420",
+      "operator": "B",
+      "mean_queries": 6.3953690303907385,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0421",
+      "operator": "B",
+      "mean_queries": 4.991316931982634,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0422",
+      "operator": "B",
+      "mean_queries": 4.155137481910275,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0423",
+      "operator": "B",
+      "mean_queries": 7.9287988422575975,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0424",
+      "operator": "B",
+      "mean_queries": 7.761794500723589,
+      "violation_rate": 0.0005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0425",
+      "operator": "B",
+      "mean_queries": 7.619392185238785,
+      "violation_rate": 0.0011577424023154848,
+      "passed": true
+    },
+    {
+      "policy_id": "p0426",
+      "operator": "B",
+      "mean_queries": 7.835600578871201,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0427",
+      "operator": "B",
+      "mean_queries": 7.501302460202605,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0428",
+      "operator": "B",
+      "mean_queries": 7.30506512301013,
+      "violation_rate": 0.0020260492040520984,
+      "passed": true
+    },
+    {
+      "policy_id": "p0429",
+      "operator": "B",
+      "mean_queries": 7.502170767004341,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0430",
+      "operator": "B",
+      "mean_queries": 6.861070911722142,
+      "violation_rate": 0.002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0431",
+      "operator": "B",
+      "mean_queries": 6.382923299565847,
+      "violation_rate": 0.010419681620839363,
+      "passed": true
+    },
+    {
+      "policy_id": "p0432",
+      "operator": "B",
+      "mean_queries": 7.041678726483357,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0433",
+      "operator": "B",
+      "mean_queries": 6.232127351664254,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0434",
+      "operator": "B",
+      "mean_queries": 5.666859623733719,
+      "violation_rate": 0.09696092619392185,
+      "passed": true
+    },
+    {
+      "policy_id": "p0435",
+      "operator": "B",
+      "mean_queries": 6.838205499276411,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0436",
+      "operator": "B",
+      "mean_queries": 6.008683068017366,
+      "violation_rate": 0.042257597684515195,
+      "passed": true
+    },
+    {
+      "policy_id": "p0437",
+      "operator": "B",
+      "mean_queries": 5.256729377713459,
+      "violation_rate": 0.0955137481910275,
+      "passed": true
+    },
+    {
+      "policy_id": "p0438",
+      "operator": "B",
+      "mean_queries": 6.450361794500724,
+      "violation_rate": 0.008104196816208394,
+      "passed": true
+    },
+    {
+      "policy_id": "p0439",
+      "operator": "B",
+      "mean_queries": 5.0231548480463095,
+      "violation_rate": 0.049204052098408106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0440",
+      "operator": "B",
+      "mean_queries": 4.200289435600578,
+      "violation_rate": 0.09696092619392185,
+      "passed": true
+    },
+    {
+      "policy_id": "p0441",
+      "operator": "B",
+      "mean_queries": 7.279884225759768,
+      "violation_rate": 0.004341534008683068,
+      "passed": true
+    },
+    {
+      "policy_id": "p0442",
+      "operator": "B",
+      "mean_queries": 6.263386396526773,
+      "violation_rate": 0.047178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0443",
+      "operator": "B",
+      "mean_queries": 5.714616497829233,
+      "violation_rate": 0.09204052098408104,
+      "passed": true
+    },
+    {
+      "policy_id": "p0444",
+      "operator": "B",
+      "mean_queries": 6.854703328509407,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0445",
+      "operator": "B",
+      "mean_queries": 5.894645441389291,
+      "violation_rate": 0.04833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0446",
+      "operator": "B",
+      "mean_queries": 5.228654124457308,
+      "violation_rate": 0.09725036179450072,
+      "passed": true
+    },
+    {
+      "policy_id": "p0447",
+      "operator": "B",
+      "mean_queries": 6.408972503617945,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0448",
+      "operator": "B",
+      "mean_queries": 5.040810419681621,
+      "violation_rate": 0.048046309696092616,
+      "passed": true
+    },
+    {
+      "policy_id": "p0449",
+      "operator": "B",
+      "mean_queries": 4.1973950795947905,
+      "violation_rate": 0.09753979739507959,
+      "passed": true
+    },
+    {
+      "policy_id": "p0450",
+      "operator": "B",
+      "mean_queries": 6.191606367583213,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0451",
+      "operator": "B",
+      "mean_queries": 5.213024602026049,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0452",
+      "operator": "B",
+      "mean_queries": 4.592764109985528,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0453",
+      "operator": "B",
+      "mean_queries": 5.666859623733719,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0454",
+      "operator": "B",
+      "mean_queries": 4.602315484804631,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0455",
+      "operator": "B",
+      "mean_queries": 3.914037626628075,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0456",
+      "operator": "B",
+      "mean_queries": 4.808393632416787,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0457",
+      "operator": "B",
+      "mean_queries": 3.4286541244573083,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0458",
+      "operator": "B",
+      "mean_queries": 2.662807525325615,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0459",
+      "operator": "B",
+      "mean_queries": 7.7180897250361795,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0460",
+      "operator": "B",
+      "mean_queries": 7.298697539797395,
+      "violation_rate": 0.0005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0461",
+      "operator": "B",
+      "mean_queries": 6.971056439942113,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0462",
+      "operator": "B",
+      "mean_queries": 7.439363241678726,
+      "violation_rate": 0.0002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0463",
+      "operator": "B",
+      "mean_queries": 6.755426917510854,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0464",
+      "operator": "B",
+      "mean_queries": 6.294356005788712,
+      "violation_rate": 0.0037626628075253256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0465",
+      "operator": "B",
+      "mean_queries": 6.688567293777135,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0466",
+      "operator": "B",
+      "mean_queries": 5.522720694645441,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0467",
+      "operator": "B",
+      "mean_queries": 4.7580318379160635,
+      "violation_rate": 0.010709117221418235,
+      "passed": true
+    },
+    {
+      "policy_id": "p0468",
+      "operator": "B",
+      "mean_queries": 6.18465991316932,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0469",
+      "operator": "B",
+      "mean_queries": 5.266570188133141,
+      "violation_rate": 0.046599131693198265,
+      "passed": true
+    },
+    {
+      "policy_id": "p0470",
+      "operator": "B",
+      "mean_queries": 4.626917510853835,
+      "violation_rate": 0.09725036179450072,
+      "passed": true
+    },
+    {
+      "policy_id": "p0471",
+      "operator": "B",
+      "mean_queries": 5.70506512301013,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0472",
+      "operator": "B",
+      "mean_queries": 4.66657018813314,
+      "violation_rate": 0.046888567293777134,
+      "passed": true
+    },
+    {
+      "policy_id": "p0473",
+      "operator": "B",
+      "mean_queries": 3.9493487698986973,
+      "violation_rate": 0.09667149059334298,
+      "passed": true
+    },
+    {
+      "policy_id": "p0474",
+      "operator": "B",
+      "mean_queries": 4.798263386396527,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0475",
+      "operator": "B",
+      "mean_queries": 3.446599131693198,
+      "violation_rate": 0.04891461649782923,
+      "passed": true
+    },
+    {
+      "policy_id": "p0476",
+      "operator": "B",
+      "mean_queries": 2.6839363241678726,
+      "violation_rate": 0.09840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0477",
+      "operator": "B",
+      "mean_queries": 6.28451519536903,
+      "violation_rate": 0.007814761215629523,
+      "passed": true
+    },
+    {
+      "policy_id": "p0478",
+      "operator": "B",
+      "mean_queries": 5.236758321273516,
+      "violation_rate": 0.04833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0479",
+      "operator": "B",
+      "mean_queries": 4.6127351664254705,
+      "violation_rate": 0.09811866859623734,
+      "passed": true
+    },
+    {
+      "policy_id": "p0480",
+      "operator": "B",
+      "mean_queries": 5.683357452966715,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0481",
+      "operator": "B",
+      "mean_queries": 4.657597684515196,
+      "violation_rate": 0.047178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0482",
+      "operator": "B",
+      "mean_queries": 3.9377713458755426,
+      "violation_rate": 0.09753979739507959,
+      "passed": true
+    },
+    {
+      "policy_id": "p0483",
+      "operator": "B",
+      "mean_queries": 4.8205499276411,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0484",
+      "operator": "B",
+      "mean_queries": 3.4604920405209842,
+      "violation_rate": 0.048046309696092616,
+      "passed": true
+    },
+    {
+      "policy_id": "p0485",
+      "operator": "B",
+      "mean_queries": 2.681041968162084,
+      "violation_rate": 0.09840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0486",
+      "operator": "B",
+      "mean_queries": 6.362952243125904,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0487",
+      "operator": "B",
+      "mean_queries": 5.185238784370478,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0488",
+      "operator": "B",
+      "mean_queries": 4.676121562952243,
+      "violation_rate": 0.09927641099855282,
+      "passed": true
+    },
+    {
+      "policy_id": "p0489",
+      "operator": "B",
+      "mean_queries": 6.109985528219971,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0490",
+      "operator": "B",
+      "mean_queries": 4.783212735166425,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0491",
+      "operator": "B",
+      "mean_queries": 3.965846599131693,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0492",
+      "operator": "B",
+      "mean_queries": 5.306801736613603,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0493",
+      "operator": "B",
+      "mean_queries": 3.5803183791606368,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0494",
+      "operator": "B",
+      "mean_queries": 2.660781476121563,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0495",
+      "operator": "B",
+      "mean_queries": 7.992764109985528,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0496",
+      "operator": "B",
+      "mean_queries": 7.89232995658466,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0497",
+      "operator": "B",
+      "mean_queries": 7.616208393632417,
+      "violation_rate": 0.0005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0498",
+      "operator": "B",
+      "mean_queries": 7.97163531114327,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0499",
+      "operator": "B",
+      "mean_queries": 7.644862518089725,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0500",
+      "operator": "B",
+      "mean_queries": 7.118668596237337,
+      "violation_rate": 0.0020260492040520984,
+      "passed": true
+    },
+    {
+      "policy_id": "p0501",
+      "operator": "B",
+      "mean_queries": 7.760926193921852,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0502",
+      "operator": "B",
+      "mean_queries": 6.852387843704776,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0503",
+      "operator": "B",
+      "mean_queries": 6.0205499276411,
+      "violation_rate": 0.004052098408104197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0504",
+      "operator": "B",
+      "mean_queries": 6.354269175108539,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0505",
+      "operator": "B",
+      "mean_queries": 5.2292329956584656,
+      "violation_rate": 0.04746743849493488,
+      "passed": true
+    },
+    {
+      "policy_id": "p0506",
+      "operator": "B",
+      "mean_queries": 4.763820549927641,
+      "violation_rate": 0.09290882778581766,
+      "passed": true
+    },
+    {
+      "policy_id": "p0507",
+      "operator": "B",
+      "mean_queries": 6.179739507959479,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0508",
+      "operator": "B",
+      "mean_queries": 4.876700434153401,
+      "violation_rate": 0.042547033285094064,
+      "passed": true
+    },
+    {
+      "policy_id": "p0509",
+      "operator": "B",
+      "mean_queries": 4.082778581765557,
+      "violation_rate": 0.09088277858176556,
+      "passed": true
+    },
+    {
+      "policy_id": "p0510",
+      "operator": "B",
+      "mean_queries": 5.351953690303907,
+      "violation_rate": 0.008683068017366137,
+      "passed": true
+    },
+    {
+      "policy_id": "p0511",
+      "operator": "B",
+      "mean_queries": 3.6049204052098407,
+      "violation_rate": 0.049204052098408106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0512",
+      "operator": "B",
+      "mean_queries": 2.669464544138929,
+      "violation_rate": 0.09927641099855282,
+      "passed": true
+    },
+    {
+      "policy_id": "p0513",
+      "operator": "B",
+      "mean_queries": 6.72561505065123,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0514",
+      "operator": "B",
+      "mean_queries": 5.590159189580318,
+      "violation_rate": 0.039652677279305354,
+      "passed": true
+    },
+    {
+      "policy_id": "p0515",
+      "operator": "B",
+      "mean_queries": 4.990159189580319,
+      "violation_rate": 0.06685962373371925,
+      "passed": true
+    },
+    {
+      "policy_id": "p0516",
+      "operator": "B",
+      "mean_queries": 6.636758321273517,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0517",
+      "operator": "B",
+      "mean_queries": 5.03068017366136,
+      "violation_rate": 0.03183791606367583,
+      "passed": true
+    },
+    {
+      "policy_id": "p0518",
+      "operator": "B",
+      "mean_queries": 4.384370477568741,
+      "violation_rate": 0.07149059334298119,
+      "passed": true
+    },
+    {
+      "policy_id": "p0519",
+      "operator": "B",
+      "mean_queries": 5.494645441389291,
+      "violation_rate": 0.00723589001447178,
+      "passed": true
+    },
+    {
+      "policy_id": "p0520",
+      "operator": "B",
+      "mean_queries": 4.118668596237337,
+      "violation_rate": 0.03328509406657019,
+      "passed": true
+    },
+    {
+      "policy_id": "p0521",
+      "operator": "B",
+      "mean_queries": 2.750795947901592,
+      "violation_rate": 0.09319826338639653,
+      "passed": true
+    },
+    {
+      "policy_id": "p0522",
+      "operator": "B",
+      "mean_queries": 5.799421128798842,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0523",
+      "operator": "B",
+      "mean_queries": 4.909696092619392,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0524",
+      "operator": "B",
+      "mean_queries": 4.403473227206947,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0525",
+      "operator": "B",
+      "mean_queries": 5.365267727930536,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0526",
+      "operator": "B",
+      "mean_queries": 4.323589001447178,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0527",
+      "operator": "B",
+      "mean_queries": 3.7204052098408105,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0528",
+      "operator": "B",
+      "mean_queries": 4.600289435600579,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0529",
+      "operator": "B",
+      "mean_queries": 3.4234442836468886,
+      "violation_rate": 0.04891461649782923,
+      "passed": true
+    },
+    {
+      "policy_id": "p0530",
+      "operator": "B",
+      "mean_queries": 2.6662807525325616,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0531",
+      "operator": "B",
+      "mean_queries": 7.640810419681621,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0532",
+      "operator": "B",
+      "mean_queries": 6.986685962373372,
+      "violation_rate": 0.0011577424023154848,
+      "passed": true
+    },
+    {
+      "policy_id": "p0533",
+      "operator": "B",
+      "mean_queries": 6.570477568740955,
+      "violation_rate": 0.0034732272069464545,
+      "passed": true
+    },
+    {
+      "policy_id": "p0534",
+      "operator": "B",
+      "mean_queries": 7.204630969609262,
+      "violation_rate": 0.0002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0535",
+      "operator": "B",
+      "mean_queries": 6.29232995658466,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0536",
+      "operator": "B",
+      "mean_queries": 5.8520984081041965,
+      "violation_rate": 0.005499276410998553,
+      "passed": true
+    },
+    {
+      "policy_id": "p0537",
+      "operator": "B",
+      "mean_queries": 6.221707670043416,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0538",
+      "operator": "B",
+      "mean_queries": 5.150506512301013,
+      "violation_rate": 0.004920405209840811,
+      "passed": true
+    },
+    {
+      "policy_id": "p0539",
+      "operator": "B",
+      "mean_queries": 4.650651230101302,
+      "violation_rate": 0.012735166425470333,
+      "passed": true
+    },
+    {
+      "policy_id": "p0540",
+      "operator": "B",
+      "mean_queries": 5.843994211287988,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0541",
+      "operator": "B",
+      "mean_queries": 4.934298118668596,
+      "violation_rate": 0.049204052098408106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0542",
+      "operator": "B",
+      "mean_queries": 4.412445730824891,
+      "violation_rate": 0.09869753979739508,
+      "passed": true
+    },
+    {
+      "policy_id": "p0543",
+      "operator": "B",
+      "mean_queries": 5.340665701881331,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0544",
+      "operator": "B",
+      "mean_queries": 4.34095513748191,
+      "violation_rate": 0.04862518089725036,
+      "passed": true
+    },
+    {
+      "policy_id": "p0545",
+      "operator": "B",
+      "mean_queries": 3.8028943560057886,
+      "violation_rate": 0.09782923299565846,
+      "passed": true
+    },
+    {
+      "policy_id": "p0546",
+      "operator": "B",
+      "mean_queries": 4.6301013024602025,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0547",
+      "operator": "B",
+      "mean_queries": 3.43589001447178,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0548",
+      "operator": "B",
+      "mean_queries": 2.678147612156295,
+      "violation_rate": 0.09985528219971057,
+      "passed": true
+    },
+    {
+      "policy_id": "p0549",
+      "operator": "B",
+      "mean_queries": 6.199710564399421,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0550",
+      "operator": "B",
+      "mean_queries": 4.98986975397974,
+      "violation_rate": 0.04312590448625181,
+      "passed": true
+    },
+    {
+      "policy_id": "p0551",
+      "operator": "B",
+      "mean_queries": 4.437337192474675,
+      "violation_rate": 0.09522431259044863,
+      "passed": true
+    },
+    {
+      "policy_id": "p0552",
+      "operator": "B",
+      "mean_queries": 5.501881331403762,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0553",
+      "operator": "B",
+      "mean_queries": 4.332850940665702,
+      "violation_rate": 0.04891461649782923,
+      "passed": true
+    },
+    {
+      "policy_id": "p0554",
+      "operator": "B",
+      "mean_queries": 3.7311143270622287,
+      "violation_rate": 0.09869753979739508,
+      "passed": true
+    },
+    {
+      "policy_id": "p0555",
+      "operator": "B",
+      "mean_queries": 4.7068017366136035,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0556",
+      "operator": "B",
+      "mean_queries": 3.464833574529667,
+      "violation_rate": 0.04833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0557",
+      "operator": "B",
+      "mean_queries": 2.683357452966715,
+      "violation_rate": 0.09898697539797395,
+      "passed": true
+    },
+    {
+      "policy_id": "p0558",
+      "operator": "B",
+      "mean_queries": 7.795947901591896,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0559",
+      "operator": "B",
+      "mean_queries": 7.337192474674385,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0560",
+      "operator": "B",
+      "mean_queries": 6.793921852387844,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0561",
+      "operator": "B",
+      "mean_queries": 7.749638205499276,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0562",
+      "operator": "B",
+      "mean_queries": 7.206946454413893,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0563",
+      "operator": "B",
+      "mean_queries": 6.462807525325615,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0564",
+      "operator": "B",
+      "mean_queries": 7.485383502170767,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0565",
+      "operator": "B",
+      "mean_queries": 6.547322720694646,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0566",
+      "operator": "B",
+      "mean_queries": 5.417076700434153,
+      "violation_rate": 0.09898697539797395,
+      "passed": true
+    },
+    {
+      "policy_id": "p0567",
+      "operator": "B",
+      "mean_queries": 7.850940665701882,
+      "violation_rate": 0.006367583212735167,
+      "passed": true
+    },
+    {
+      "policy_id": "p0568",
+      "operator": "B",
+      "mean_queries": 7.356874095513748,
+      "violation_rate": 0.047178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0569",
+      "operator": "B",
+      "mean_queries": 6.839942112879884,
+      "violation_rate": 0.094356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0570",
+      "operator": "B",
+      "mean_queries": 7.842547033285094,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0571",
+      "operator": "B",
+      "mean_queries": 7.282489146164978,
+      "violation_rate": 0.04544138929088278,
+      "passed": true
+    },
+    {
+      "policy_id": "p0572",
+      "operator": "B",
+      "mean_queries": 6.560926193921852,
+      "violation_rate": 0.0934876989869754,
+      "passed": true
+    },
+    {
+      "policy_id": "p0573",
+      "operator": "B",
+      "mean_queries": 7.519826338639652,
+      "violation_rate": 0.008683068017366137,
+      "passed": true
+    },
+    {
+      "policy_id": "p0574",
+      "operator": "B",
+      "mean_queries": 6.6509406657018815,
+      "violation_rate": 0.04573082489146165,
+      "passed": true
+    },
+    {
+      "policy_id": "p0575",
+      "operator": "B",
+      "mean_queries": 5.524167872648336,
+      "violation_rate": 0.09261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0576",
+      "operator": "B",
+      "mean_queries": 7.863096960926194,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0577",
+      "operator": "B",
+      "mean_queries": 7.3490593342981185,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0578",
+      "operator": "B",
+      "mean_queries": 6.7898697539797395,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0579",
+      "operator": "B",
+      "mean_queries": 7.832706222865412,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0580",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0581",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.07293777134587555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0582",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0583",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0584",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.05412445730824891,
+      "passed": true
+    },
+    {
+      "policy_id": "p0585",
+      "operator": "B",
+      "mean_queries": 7.907380607814761,
+      "violation_rate": 0.007814761215629523,
+      "passed": true
+    },
+    {
+      "policy_id": "p0586",
+      "operator": "B",
+      "mean_queries": 7.358900144717801,
+      "violation_rate": 0.04833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0587",
+      "operator": "B",
+      "mean_queries": 6.827206946454414,
+      "violation_rate": 0.09522431259044863,
+      "passed": true
+    },
+    {
+      "policy_id": "p0588",
+      "operator": "B",
+      "mean_queries": 7.833285094066571,
+      "violation_rate": 0.008972503617945007,
+      "passed": true
+    },
+    {
+      "policy_id": "p0589",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0590",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.07293777134587555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0591",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0592",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0593",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.05412445730824891,
+      "passed": true
+    },
+    {
+      "policy_id": "p0594",
+      "operator": "B",
+      "mean_queries": 7.833863965267728,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0595",
+      "operator": "B",
+      "mean_queries": 7.381186685962374,
+      "violation_rate": 0.049204052098408106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0596",
+      "operator": "B",
+      "mean_queries": 6.801447178002895,
+      "violation_rate": 0.09927641099855282,
+      "passed": true
+    },
+    {
+      "policy_id": "p0597",
+      "operator": "B",
+      "mean_queries": 7.781186685962373,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0598",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0599",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.08712011577424023,
+      "passed": true
+    },
+    {
+      "policy_id": "p0600",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.007525325615050651,
+      "passed": true
+    },
+    {
+      "policy_id": "p0601",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0602",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0603",
+      "operator": "B",
+      "mean_queries": 7.843415340086831,
+      "violation_rate": 0.008683068017366137,
+      "passed": true
+    },
+    {
+      "policy_id": "p0604",
+      "operator": "B",
+      "mean_queries": 7.402894356005789,
+      "violation_rate": 0.04573082489146165,
+      "passed": true
+    },
+    {
+      "policy_id": "p0605",
+      "operator": "B",
+      "mean_queries": 6.827785817655571,
+      "violation_rate": 0.09696092619392185,
+      "passed": true
+    },
+    {
+      "policy_id": "p0606",
+      "operator": "B",
+      "mean_queries": 7.783212735166425,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0607",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0608",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.08712011577424023,
+      "passed": true
+    },
+    {
+      "policy_id": "p0609",
+      "operator": "B",
+      "mean_queries": 7.694356005788712,
+      "violation_rate": 0.008393632416787264,
+      "passed": true
+    },
+    {
+      "policy_id": "p0610",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0611",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0612",
+      "operator": "B",
+      "mean_queries": 7.824602026049204,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0613",
+      "operator": "B",
+      "mean_queries": 7.199710564399421,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0614",
+      "operator": "B",
+      "mean_queries": 6.567293777134587,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0615",
+      "operator": "B",
+      "mean_queries": 7.723878437047757,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0616",
+      "operator": "B",
+      "mean_queries": 6.955137481910275,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0617",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.07293777134587555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0618",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0619",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0620",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.05412445730824891,
+      "passed": true
+    },
+    {
+      "policy_id": "p0621",
+      "operator": "B",
+      "mean_queries": 7.852966714905933,
+      "violation_rate": 0.008104196816208394,
+      "passed": true
+    },
+    {
+      "policy_id": "p0622",
+      "operator": "B",
+      "mean_queries": 7.232706222865413,
+      "violation_rate": 0.04630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0623",
+      "operator": "B",
+      "mean_queries": 6.650072358900145,
+      "violation_rate": 0.09377713458755427,
+      "passed": true
+    },
+    {
+      "policy_id": "p0624",
+      "operator": "B",
+      "mean_queries": 7.751374819102749,
+      "violation_rate": 0.008104196816208394,
+      "passed": true
+    },
+    {
+      "policy_id": "p0625",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0626",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.07293777134587555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0627",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0628",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03473227206946455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0629",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.05412445730824891,
+      "passed": true
+    },
+    {
+      "policy_id": "p0630",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0631",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0632",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.06367583212735166,
+      "passed": true
+    },
+    {
+      "policy_id": "p0633",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0634",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0635",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.0723589001447178,
+      "passed": true
+    },
+    {
+      "policy_id": "p0636",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0637",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.038205499276410995,
+      "passed": true
+    },
+    {
+      "policy_id": "p0638",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.08654124457308249,
+      "passed": true
+    },
+    {
+      "policy_id": "p0639",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0640",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.030680173661360347,
+      "passed": true
+    },
+    {
+      "policy_id": "p0641",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.08712011577424023,
+      "passed": true
+    },
+    {
+      "policy_id": "p0642",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.0011577424023154848,
+      "passed": true
+    },
+    {
+      "policy_id": "p0643",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.036468885672937774,
+      "passed": true
+    },
+    {
+      "policy_id": "p0644",
+      "operator": "B",
+      "mean_queries": 3.0,
+      "violation_rate": 0.0833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0645",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0646",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.022865412445730825,
+      "passed": true
+    },
+    {
+      "policy_id": "p0647",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.09261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0657",
+      "operator": "B",
+      "mean_queries": 6.224891461649783,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0658",
+      "operator": "B",
+      "mean_queries": 7.771635311143271,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0659",
+      "operator": "B",
+      "mean_queries": 6.578871201157742,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0660",
+      "operator": "B",
+      "mean_queries": 7.871201157742402,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0661",
+      "operator": "B",
+      "mean_queries": 5.3441389290882775,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0662",
+      "operator": "B",
+      "mean_queries": 7.380028943560058,
+      "violation_rate": 0.0005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0663",
+      "operator": "B",
+      "mean_queries": 5.354848046309696,
+      "violation_rate": 0.048046309696092616,
+      "passed": true
+    },
+    {
+      "policy_id": "p0664",
+      "operator": "B",
+      "mean_queries": 7.626049204052099,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0665",
+      "operator": "B",
+      "mean_queries": 4.692619392185239,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0666",
+      "operator": "B",
+      "mean_queries": 7.076700434153401,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0667",
+      "operator": "B",
+      "mean_queries": 4.716642547033285,
+      "violation_rate": 0.09725036179450072,
+      "passed": true
+    },
+    {
+      "policy_id": "p0668",
+      "operator": "B",
+      "mean_queries": 7.407235890014472,
+      "violation_rate": 0.0002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0669",
+      "operator": "B",
+      "mean_queries": 5.870622286541245,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0670",
+      "operator": "B",
+      "mean_queries": 7.531403762662808,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0671",
+      "operator": "B",
+      "mean_queries": 5.957742402315485,
+      "violation_rate": 0.008393632416787264,
+      "passed": true
+    },
+    {
+      "policy_id": "p0672",
+      "operator": "B",
+      "mean_queries": 7.693777134587554,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0673",
+      "operator": "B",
+      "mean_queries": 4.814182344428365,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0674",
+      "operator": "B",
+      "mean_queries": 6.893487698986975,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0675",
+      "operator": "B",
+      "mean_queries": 4.853545586107091,
+      "violation_rate": 0.04833574529667149,
+      "passed": true
+    },
+    {
+      "policy_id": "p0676",
+      "operator": "B",
+      "mean_queries": 7.290882778581765,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0677",
+      "operator": "B",
+      "mean_queries": 4.072937771345876,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0678",
+      "operator": "B",
+      "mean_queries": 6.4402315484804635,
+      "violation_rate": 0.004052098408104197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0679",
+      "operator": "B",
+      "mean_queries": 4.085094066570188,
+      "violation_rate": 0.09811866859623734,
+      "passed": true
+    },
+    {
+      "policy_id": "p0680",
+      "operator": "B",
+      "mean_queries": 6.937192474674385,
+      "violation_rate": 0.001447178002894356,
+      "passed": true
+    },
+    {
+      "policy_id": "p0681",
+      "operator": "B",
+      "mean_queries": 5.081041968162084,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0682",
+      "operator": "B",
+      "mean_queries": 6.885962373371925,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0683",
+      "operator": "B",
+      "mean_queries": 5.111722141823444,
+      "violation_rate": 0.009261939218523878,
+      "passed": true
+    },
+    {
+      "policy_id": "p0684",
+      "operator": "B",
+      "mean_queries": 7.189001447178003,
+      "violation_rate": 0.0008683068017366136,
+      "passed": true
+    },
+    {
+      "policy_id": "p0685",
+      "operator": "B",
+      "mean_queries": 3.6749638205499275,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0686",
+      "operator": "B",
+      "mean_queries": 5.733719247467438,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0687",
+      "operator": "B",
+      "mean_queries": 3.680752532561505,
+      "violation_rate": 0.04891461649782923,
+      "passed": true
+    },
+    {
+      "policy_id": "p0688",
+      "operator": "B",
+      "mean_queries": 6.411577424023155,
+      "violation_rate": 0.0011577424023154848,
+      "passed": true
+    },
+    {
+      "policy_id": "p0689",
+      "operator": "B",
+      "mean_queries": 2.786107091172214,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0690",
+      "operator": "B",
+      "mean_queries": 4.959189580318379,
+      "violation_rate": 0.011577424023154847,
+      "passed": true
+    },
+    {
+      "policy_id": "p0691",
+      "operator": "B",
+      "mean_queries": 2.808393632416787,
+      "violation_rate": 0.09753979739507959,
+      "passed": true
+    },
+    {
+      "policy_id": "p0692",
+      "operator": "B",
+      "mean_queries": 5.826917510853835,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0693",
+      "operator": "B",
+      "mean_queries": 5.994790159189581,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0694",
+      "operator": "B",
+      "mean_queries": 7.695513748191027,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0695",
+      "operator": "B",
+      "mean_queries": 6.494645441389291,
+      "violation_rate": 0.0037626628075253256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0696",
+      "operator": "B",
+      "mean_queries": 5.003183791606368,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0697",
+      "operator": "B",
+      "mean_queries": 7.102170767004342,
+      "violation_rate": 0.0005788712011577424,
+      "passed": true
+    },
+    {
+      "policy_id": "p0698",
+      "operator": "B",
+      "mean_queries": 5.139218523878437,
+      "violation_rate": 0.03994211287988422,
+      "passed": true
+    },
+    {
+      "policy_id": "p0699",
+      "operator": "B",
+      "mean_queries": 4.4616497829233,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0700",
+      "operator": "B",
+      "mean_queries": 6.645441389290883,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0701",
+      "operator": "B",
+      "mean_queries": 4.627785817655572,
+      "violation_rate": 0.08075253256150507,
+      "passed": true
+    },
+    {
+      "policy_id": "p0702",
+      "operator": "B",
+      "mean_queries": 5.60752532561505,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0703",
+      "operator": "B",
+      "mean_queries": 7.345586107091172,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0704",
+      "operator": "B",
+      "mean_queries": 6.205788712011578,
+      "violation_rate": 0.004341534008683068,
+      "passed": true
+    },
+    {
+      "policy_id": "p0705",
+      "operator": "B",
+      "mean_queries": 4.450072358900145,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0706",
+      "operator": "B",
+      "mean_queries": 6.453256150506513,
+      "violation_rate": 0.002894356005788712,
+      "passed": true
+    },
+    {
+      "policy_id": "p0707",
+      "operator": "B",
+      "mean_queries": 4.676121562952243,
+      "violation_rate": 0.03704775687409551,
+      "passed": true
+    },
+    {
+      "policy_id": "p0708",
+      "operator": "B",
+      "mean_queries": 3.835600578871201,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0709",
+      "operator": "B",
+      "mean_queries": 5.890882778581766,
+      "violation_rate": 0.006367583212735167,
+      "passed": true
+    },
+    {
+      "policy_id": "p0710",
+      "operator": "B",
+      "mean_queries": 3.9652677279305353,
+      "violation_rate": 0.08625180897250362,
+      "passed": true
+    },
+    {
+      "policy_id": "p0711",
+      "operator": "B",
+      "mean_queries": 4.89985528219971,
+      "violation_rate": 0.009551374819102749,
+      "passed": true
+    },
+    {
+      "policy_id": "p0712",
+      "operator": "B",
+      "mean_queries": 6.4575976845151954,
+      "violation_rate": 0.0020260492040520984,
+      "passed": true
+    },
+    {
+      "policy_id": "p0713",
+      "operator": "B",
+      "mean_queries": 5.029232995658466,
+      "violation_rate": 0.006946454413892909,
+      "passed": true
+    },
+    {
+      "policy_id": "p0714",
+      "operator": "B",
+      "mean_queries": 3.5947901591895803,
+      "violation_rate": 0.049493487698986975,
+      "passed": true
+    },
+    {
+      "policy_id": "p0715",
+      "operator": "B",
+      "mean_queries": 5.308827785817655,
+      "violation_rate": 0.004341534008683068,
+      "passed": true
+    },
+    {
+      "policy_id": "p0716",
+      "operator": "B",
+      "mean_queries": 3.862518089725036,
+      "violation_rate": 0.039363241678726485,
+      "passed": true
+    },
+    {
+      "policy_id": "p0717",
+      "operator": "B",
+      "mean_queries": 2.7004341534008685,
+      "violation_rate": 0.09956584659913169,
+      "passed": true
+    },
+    {
+      "policy_id": "p0718",
+      "operator": "B",
+      "mean_queries": 4.6622286541244575,
+      "violation_rate": 0.012445730824891461,
+      "passed": true
+    },
+    {
+      "policy_id": "p0719",
+      "operator": "B",
+      "mean_queries": 3.0208393632416786,
+      "violation_rate": 0.08104196816208394,
+      "passed": true
+    },
+    {
+      "policy_id": "p0720",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0721",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.01939218523878437,
+      "passed": true
+    },
+    {
+      "policy_id": "p0722",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.05151953690303907,
+      "passed": true
+    },
+    {
+      "policy_id": "p0723",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.005499276410998553,
+      "passed": true
+    },
+    {
+      "policy_id": "p0724",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.01939218523878437,
+      "passed": true
+    },
+    {
+      "policy_id": "p0725",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.05065123010130246,
+      "passed": true
+    },
+    {
+      "policy_id": "p0726",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.004630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0727",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.03733719247467439,
+      "passed": true
+    },
+    {
+      "policy_id": "p0728",
+      "operator": "B",
+      "mean_queries": 3.0,
+      "violation_rate": 0.09377713458755427,
+      "passed": true
+    },
+    {
+      "policy_id": "p0729",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0730",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.042547033285094064,
+      "passed": true
+    },
+    {
+      "policy_id": "p0731",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.042547033285094064,
+      "passed": true
+    },
+    {
+      "policy_id": "p0732",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.004052098408104197,
+      "passed": true
+    },
+    {
+      "policy_id": "p0733",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.04428364688856729,
+      "passed": true
+    },
+    {
+      "policy_id": "p0734",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.04428364688856729,
+      "passed": true
+    },
+    {
+      "policy_id": "p0735",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.009840810419681621,
+      "passed": true
+    },
+    {
+      "policy_id": "p0736",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.039363241678726485,
+      "passed": true
+    },
+    {
+      "policy_id": "p0737",
+      "operator": "B",
+      "mean_queries": 3.0,
+      "violation_rate": 0.09522431259044863,
+      "passed": true
+    },
+    {
+      "policy_id": "p0738",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0739",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.020839363241678725,
+      "passed": true
+    },
+    {
+      "policy_id": "p0740",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.05296671490593343,
+      "passed": true
+    },
+    {
+      "policy_id": "p0741",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0742",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.02431259044862518,
+      "passed": true
+    },
+    {
+      "policy_id": "p0743",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.05441389290882779,
+      "passed": true
+    },
+    {
+      "policy_id": "p0744",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.006367583212735167,
+      "passed": true
+    },
+    {
+      "policy_id": "p0745",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.04630969609261939,
+      "passed": true
+    },
+    {
+      "policy_id": "p0746",
+      "operator": "B",
+      "mean_queries": 3.0,
+      "violation_rate": 0.09001447178002894,
+      "passed": true
+    },
+    {
+      "policy_id": "p0747",
+      "operator": "B",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0748",
+      "operator": "B",
+      "mean_queries": 6.0,
+      "violation_rate": 0.037916063675832126,
+      "passed": true
+    },
+    {
+      "policy_id": "p0749",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.09811866859623734,
+      "passed": true
+    },
+    {
+      "policy_id": "p0750",
+      "operator": "B",
+      "mean_queries": 7.0,
+      "violation_rate": 0.0026049204052098407,
+      "passed": true
+    },
+    {
+      "policy_id": "p0751",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03994211287988422,
+      "passed": true
+    },
+    {
+      "policy_id": "p0752",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.03994211287988422,
+      "passed": true
+    },
+    {
+      "policy_id": "p0753",
+      "operator": "B",
+      "mean_queries": 5.0,
+      "violation_rate": 0.008104196816208394,
+      "passed": true
+    },
+    {
+      "policy_id": "p0754",
+      "operator": "B",
+      "mean_queries": 4.0,
+      "violation_rate": 0.03386396526772793,
+      "passed": true
+    },
+    {
+      "policy_id": "p0755",
+      "operator": "B",
+      "mean_queries": 3.0,
+      "violation_rate": 0.09464544138929089,
+      "passed": true
+    },
+    {
+      "policy_id": "p0756",
+      "operator": "C",
+      "mean_queries": 6.217935871743487,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0757",
+      "operator": "C",
+      "mean_queries": 5.30060120240481,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0758",
+      "operator": "C",
+      "mean_queries": 4.784068136272545,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0759",
+      "operator": "C",
+      "mean_queries": 5.99749498997996,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0760",
+      "operator": "C",
+      "mean_queries": 5.050100200400801,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0761",
+      "operator": "C",
+      "mean_queries": 4.37625250501002,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0762",
+      "operator": "C",
+      "mean_queries": 5.698897795591182,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0763",
+      "operator": "C",
+      "mean_queries": 4.594188376753507,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0764",
+      "operator": "C",
+      "mean_queries": 3.9984969939879758,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0765",
+      "operator": "C",
+      "mean_queries": 7.8962925851703405,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0766",
+      "operator": "C",
+      "mean_queries": 7.564128256513026,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0767",
+      "operator": "C",
+      "mean_queries": 7.294589178356714,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0768",
+      "operator": "C",
+      "mean_queries": 7.820641282565131,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0769",
+      "operator": "C",
+      "mean_queries": 7.259018036072145,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0770",
+      "operator": "C",
+      "mean_queries": 6.905310621242485,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0771",
+      "operator": "C",
+      "mean_queries": 7.580661322645291,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0772",
+      "operator": "C",
+      "mean_queries": 6.677354709418838,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0773",
+      "operator": "C",
+      "mean_queries": 6.231963927855712,
+      "violation_rate": 0.0045090180360721445,
+      "passed": true
+    },
+    {
+      "policy_id": "p0774",
+      "operator": "C",
+      "mean_queries": 6.203907815631262,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0775",
+      "operator": "C",
+      "mean_queries": 5.337675350701403,
+      "violation_rate": 0.048597194388777555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0776",
+      "operator": "C",
+      "mean_queries": 4.812625250501002,
+      "violation_rate": 0.09769539078156313,
+      "passed": true
+    },
+    {
+      "policy_id": "p0777",
+      "operator": "C",
+      "mean_queries": 5.998997995991984,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0778",
+      "operator": "C",
+      "mean_queries": 5.109218436873747,
+      "violation_rate": 0.04609218436873747,
+      "passed": true
+    },
+    {
+      "policy_id": "p0779",
+      "operator": "C",
+      "mean_queries": 4.408817635270541,
+      "violation_rate": 0.09619238476953908,
+      "passed": true
+    },
+    {
+      "policy_id": "p0780",
+      "operator": "C",
+      "mean_queries": 5.7434869739478955,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0781",
+      "operator": "C",
+      "mean_queries": 4.635771543086173,
+      "violation_rate": 0.04759519038076152,
+      "passed": true
+    },
+    {
+      "policy_id": "p0782",
+      "operator": "C",
+      "mean_queries": 4.073647294589178,
+      "violation_rate": 0.09118236472945891,
+      "passed": true
+    },
+    {
+      "policy_id": "p0783",
+      "operator": "C",
+      "mean_queries": 6.333667334669339,
+      "violation_rate": 0.006513026052104208,
+      "passed": true
+    },
+    {
+      "policy_id": "p0784",
+      "operator": "C",
+      "mean_queries": 5.382264529058117,
+      "violation_rate": 0.045090180360721446,
+      "passed": true
+    },
+    {
+      "policy_id": "p0785",
+      "operator": "C",
+      "mean_queries": 4.95190380761523,
+      "violation_rate": 0.0841683366733467,
+      "passed": true
+    },
+    {
+      "policy_id": "p0786",
+      "operator": "C",
+      "mean_queries": 6.102705410821644,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0787",
+      "operator": "C",
+      "mean_queries": 5.265531062124248,
+      "violation_rate": 0.037575150300601205,
+      "passed": true
+    },
+    {
+      "policy_id": "p0788",
+      "operator": "C",
+      "mean_queries": 4.69438877755511,
+      "violation_rate": 0.07915831663326653,
+      "passed": true
+    },
+    {
+      "policy_id": "p0789",
+      "operator": "C",
+      "mean_queries": 5.787074148296593,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0790",
+      "operator": "C",
+      "mean_queries": 4.814128256513026,
+      "violation_rate": 0.04458917835671343,
+      "passed": true
+    },
+    {
+      "policy_id": "p0791",
+      "operator": "C",
+      "mean_queries": 4.026052104208417,
+      "violation_rate": 0.0966933867735471,
+      "passed": true
+    },
+    {
+      "policy_id": "p0792",
+      "operator": "C",
+      "mean_queries": 6.789579158316633,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0793",
+      "operator": "C",
+      "mean_queries": 5.784569138276553,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0794",
+      "operator": "C",
+      "mean_queries": 5.124749498997996,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0795",
+      "operator": "C",
+      "mean_queries": 6.692384769539078,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0796",
+      "operator": "C",
+      "mean_queries": 5.3702404809619235,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0797",
+      "operator": "C",
+      "mean_queries": 4.68937875751503,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0798",
+      "operator": "C",
+      "mean_queries": 6.284569138276553,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0799",
+      "operator": "C",
+      "mean_queries": 4.8216432865731464,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0800",
+      "operator": "C",
+      "mean_queries": 4.140280561122244,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0801",
+      "operator": "C",
+      "mean_queries": 7.981963927855712,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0802",
+      "operator": "C",
+      "mean_queries": 7.885771543086173,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0803",
+      "operator": "C",
+      "mean_queries": 7.758016032064128,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0804",
+      "operator": "C",
+      "mean_queries": 7.962925851703407,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0805",
+      "operator": "C",
+      "mean_queries": 7.787074148296593,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0806",
+      "operator": "C",
+      "mean_queries": 7.541583166332665,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0807",
+      "operator": "C",
+      "mean_queries": 7.907815631262525,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0808",
+      "operator": "C",
+      "mean_queries": 7.475951903807616,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0809",
+      "operator": "C",
+      "mean_queries": 6.977454909819639,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0810",
+      "operator": "C",
+      "mean_queries": 6.855210420841684,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0811",
+      "operator": "C",
+      "mean_queries": 5.7920841683366735,
+      "violation_rate": 0.04759519038076152,
+      "passed": true
+    },
+    {
+      "policy_id": "p0812",
+      "operator": "C",
+      "mean_queries": 5.247995991983968,
+      "violation_rate": 0.0841683366733467,
+      "passed": true
+    },
+    {
+      "policy_id": "p0813",
+      "operator": "C",
+      "mean_queries": 6.713927855711423,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0814",
+      "operator": "C",
+      "mean_queries": 5.452404809619239,
+      "violation_rate": 0.045591182364729456,
+      "passed": true
+    },
+    {
+      "policy_id": "p0815",
+      "operator": "C",
+      "mean_queries": 4.731462925851703,
+      "violation_rate": 0.09619238476953908,
+      "passed": true
+    },
+    {
+      "policy_id": "p0816",
+      "operator": "C",
+      "mean_queries": 6.31312625250501,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0817",
+      "operator": "C",
+      "mean_queries": 4.930861723446894,
+      "violation_rate": 0.04008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p0818",
+      "operator": "C",
+      "mean_queries": 4.24498997995992,
+      "violation_rate": 0.09318637274549098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0819",
+      "operator": "C",
+      "mean_queries": 7.373246492985972,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0820",
+      "operator": "C",
+      "mean_queries": 6.225951903807616,
+      "violation_rate": 0.028557114228456915,
+      "passed": true
+    },
+    {
+      "policy_id": "p0821",
+      "operator": "C",
+      "mean_queries": 5.266533066132265,
+      "violation_rate": 0.08166332665330661,
+      "passed": true
+    },
+    {
+      "policy_id": "p0822",
+      "operator": "C",
+      "mean_queries": 7.352705410821644,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0823",
+      "operator": "C",
+      "mean_queries": 5.827154308617234,
+      "violation_rate": 0.028557114228456915,
+      "passed": true
+    },
+    {
+      "policy_id": "p0824",
+      "operator": "C",
+      "mean_queries": 4.959919839679359,
+      "violation_rate": 0.07665330661322645,
+      "passed": true
+    },
+    {
+      "policy_id": "p0825",
+      "operator": "C",
+      "mean_queries": 6.905811623246493,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0826",
+      "operator": "C",
+      "mean_queries": 5.268036072144288,
+      "violation_rate": 0.029559118236472944,
+      "passed": true
+    },
+    {
+      "policy_id": "p0827",
+      "operator": "C",
+      "mean_queries": 4.3937875751503,
+      "violation_rate": 0.08066132264529058,
+      "passed": true
+    },
+    {
+      "policy_id": "p0828",
+      "operator": "C",
+      "mean_queries": 6.11372745490982,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0829",
+      "operator": "C",
+      "mean_queries": 5.132264529058117,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0830",
+      "operator": "C",
+      "mean_queries": 4.561122244488978,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0831",
+      "operator": "C",
+      "mean_queries": 5.8997995991983965,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0832",
+      "operator": "C",
+      "mean_queries": 4.75751503006012,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0833",
+      "operator": "C",
+      "mean_queries": 4.193386773547094,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0834",
+      "operator": "C",
+      "mean_queries": 5.430861723446894,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0835",
+      "operator": "C",
+      "mean_queries": 4.296593186372745,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0836",
+      "operator": "C",
+      "mean_queries": 3.650300601202405,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0837",
+      "operator": "C",
+      "mean_queries": 7.831663326653307,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0838",
+      "operator": "C",
+      "mean_queries": 7.5030060120240485,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0839",
+      "operator": "C",
+      "mean_queries": 7.099198396793587,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0840",
+      "operator": "C",
+      "mean_queries": 7.719438877755511,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0841",
+      "operator": "C",
+      "mean_queries": 7.210420841683367,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0842",
+      "operator": "C",
+      "mean_queries": 6.659819639278557,
+      "violation_rate": 0.002004008016032064,
+      "passed": true
+    },
+    {
+      "policy_id": "p0843",
+      "operator": "C",
+      "mean_queries": 7.438376753507014,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0844",
+      "operator": "C",
+      "mean_queries": 6.583667334669339,
+      "violation_rate": 0.003006012024048096,
+      "passed": true
+    },
+    {
+      "policy_id": "p0845",
+      "operator": "C",
+      "mean_queries": 5.900801603206413,
+      "violation_rate": 0.0070140280561122245,
+      "passed": true
+    },
+    {
+      "policy_id": "p0846",
+      "operator": "C",
+      "mean_queries": 6.115230460921843,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0847",
+      "operator": "C",
+      "mean_queries": 5.197895791583166,
+      "violation_rate": 0.04659318637274549,
+      "passed": true
+    },
+    {
+      "policy_id": "p0848",
+      "operator": "C",
+      "mean_queries": 4.583667334669339,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0849",
+      "operator": "C",
+      "mean_queries": 5.816633266533066,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0850",
+      "operator": "C",
+      "mean_queries": 4.802104208416834,
+      "violation_rate": 0.048597194388777555,
+      "passed": true
+    },
+    {
+      "policy_id": "p0851",
+      "operator": "C",
+      "mean_queries": 4.222945891783567,
+      "violation_rate": 0.09769539078156313,
+      "passed": true
+    },
+    {
+      "policy_id": "p0852",
+      "operator": "C",
+      "mean_queries": 5.427354709418838,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0853",
+      "operator": "C",
+      "mean_queries": 4.343687374749499,
+      "violation_rate": 0.04809619238476954,
+      "passed": true
+    },
+    {
+      "policy_id": "p0854",
+      "operator": "C",
+      "mean_queries": 3.715430861723447,
+      "violation_rate": 0.09318637274549098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0855",
+      "operator": "C",
+      "mean_queries": 6.537575150300601,
+      "violation_rate": 0.005511022044088177,
+      "passed": true
+    },
+    {
+      "policy_id": "p0856",
+      "operator": "C",
+      "mean_queries": 5.339178356713427,
+      "violation_rate": 0.034569138276553106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0857",
+      "operator": "C",
+      "mean_queries": 4.789579158316633,
+      "violation_rate": 0.08016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0858",
+      "operator": "C",
+      "mean_queries": 6.005511022044089,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0859",
+      "operator": "C",
+      "mean_queries": 5.158817635270541,
+      "violation_rate": 0.02755511022044088,
+      "passed": true
+    },
+    {
+      "policy_id": "p0860",
+      "operator": "C",
+      "mean_queries": 4.489478957915832,
+      "violation_rate": 0.06963927855711423,
+      "passed": true
+    },
+    {
+      "policy_id": "p0861",
+      "operator": "C",
+      "mean_queries": 5.738476953907815,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p0862",
+      "operator": "C",
+      "mean_queries": 4.561623246492986,
+      "violation_rate": 0.03857715430861723,
+      "passed": true
+    },
+    {
+      "policy_id": "p0863",
+      "operator": "C",
+      "mean_queries": 3.8557114228456912,
+      "violation_rate": 0.08216432865731463,
+      "passed": true
+    },
+    {
+      "policy_id": "p0864",
+      "operator": "C",
+      "mean_queries": 6.575150300601202,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0865",
+      "operator": "C",
+      "mean_queries": 5.013527054108216,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0866",
+      "operator": "C",
+      "mean_queries": 4.447394789579159,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0867",
+      "operator": "C",
+      "mean_queries": 6.167334669338677,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0868",
+      "operator": "C",
+      "mean_queries": 4.730961923847695,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0869",
+      "operator": "C",
+      "mean_queries": 4.1062124248497,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0870",
+      "operator": "C",
+      "mean_queries": 5.9874749498997994,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0871",
+      "operator": "C",
+      "mean_queries": 4.291082164328658,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0872",
+      "operator": "C",
+      "mean_queries": 3.536072144288577,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0873",
+      "operator": "C",
+      "mean_queries": 7.981462925851703,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0874",
+      "operator": "C",
+      "mean_queries": 7.807114228456914,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0875",
+      "operator": "C",
+      "mean_queries": 7.548597194388778,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p0876",
+      "operator": "C",
+      "mean_queries": 7.960921843687375,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0877",
+      "operator": "C",
+      "mean_queries": 7.666332665330661,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0878",
+      "operator": "C",
+      "mean_queries": 7.270040080160321,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p0879",
+      "operator": "C",
+      "mean_queries": 7.908817635270541,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0880",
+      "operator": "C",
+      "mean_queries": 7.291583166332665,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p0881",
+      "operator": "C",
+      "mean_queries": 6.567134268537074,
+      "violation_rate": 0.0035070140280561123,
+      "passed": true
+    },
+    {
+      "policy_id": "p0882",
+      "operator": "C",
+      "mean_queries": 6.524549098196393,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0883",
+      "operator": "C",
+      "mean_queries": 5.06312625250501,
+      "violation_rate": 0.047094188376753505,
+      "passed": true
+    },
+    {
+      "policy_id": "p0884",
+      "operator": "C",
+      "mean_queries": 4.502004008016032,
+      "violation_rate": 0.09468937875751503,
+      "passed": true
+    },
+    {
+      "policy_id": "p0885",
+      "operator": "C",
+      "mean_queries": 6.217434869739479,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0886",
+      "operator": "C",
+      "mean_queries": 4.744488977955911,
+      "violation_rate": 0.04759519038076152,
+      "passed": true
+    },
+    {
+      "policy_id": "p0887",
+      "operator": "C",
+      "mean_queries": 4.127755511022044,
+      "violation_rate": 0.09819639278557114,
+      "passed": true
+    },
+    {
+      "policy_id": "p0888",
+      "operator": "C",
+      "mean_queries": 5.884268537074148,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0889",
+      "operator": "C",
+      "mean_queries": 4.342685370741483,
+      "violation_rate": 0.047094188376753505,
+      "passed": true
+    },
+    {
+      "policy_id": "p0890",
+      "operator": "C",
+      "mean_queries": 3.6077154308617234,
+      "violation_rate": 0.09218436873747494,
+      "passed": true
+    },
+    {
+      "policy_id": "p0891",
+      "operator": "C",
+      "mean_queries": 7.2374749498997994,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0892",
+      "operator": "C",
+      "mean_queries": 5.146793587174349,
+      "violation_rate": 0.04158316633266533,
+      "passed": true
+    },
+    {
+      "policy_id": "p0893",
+      "operator": "C",
+      "mean_queries": 4.762024048096192,
+      "violation_rate": 0.07064128256513026,
+      "passed": true
+    },
+    {
+      "policy_id": "p0894",
+      "operator": "C",
+      "mean_queries": 7.044088176352705,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0895",
+      "operator": "C",
+      "mean_queries": 4.997995991983968,
+      "violation_rate": 0.033066132264529056,
+      "passed": true
+    },
+    {
+      "policy_id": "p0896",
+      "operator": "C",
+      "mean_queries": 4.4839679358717435,
+      "violation_rate": 0.06763527054108216,
+      "passed": true
+    },
+    {
+      "policy_id": "p0897",
+      "operator": "C",
+      "mean_queries": 7.000501002004008,
+      "violation_rate": 0.002004008016032064,
+      "passed": true
+    },
+    {
+      "policy_id": "p0898",
+      "operator": "C",
+      "mean_queries": 4.446392785571143,
+      "violation_rate": 0.04008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p0899",
+      "operator": "C",
+      "mean_queries": 3.814629258517034,
+      "violation_rate": 0.07264529058116233,
+      "passed": true
+    },
+    {
+      "policy_id": "p0900",
+      "operator": "C",
+      "mean_queries": 6.082164328657314,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0901",
+      "operator": "C",
+      "mean_queries": 4.989478957915832,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0902",
+      "operator": "C",
+      "mean_queries": 4.402805611222445,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0903",
+      "operator": "C",
+      "mean_queries": 5.844689378757515,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0904",
+      "operator": "C",
+      "mean_queries": 4.576653306613227,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0905",
+      "operator": "C",
+      "mean_queries": 4.051102204408818,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0906",
+      "operator": "C",
+      "mean_queries": 5.498997995991984,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0907",
+      "operator": "C",
+      "mean_queries": 4.101202404809619,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0908",
+      "operator": "C",
+      "mean_queries": 3.5516032064128256,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0909",
+      "operator": "C",
+      "mean_queries": 7.455410821643286,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p0910",
+      "operator": "C",
+      "mean_queries": 6.83316633266533,
+      "violation_rate": 0.004008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p0911",
+      "operator": "C",
+      "mean_queries": 6.341182364729459,
+      "violation_rate": 0.01002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p0912",
+      "operator": "C",
+      "mean_queries": 7.226452905811623,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0913",
+      "operator": "C",
+      "mean_queries": 6.480961923847695,
+      "violation_rate": 0.00501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0914",
+      "operator": "C",
+      "mean_queries": 5.979458917835672,
+      "violation_rate": 0.00751503006012024,
+      "passed": true
+    },
+    {
+      "policy_id": "p0915",
+      "operator": "C",
+      "mean_queries": 6.846192384769539,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p0916",
+      "operator": "C",
+      "mean_queries": 5.955410821643286,
+      "violation_rate": 0.006012024048096192,
+      "passed": true
+    },
+    {
+      "policy_id": "p0917",
+      "operator": "C",
+      "mean_queries": 5.4649298597194385,
+      "violation_rate": 0.013026052104208416,
+      "passed": true
+    },
+    {
+      "policy_id": "p0918",
+      "operator": "C",
+      "mean_queries": 6.090180360721443,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0919",
+      "operator": "C",
+      "mean_queries": 4.99749498997996,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0920",
+      "operator": "C",
+      "mean_queries": 4.4188376753507015,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0921",
+      "operator": "C",
+      "mean_queries": 5.767535070140281,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0922",
+      "operator": "C",
+      "mean_queries": 4.600701402805611,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0923",
+      "operator": "C",
+      "mean_queries": 4.068637274549098,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0924",
+      "operator": "C",
+      "mean_queries": 5.429358717434869,
+      "violation_rate": 0.009519038076152305,
+      "passed": true
+    },
+    {
+      "policy_id": "p0925",
+      "operator": "C",
+      "mean_queries": 4.117735470941883,
+      "violation_rate": 0.04959919839679359,
+      "passed": true
+    },
+    {
+      "policy_id": "p0926",
+      "operator": "C",
+      "mean_queries": 3.5871743486973946,
+      "violation_rate": 0.09619238476953908,
+      "passed": true
+    },
+    {
+      "policy_id": "p0927",
+      "operator": "C",
+      "mean_queries": 6.135771543086173,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0928",
+      "operator": "C",
+      "mean_queries": 5.193386773547094,
+      "violation_rate": 0.041082164328657314,
+      "passed": true
+    },
+    {
+      "policy_id": "p0929",
+      "operator": "C",
+      "mean_queries": 4.5350701402805615,
+      "violation_rate": 0.08316633266533066,
+      "passed": true
+    },
+    {
+      "policy_id": "p0930",
+      "operator": "C",
+      "mean_queries": 5.867234468937876,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0931",
+      "operator": "C",
+      "mean_queries": 4.915831663326653,
+      "violation_rate": 0.034569138276553106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0932",
+      "operator": "C",
+      "mean_queries": 4.25751503006012,
+      "violation_rate": 0.07565130260521043,
+      "passed": true
+    },
+    {
+      "policy_id": "p0933",
+      "operator": "C",
+      "mean_queries": 5.705911823647295,
+      "violation_rate": 0.006513026052104208,
+      "passed": true
+    },
+    {
+      "policy_id": "p0934",
+      "operator": "C",
+      "mean_queries": 4.422845691382766,
+      "violation_rate": 0.034569138276553106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0935",
+      "operator": "C",
+      "mean_queries": 3.744488977955912,
+      "violation_rate": 0.07965931863727455,
+      "passed": true
+    },
+    {
+      "policy_id": "p0936",
+      "operator": "C",
+      "mean_queries": 7.683366733466934,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0937",
+      "operator": "C",
+      "mean_queries": 6.717434869739479,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0938",
+      "operator": "C",
+      "mean_queries": 6.078657314629258,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0939",
+      "operator": "C",
+      "mean_queries": 7.687374749498998,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0940",
+      "operator": "C",
+      "mean_queries": 6.574148296593187,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0941",
+      "operator": "C",
+      "mean_queries": 5.831663326653307,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0942",
+      "operator": "C",
+      "mean_queries": 7.644288577154309,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0943",
+      "operator": "C",
+      "mean_queries": 6.370741482965932,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0944",
+      "operator": "C",
+      "mean_queries": 5.6062124248497,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0945",
+      "operator": "C",
+      "mean_queries": 7.776052104208417,
+      "violation_rate": 0.0070140280561122245,
+      "passed": true
+    },
+    {
+      "policy_id": "p0946",
+      "operator": "C",
+      "mean_queries": 6.74749498997996,
+      "violation_rate": 0.04659318637274549,
+      "passed": true
+    },
+    {
+      "policy_id": "p0947",
+      "operator": "C",
+      "mean_queries": 6.134268537074148,
+      "violation_rate": 0.09318637274549098,
+      "passed": true
+    },
+    {
+      "policy_id": "p0948",
+      "operator": "C",
+      "mean_queries": 7.772545090180361,
+      "violation_rate": 0.0070140280561122245,
+      "passed": true
+    },
+    {
+      "policy_id": "p0949",
+      "operator": "C",
+      "mean_queries": 6.599699398797595,
+      "violation_rate": 0.04659318637274549,
+      "passed": true
+    },
+    {
+      "policy_id": "p0950",
+      "operator": "C",
+      "mean_queries": 5.862725450901803,
+      "violation_rate": 0.09569138276553106,
+      "passed": true
+    },
+    {
+      "policy_id": "p0951",
+      "operator": "C",
+      "mean_queries": 7.767535070140281,
+      "violation_rate": 0.0070140280561122245,
+      "passed": true
+    },
+    {
+      "policy_id": "p0952",
+      "operator": "C",
+      "mean_queries": 6.412825651302605,
+      "violation_rate": 0.04609218436873747,
+      "passed": true
+    },
+    {
+      "policy_id": "p0953",
+      "operator": "C",
+      "mean_queries": 5.6072144288577155,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0954",
+      "operator": "C",
+      "mean_queries": 7.518036072144288,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0955",
+      "operator": "C",
+      "mean_queries": 6.521042084168337,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0956",
+      "operator": "C",
+      "mean_queries": 5.843687374749499,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0957",
+      "operator": "C",
+      "mean_queries": 7.448396793587174,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0958",
+      "operator": "C",
+      "mean_queries": 6.249498997995992,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0959",
+      "operator": "C",
+      "mean_queries": 5.5776553106212425,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0960",
+      "operator": "C",
+      "mean_queries": 7.197394789579159,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0961",
+      "operator": "C",
+      "mean_queries": 5.89128256513026,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0962",
+      "operator": "C",
+      "mean_queries": 4.954909819639279,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0963",
+      "operator": "C",
+      "mean_queries": 7.63627254509018,
+      "violation_rate": 0.00501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p0964",
+      "operator": "C",
+      "mean_queries": 6.664829659318637,
+      "violation_rate": 0.039579158316633264,
+      "passed": true
+    },
+    {
+      "policy_id": "p0965",
+      "operator": "C",
+      "mean_queries": 5.933366733466934,
+      "violation_rate": 0.093687374749499,
+      "passed": true
+    },
+    {
+      "policy_id": "p0966",
+      "operator": "C",
+      "mean_queries": 7.660821643286573,
+      "violation_rate": 0.004008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p0967",
+      "operator": "C",
+      "mean_queries": 6.663827655310621,
+      "violation_rate": 0.03256513026052104,
+      "passed": true
+    },
+    {
+      "policy_id": "p0968",
+      "operator": "C",
+      "mean_queries": 5.847695390781563,
+      "violation_rate": 0.07565130260521043,
+      "passed": true
+    },
+    {
+      "policy_id": "p0969",
+      "operator": "C",
+      "mean_queries": 7.578156312625251,
+      "violation_rate": 0.004008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p0970",
+      "operator": "C",
+      "mean_queries": 6.419338677354709,
+      "violation_rate": 0.028056112224448898,
+      "passed": true
+    },
+    {
+      "policy_id": "p0971",
+      "operator": "C",
+      "mean_queries": 5.663326653306613,
+      "violation_rate": 0.06462925851703406,
+      "passed": true
+    },
+    {
+      "policy_id": "p0972",
+      "operator": "C",
+      "mean_queries": 7.554108216432866,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p0973",
+      "operator": "C",
+      "mean_queries": 6.43436873747495,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0974",
+      "operator": "C",
+      "mean_queries": 5.811623246492986,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0975",
+      "operator": "C",
+      "mean_queries": 7.423346693386773,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0976",
+      "operator": "C",
+      "mean_queries": 6.2920841683366735,
+      "violation_rate": 0.04659318637274549,
+      "passed": true
+    },
+    {
+      "policy_id": "p0977",
+      "operator": "C",
+      "mean_queries": 5.554108216432866,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0978",
+      "operator": "C",
+      "mean_queries": 7.182364729458918,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0979",
+      "operator": "C",
+      "mean_queries": 5.843186372745491,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0980",
+      "operator": "C",
+      "mean_queries": 4.998997995991984,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0981",
+      "operator": "C",
+      "mean_queries": 7.848196392785571,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0982",
+      "operator": "C",
+      "mean_queries": 6.752004008016032,
+      "violation_rate": 0.03356713426853707,
+      "passed": true
+    },
+    {
+      "policy_id": "p0983",
+      "operator": "C",
+      "mean_queries": 6.113226452905812,
+      "violation_rate": 0.0686372745490982,
+      "passed": true
+    },
+    {
+      "policy_id": "p0984",
+      "operator": "C",
+      "mean_queries": 7.8502004008016035,
+      "violation_rate": 0.00250501002004008,
+      "passed": true
+    },
+    {
+      "policy_id": "p0985",
+      "operator": "C",
+      "mean_queries": 6.712925851703407,
+      "violation_rate": 0.029559118236472944,
+      "passed": true
+    },
+    {
+      "policy_id": "p0986",
+      "operator": "C",
+      "mean_queries": 6.002004008016032,
+      "violation_rate": 0.0686372745490982,
+      "passed": true
+    },
+    {
+      "policy_id": "p0987",
+      "operator": "C",
+      "mean_queries": 7.460420841683367,
+      "violation_rate": 0.006012024048096192,
+      "passed": true
+    },
+    {
+      "policy_id": "p0988",
+      "operator": "C",
+      "mean_queries": 6.440380761523046,
+      "violation_rate": 0.026052104208416832,
+      "passed": true
+    },
+    {
+      "policy_id": "p0989",
+      "operator": "C",
+      "mean_queries": 5.547595190380761,
+      "violation_rate": 0.06513026052104208,
+      "passed": true
+    },
+    {
+      "policy_id": "p0990",
+      "operator": "C",
+      "mean_queries": 7.430861723446894,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0991",
+      "operator": "C",
+      "mean_queries": 6.4934869739478955,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0992",
+      "operator": "C",
+      "mean_queries": 5.811122244488978,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0993",
+      "operator": "C",
+      "mean_queries": 7.387775551102204,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0994",
+      "operator": "C",
+      "mean_queries": 6.244488977955911,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0995",
+      "operator": "C",
+      "mean_queries": 5.56563126252505,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p0996",
+      "operator": "C",
+      "mean_queries": 7.197895791583166,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p0997",
+      "operator": "C",
+      "mean_queries": 5.867735470941883,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p0998",
+      "operator": "C",
+      "mean_queries": 4.94939879759519,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p0999",
+      "operator": "C",
+      "mean_queries": 7.513026052104208,
+      "violation_rate": 0.00751503006012024,
+      "passed": true
+    },
+    {
+      "policy_id": "p1000",
+      "operator": "C",
+      "mean_queries": 6.675851703406813,
+      "violation_rate": 0.03857715430861723,
+      "passed": true
+    },
+    {
+      "policy_id": "p1001",
+      "operator": "C",
+      "mean_queries": 5.912825651302605,
+      "violation_rate": 0.09468937875751503,
+      "passed": true
+    },
+    {
+      "policy_id": "p1002",
+      "operator": "C",
+      "mean_queries": 7.408817635270541,
+      "violation_rate": 0.008517034068136272,
+      "passed": true
+    },
+    {
+      "policy_id": "p1003",
+      "operator": "C",
+      "mean_queries": 6.4544088176352705,
+      "violation_rate": 0.0435871743486974,
+      "passed": true
+    },
+    {
+      "policy_id": "p1004",
+      "operator": "C",
+      "mean_queries": 5.83316633266533,
+      "violation_rate": 0.07615230460921844,
+      "passed": true
+    },
+    {
+      "policy_id": "p1005",
+      "operator": "C",
+      "mean_queries": 7.397294589178356,
+      "violation_rate": 0.006513026052104208,
+      "passed": true
+    },
+    {
+      "policy_id": "p1006",
+      "operator": "C",
+      "mean_queries": 6.121743486973948,
+      "violation_rate": 0.039579158316633264,
+      "passed": true
+    },
+    {
+      "policy_id": "p1007",
+      "operator": "C",
+      "mean_queries": 5.559619238476954,
+      "violation_rate": 0.06362725450901803,
+      "passed": true
+    },
+    {
+      "policy_id": "p1008",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1009",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1010",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.05811623246492986,
+      "passed": true
+    },
+    {
+      "policy_id": "p1011",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1012",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1013",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.05811623246492986,
+      "passed": true
+    },
+    {
+      "policy_id": "p1014",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1015",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.03907815631262525,
+      "passed": true
+    },
+    {
+      "policy_id": "p1016",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.03907815631262525,
+      "passed": true
+    },
+    {
+      "policy_id": "p1017",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1018",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.03907815631262525,
+      "passed": true
+    },
+    {
+      "policy_id": "p1019",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.09018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1020",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1021",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.020541082164328657,
+      "passed": true
+    },
+    {
+      "policy_id": "p1022",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.06062124248496994,
+      "passed": true
+    },
+    {
+      "policy_id": "p1023",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1024",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.04809619238476954,
+      "passed": true
+    },
+    {
+      "policy_id": "p1025",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.09218436873747494,
+      "passed": true
+    },
+    {
+      "policy_id": "p1035",
+      "operator": "C",
+      "mean_queries": 6.318637274549098,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1036",
+      "operator": "C",
+      "mean_queries": 7.879258517034068,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1037",
+      "operator": "C",
+      "mean_queries": 6.537575150300601,
+      "violation_rate": 0.005511022044088177,
+      "passed": true
+    },
+    {
+      "policy_id": "p1038",
+      "operator": "C",
+      "mean_queries": 7.918336673346693,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1039",
+      "operator": "C",
+      "mean_queries": 5.386773547094188,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1040",
+      "operator": "C",
+      "mean_queries": 7.589679358717435,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1041",
+      "operator": "C",
+      "mean_queries": 5.596192384769539,
+      "violation_rate": 0.03406813627254509,
+      "passed": true
+    },
+    {
+      "policy_id": "p1042",
+      "operator": "C",
+      "mean_queries": 7.7339679358717435,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1043",
+      "operator": "C",
+      "mean_queries": 4.745490981963928,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1044",
+      "operator": "C",
+      "mean_queries": 7.2920841683366735,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p1045",
+      "operator": "C",
+      "mean_queries": 5.272545090180361,
+      "violation_rate": 0.05861723446893788,
+      "passed": true
+    },
+    {
+      "policy_id": "p1046",
+      "operator": "C",
+      "mean_queries": 7.5125250501002006,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1047",
+      "operator": "C",
+      "mean_queries": 6.069138276553106,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1048",
+      "operator": "C",
+      "mean_queries": 7.778557114228457,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1049",
+      "operator": "C",
+      "mean_queries": 6.187374749498998,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p1050",
+      "operator": "C",
+      "mean_queries": 7.859719438877756,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1051",
+      "operator": "C",
+      "mean_queries": 5.093186372745491,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1052",
+      "operator": "C",
+      "mean_queries": 7.346693386773547,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p1053",
+      "operator": "C",
+      "mean_queries": 5.4874749498997994,
+      "violation_rate": 0.030561122244488977,
+      "passed": true
+    },
+    {
+      "policy_id": "p1054",
+      "operator": "C",
+      "mean_queries": 7.567134268537074,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1055",
+      "operator": "C",
+      "mean_queries": 4.43687374749499,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1056",
+      "operator": "C",
+      "mean_queries": 6.9318637274549095,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p1057",
+      "operator": "C",
+      "mean_queries": 5.051603206412826,
+      "violation_rate": 0.051603206412825654,
+      "passed": true
+    },
+    {
+      "policy_id": "p1058",
+      "operator": "C",
+      "mean_queries": 7.221943887775551,
+      "violation_rate": 0.000501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p1059",
+      "operator": "C",
+      "mean_queries": 5.722444889779559,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1060",
+      "operator": "C",
+      "mean_queries": 7.547094188376754,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1061",
+      "operator": "C",
+      "mean_queries": 5.786573146292585,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p1062",
+      "operator": "C",
+      "mean_queries": 7.688376753507014,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1063",
+      "operator": "C",
+      "mean_queries": 4.504509018036072,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1064",
+      "operator": "C",
+      "mean_queries": 6.795090180360721,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p1065",
+      "operator": "C",
+      "mean_queries": 5.180861723446894,
+      "violation_rate": 0.022044088176352707,
+      "passed": true
+    },
+    {
+      "policy_id": "p1066",
+      "operator": "C",
+      "mean_queries": 7.152805611222445,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1067",
+      "operator": "C",
+      "mean_queries": 4.00501002004008,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1068",
+      "operator": "C",
+      "mean_queries": 6.205911823647295,
+      "violation_rate": 0.004008016032064128,
+      "passed": true
+    },
+    {
+      "policy_id": "p1069",
+      "operator": "C",
+      "mean_queries": 4.422845691382766,
+      "violation_rate": 0.05661322645290581,
+      "passed": true
+    },
+    {
+      "policy_id": "p1070",
+      "operator": "C",
+      "mean_queries": 6.62625250501002,
+      "violation_rate": 0.001503006012024048,
+      "passed": true
+    },
+    {
+      "policy_id": "p1071",
+      "operator": "C",
+      "mean_queries": 6.335170340681363,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1072",
+      "operator": "C",
+      "mean_queries": 7.492985971943888,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p1073",
+      "operator": "C",
+      "mean_queries": 6.806613226452906,
+      "violation_rate": 0.00501002004008016,
+      "passed": true
+    },
+    {
+      "policy_id": "p1074",
+      "operator": "C",
+      "mean_queries": 5.288076152304609,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1075",
+      "operator": "C",
+      "mean_queries": 6.924348697394789,
+      "violation_rate": 0.0035070140280561123,
+      "passed": true
+    },
+    {
+      "policy_id": "p1076",
+      "operator": "C",
+      "mean_queries": 5.58316633266533,
+      "violation_rate": 0.030561122244488977,
+      "passed": true
+    },
+    {
+      "policy_id": "p1077",
+      "operator": "C",
+      "mean_queries": 4.696392785571143,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1078",
+      "operator": "C",
+      "mean_queries": 6.445390781563126,
+      "violation_rate": 0.00751503006012024,
+      "passed": true
+    },
+    {
+      "policy_id": "p1079",
+      "operator": "C",
+      "mean_queries": 5.125751503006012,
+      "violation_rate": 0.06212424849699399,
+      "passed": true
+    },
+    {
+      "policy_id": "p1080",
+      "operator": "C",
+      "mean_queries": 6.001503006012024,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1081",
+      "operator": "C",
+      "mean_queries": 7.30811623246493,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p1082",
+      "operator": "C",
+      "mean_queries": 6.690881763527054,
+      "violation_rate": 0.0035070140280561123,
+      "passed": true
+    },
+    {
+      "policy_id": "p1083",
+      "operator": "C",
+      "mean_queries": 5.011523046092185,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1084",
+      "operator": "C",
+      "mean_queries": 6.61623246492986,
+      "violation_rate": 0.0045090180360721445,
+      "passed": true
+    },
+    {
+      "policy_id": "p1085",
+      "operator": "C",
+      "mean_queries": 5.473947895791583,
+      "violation_rate": 0.02404809619238477,
+      "passed": true
+    },
+    {
+      "policy_id": "p1086",
+      "operator": "C",
+      "mean_queries": 4.413326653306613,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1087",
+      "operator": "C",
+      "mean_queries": 6.106713426853707,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p1088",
+      "operator": "C",
+      "mean_queries": 4.8346693386773545,
+      "violation_rate": 0.059619238476953905,
+      "passed": true
+    },
+    {
+      "policy_id": "p1089",
+      "operator": "C",
+      "mean_queries": 5.8812625250501,
+      "violation_rate": 0.009018036072144289,
+      "passed": true
+    },
+    {
+      "policy_id": "p1090",
+      "operator": "C",
+      "mean_queries": 6.9804609218436875,
+      "violation_rate": 0.001002004008016032,
+      "passed": true
+    },
+    {
+      "policy_id": "p1091",
+      "operator": "C",
+      "mean_queries": 6.5586172344689375,
+      "violation_rate": 0.003006012024048096,
+      "passed": true
+    },
+    {
+      "policy_id": "p1092",
+      "operator": "C",
+      "mean_queries": 4.479458917835672,
+      "violation_rate": 0.04909819639278557,
+      "passed": true
+    },
+    {
+      "policy_id": "p1093",
+      "operator": "C",
+      "mean_queries": 6.131763527054108,
+      "violation_rate": 0.005511022044088177,
+      "passed": true
+    },
+    {
+      "policy_id": "p1094",
+      "operator": "C",
+      "mean_queries": 4.919338677354709,
+      "violation_rate": 0.02755511022044088,
+      "passed": true
+    },
+    {
+      "policy_id": "p1095",
+      "operator": "C",
+      "mean_queries": 3.9228456913827654,
+      "violation_rate": 0.09919839679358718,
+      "passed": true
+    },
+    {
+      "policy_id": "p1096",
+      "operator": "C",
+      "mean_queries": 5.62875751503006,
+      "violation_rate": 0.012024048096192385,
+      "passed": true
+    },
+    {
+      "policy_id": "p1097",
+      "operator": "C",
+      "mean_queries": 4.475951903807616,
+      "violation_rate": 0.050100200400801605,
+      "passed": true
+    },
+    {
+      "policy_id": "p1098",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1099",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.02905811623246493,
+      "passed": true
+    },
+    {
+      "policy_id": "p1100",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.07314629258517034,
+      "passed": true
+    },
+    {
+      "policy_id": "p1101",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1102",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.048597194388777555,
+      "passed": true
+    },
+    {
+      "policy_id": "p1103",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.048597194388777555,
+      "passed": true
+    },
+    {
+      "policy_id": "p1104",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.00751503006012024,
+      "passed": true
+    },
+    {
+      "policy_id": "p1105",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.026052104208416832,
+      "passed": true
+    },
+    {
+      "policy_id": "p1106",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.06713426853707415,
+      "passed": true
+    },
+    {
+      "policy_id": "p1107",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1108",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.01903807615230461,
+      "passed": true
+    },
+    {
+      "policy_id": "p1109",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.056112224448897796,
+      "passed": true
+    },
+    {
+      "policy_id": "p1110",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1111",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.03707414829659319,
+      "passed": true
+    },
+    {
+      "policy_id": "p1112",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.09869739478957916,
+      "passed": true
+    },
+    {
+      "policy_id": "p1113",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.0035070140280561123,
+      "passed": true
+    },
+    {
+      "policy_id": "p1114",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.01753507014028056,
+      "passed": true
+    },
+    {
+      "policy_id": "p1115",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.05410821643286573,
+      "passed": true
+    },
+    {
+      "policy_id": "p1116",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1117",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.02404809619238477,
+      "passed": true
+    },
+    {
+      "policy_id": "p1118",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.06162324649298597,
+      "passed": true
+    },
+    {
+      "policy_id": "p1119",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1120",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.03907815631262525,
+      "passed": true
+    },
+    {
+      "policy_id": "p1121",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.09268537074148296,
+      "passed": true
+    },
+    {
+      "policy_id": "p1122",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.008016032064128256,
+      "passed": true
+    },
+    {
+      "policy_id": "p1123",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.02004008016032064,
+      "passed": true
+    },
+    {
+      "policy_id": "p1124",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.05260521042084168,
+      "passed": true
+    },
+    {
+      "policy_id": "p1125",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1126",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.019539078156312624,
+      "passed": true
+    },
+    {
+      "policy_id": "p1127",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.05811623246492986,
+      "passed": true
+    },
+    {
+      "policy_id": "p1128",
+      "operator": "C",
+      "mean_queries": 8.0,
+      "violation_rate": 0.0,
+      "passed": true
+    },
+    {
+      "policy_id": "p1129",
+      "operator": "C",
+      "mean_queries": 6.0,
+      "violation_rate": 0.03657314629258517,
+      "passed": true
+    },
+    {
+      "policy_id": "p1130",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.0871743486973948,
+      "passed": true
+    },
+    {
+      "policy_id": "p1131",
+      "operator": "C",
+      "mean_queries": 7.0,
+      "violation_rate": 0.0035070140280561123,
+      "passed": true
+    },
+    {
+      "policy_id": "p1132",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.04609218436873747,
+      "passed": true
+    },
+    {
+      "policy_id": "p1133",
+      "operator": "C",
+      "mean_queries": 5.0,
+      "violation_rate": 0.04609218436873747,
+      "passed": true
+    }
+  ]
+}

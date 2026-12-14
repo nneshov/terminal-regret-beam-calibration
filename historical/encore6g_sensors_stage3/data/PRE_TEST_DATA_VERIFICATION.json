@@ -1,0 +1,121 @@
+{
+  "verified_utc": "2026-11-27T02:24:09.644926+00:00",
+  "protocol_sha256": "a2c4363506a498171d4eaa748f35ba2351828e9cbcc56ed1be4224dccec66966",
+  "loader_sha256": "20e31b5a35510abc80551ff4e9ac901184f0de537124f3274b9a347a1f690366",
+  "verifier_sha256": "132095e87b616b4c2e286a815541e49b2783ca1e9496867a4bc6479d6221feb1",
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "scenario8_test_powers_inspected": false,
+  "source_order_is_calendar_chronology": false,
+  "manifests": {
+    "1": {
+      "sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f",
+      "sequence_counts": {
+        "train": 17,
+        "calibration": 6,
+        "test": 6
+      },
+      "row_counts": {
+        "train": 1540,
+        "calibration": 512,
+        "test": 370
+      },
+      "disjoint_complete_partition": true,
+      "whole_sequence_partition": true,
+      "source_order_preserved": true
+    },
+    "8": {
+      "sha256": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e",
+      "sequence_counts": {
+        "train": 41,
+        "calibration": 21,
+        "test": 21
+      },
+      "row_counts": {
+        "train": 2148,
+        "calibration": 988,
+        "test": 907
+      },
+      "disjoint_complete_partition": true,
+      "whole_sequence_partition": true,
+      "source_order_preserved": true
+    }
+  },
+  "partitions": {
+    "scenario1_train": {
+      "passed": true,
+      "n_rows": 1540,
+      "n_beams": 64,
+      "n_sequences": 17,
+      "nonfinite_entries": 0,
+      "nonpositive_finite_entries": 0,
+      "rows_dropped": 0,
+      "values_clipped": 0,
+      "power_units": "10log10 of linear received-power units; not calibrated dBm",
+      "development_only": true,
+      "source_sha256": "4f5dc95bddd320b5d9fe741af711800b7308488ceba985f3fb62a0a62a386b70",
+      "manifest_sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f"
+    },
+    "scenario1_calibration": {
+      "passed": true,
+      "n_rows": 512,
+      "n_beams": 64,
+      "n_sequences": 6,
+      "nonfinite_entries": 0,
+      "nonpositive_finite_entries": 0,
+      "rows_dropped": 0,
+      "values_clipped": 0,
+      "power_units": "10log10 of linear received-power units; not calibrated dBm",
+      "development_only": true,
+      "source_sha256": "4f5dc95bddd320b5d9fe741af711800b7308488ceba985f3fb62a0a62a386b70",
+      "manifest_sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f"
+    },
+    "scenario1_test": {
+      "passed": true,
+      "n_rows": 370,
+      "n_beams": 64,
+      "n_sequences": 6,
+      "nonfinite_entries": 0,
+      "nonpositive_finite_entries": 0,
+      "rows_dropped": 0,
+      "values_clipped": 0,
+      "power_units": "10log10 of linear received-power units; not calibrated dBm",
+      "development_only": true,
+      "source_sha256": "4f5dc95bddd320b5d9fe741af711800b7308488ceba985f3fb62a0a62a386b70",
+      "manifest_sha256": "f71cf980a51cc46c10375ed644e53015670f6f2c5334bc56cfdab6c5e2232f9f"
+    },
+    "scenario8_train": {
+      "passed": true,
+      "n_rows": 2148,
+      "n_beams": 64,
+      "n_sequences": 41,
+      "nonfinite_entries": 0,
+      "nonpositive_finite_entries": 0,
+      "rows_dropped": 0,
+      "values_clipped": 0,
+      "power_units": "10log10 of linear received-power units; not calibrated dBm",
+      "development_only": false,
+      "source_sha256": "5a62b9f940a572bc2ca8a661d9152af0d92fa5fc2710444799b1c193d7e35047",
+      "manifest_sha256": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e"
+    },
+    "scenario8_calibration": {
+      "passed": true,
+      "n_rows": 988,
+      "n_beams": 64,
+      "n_sequences": 21,
+      "nonfinite_entries": 0,
+      "nonpositive_finite_entries": 0,
+      "rows_dropped": 0,
+      "values_clipped": 0,
+      "power_units": "10log10 of linear received-power units; not calibrated dBm",
+      "development_only": false,
+      "source_sha256": "5a62b9f940a572bc2ca8a661d9152af0d92fa5fc2710444799b1c193d7e35047",
+      "manifest_sha256": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e"
+    }
+  },
+  "guard_checks": {
+    "test_default_rejected_before_array_read": true,
+    "test_without_root_unlock_rejected_before_array_read": true
+  },
+  "all_allowed_partitions_passed": true
+}

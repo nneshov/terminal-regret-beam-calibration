@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "vector_label_replays_only": true,
+  "model_training": false,
+  "research_data_read": false,
+  "root_calibration_modified": false,
+  "exact_identity_comparisons": 38400,
+  "exact_boundary_comparisons_included": 19392,
+  "near_tie_cases_skipped": 0,
+  "critical_vs_path_pointwise_comparisons": 1728,
+  "exhaustive_exchangeable_multiset_cases": 820,
+  "maximum_excess_over_nominal_in_multiset_checks": 0.0,
+  "atomic_tie": {
+    "critical_score": 1.0,
+    "naive_q_failure": true,
+    "guarded_q": 1.000000001,
+    "guarded_q_failure": false,
+    "critical_queries": 2,
+    "path_residual_queries": 6
+  },
+  "nonmonotone_regret_rejected": true,
+  "scale_floor_used_consistently": true,
+  "minimum_19_units_at_five_percent": true,
+  "two_day_thresholds_infinite_at_all_prespecified_alphas": true,
+  "additive_guard_not_literal_minimal_float": true,
+  "calibration_policy_selection_counterexample": {
+    "nominal": 0.5,
+    "fixed_policy_risk": 0.375,
+    "selected_policy_risk": 0.53125
+  },
+  "replicated_calibration_row_counterexample": {
+    "n_rows": 100,
+    "nominal": 0.05,
+    "actual_new_day_risk": 0.4375
+  },
+  "source_sha256": {
+    "calibration.py": "a0bbca946ff7d3f7e3a3c840fbbef04ddd714078dfd4c9c15a3d2950de5cab4d",
+    "benchmark/primitives.py": "131e024db7fba4631dc372f6a1a8f4b50cba3228712739c3b4791e70e74e9c06"
+  }
+}

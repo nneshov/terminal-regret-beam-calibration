@@ -1,0 +1,23 @@
+{
+  "operator": "A",
+  "loaded_splits": [
+    "train"
+  ],
+  "training_split_guard": true,
+  "paid_contrasts_only_and_shift_invariance": true,
+  "unqueried_feature_guard": true,
+  "unpaid_anchor_guard": true,
+  "paid_mean_exact": true,
+  "paid_variance_zero": true,
+  "diagonal_covariance_psd": true,
+  "full_paid_vector_exact": true,
+  "shared_benchmark_path_compatible": true,
+  "full_scan_has_zero_regret": true,
+  "joblib_prediction_roundtrip_exact": true,
+  "verification_training_rows": 64,
+  "no_validation_or_test_performance_evaluation": true,
+  "fit_seconds": 5.829583314000047,
+  "model_bytes": 548553,
+  "source_sha256": "15a203b00b31c6b3e245a928929ecad68525ed04a3648fa47b066be8201860c1",
+  "model_sha256": "117db8b2e96cdeced2ed1326f1acdde760f94f798deb7d694ebf3930d8a5efd2"
+}

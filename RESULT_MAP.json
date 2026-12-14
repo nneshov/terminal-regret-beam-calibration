@@ -1,0 +1,746 @@
+{
+  "description": "Each action writes a fresh output directory. Commands shared by multiple tables or figures need only be run once. Historical numeric reference data are used for reporting and independently checked against actual reruns by preceding actions.",
+  "entries": [
+    {
+      "id": "DATA-VIENNA",
+      "scope": "Scanner preparation and all nine partitions",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/data/preparation_metadata.json",
+        "historical/encore6g_sensors_stage2/data/file_catalog.json",
+        "historical/encore6g_sensors_stage2/data/manifests/",
+        "external Vienna archive: exact URL/member/hash in preparation_metadata.json"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/prepare_data.py",
+        "historical/encore6g_sensors_stage2/data/dataset_io.py",
+        "workflow.py"
+      ],
+      "command": "python -B workflow.py prepare-vienna --source inputs/Vienna-full-4G-5G-dataset-v1.0.5.zip --out runs/vienna_prepared",
+      "outputs": [
+        "runs/vienna_prepared/prepared/",
+        "runs/vienna_prepared/RESULT.json"
+      ],
+      "verification": "Original input size/hash and nine NPZ comparisons; raw input not available during v3 checks"
+    },
+    {
+      "id": "DATA-DEEPSENSE",
+      "scope": "Pinned source arrays and sequence split",
+      "inputs": [
+        "historical/encore6g_sensors_stage3/data/FILE_VERIFICATION.json",
+        "historical/encore6g_sensors_stage3/data/SOURCE_FILES.json",
+        "historical/encore6g_sensors_stage3/data/manifests/"
+      ],
+      "scripts": [
+        "workflow.py",
+        "historical/encore6g_sensors_stage3/prepare_metadata.py"
+      ],
+      "command": "python -B workflow.py fetch --out inputs/deepsense",
+      "outputs": [
+        "inputs/deepsense/"
+      ],
+      "verification": "Size, SHA256, Git blob SHA1; metadata command below"
+    },
+    {
+      "id": "SPLITS-DEEPSENSE",
+      "scope": "Sequence partition reconstruction",
+      "inputs": [
+        "inputs/deepsense/",
+        "historical/encore6g_sensors_stage3/data/manifests/"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage3/prepare_metadata.py"
+      ],
+      "command": "python -B workflow.py metadata --out runs/metadata",
+      "outputs": [
+        "runs/metadata/RESULT.json"
+      ],
+      "verification": "Exact sequence IDs, indices, counts and sequence records"
+    },
+    {
+      "id": "TRAIN-VIENNA",
+      "scope": "Original model and policy selection",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/data/",
+        "historical/encore6g_sensors_stage2/RESEARCH_PROTOCOL.json"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/run_development.py",
+        "historical/encore6g_sensors_stage2/run_batch_development.py",
+        "historical/encore6g_sensors_stage2/freeze_evaluation.py",
+        "historical/encore6g_sensors_stage2/verify_frozen_validation.py",
+        "historical/encore6g_sensors_stage2/run_evaluation.py",
+        "historical/encore6g_sensors_stage2/mixture_model.py",
+        "historical/encore6g_sensors_stage2/learned_baseline.py",
+        "historical/encore6g_sensors_stage2/calibration.py"
+      ],
+      "command": "python -B workflow.py train --out runs/refit_vienna --datasets vienna --evaluate-refits",
+      "outputs": [
+        "runs/refit_vienna/RESULT.json",
+        "runs/refit_vienna/encore6g_sensors_stage2/frozen/"
+      ],
+      "verification": "1134 policies, configuration tolerance 1e-10, outcomes abs 1e-9; no held-out selection; v3.1 writes RESULT.json then fails nonzero on configuration/outcome mismatch; policy mismatch stops before refit evaluation"
+    },
+    {
+      "id": "TRAIN-DEEPSENSE",
+      "scope": "Original external fitting and calibration",
+      "inputs": [
+        "inputs/deepsense/",
+        "historical/encore6g_sensors_stage3/PROTOCOL.json",
+        "historical/encore6g_sensors_stage3/data/manifests/"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage3/run_external.py",
+        "historical/encore6g_sensors_stage3/general_mixture.py",
+        "historical/encore6g_sensors_stage3/generalized_replay.py",
+        "historical/encore6g_sensors_stage3/external_comparators.py",
+        "historical/encore6g_sensors_stage3/data_access.py"
+      ],
+      "command": "python -B workflow.py train --out runs/refit_deepsense --datasets deepsense --evaluate-refits",
+      "outputs": [
+        "runs/refit_deepsense/RESULT.json",
+        "runs/refit_deepsense/encore6g_sensors_stage3/frozen/"
+      ],
+      "verification": "378 policies, configuration tolerance 1e-10, outcomes abs 1e-9; no held-out selection; v3.1 writes RESULT.json then fails nonzero on configuration/outcome mismatch; policy mismatch stops before refit evaluation"
+    },
+    {
+      "id": "PRIMARY-ALL",
+      "scope": "Frozen results for all 1512 policies",
+      "inputs": [
+        "core/vienna/",
+        "core/deepsense/",
+        "inputs/deepsense/"
+      ],
+      "scripts": [
+        "core/reproduce.py"
+      ],
+      "command": "python -B workflow.py frozen --out runs/frozen",
+      "outputs": [
+        "runs/frozen/vienna/CHECK.json",
+        "runs/frozen/deepsense/CHECK.json"
+      ],
+      "verification": "1,134 and 378 policies; outcome arrays checked"
+    },
+    {
+      "id": "ORIGINAL-EVALUATION",
+      "scope": "Original evaluation, Vienna paired intervals and original evaluation checks",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/models/",
+        "historical/encore6g_sensors_stage2/frozen/",
+        "historical/encore6g_sensors_stage2/data/",
+        "historical/encore6g_sensors_stage3/models/",
+        "historical/encore6g_sensors_stage3/frozen/",
+        "inputs/deepsense/"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/run_evaluation.py",
+        "historical/encore6g_sensors_stage3/run_external.py",
+        "historical/encore6g_sensors_article/reproduce.py"
+      ],
+      "command": "python -B workflow.py legacy-replay --out runs/legacy",
+      "outputs": [
+        "runs/legacy/vienna/",
+        "runs/legacy/vienna/paired_comparisons.json",
+        "runs/legacy/encore6g_sensors_stage3/results/",
+        "runs/legacy/RESULT.json"
+      ],
+      "verification": "all recorded arrays and comparison reports; original Vienna paired implementation"
+    },
+    {
+      "id": "S1-S3",
+      "scope": "Full descriptive metrics, grouped intervals and quantiles",
+      "inputs": [
+        "core/vienna/results/",
+        "core/deepsense/results/"
+      ],
+      "scripts": [
+        "audit_frozen_outcomes.py"
+      ],
+      "command": "python -B workflow.py summaries --out runs/summaries",
+      "outputs": [
+        "runs/summaries/marginal/",
+        "runs/summaries/RESULT.json"
+      ],
+      "verification": "Exact shapes and categorical values; numeric rtol=atol=1e-10 against reference/Supplementary_Tables/"
+    },
+    {
+      "id": "S4",
+      "scope": "Full descriptive metrics, grouped intervals and quantiles",
+      "inputs": [
+        "uncapped64/outcomes_and_orders.npz"
+      ],
+      "scripts": [
+        "audit_uncapped_outcomes.py"
+      ],
+      "command": "python -B workflow.py summaries --out runs/summaries",
+      "outputs": [
+        "runs/summaries/uncapped/",
+        "runs/summaries/RESULT.json"
+      ],
+      "verification": "Exact shapes and categorical values; numeric rtol=atol=1e-10 against reference/Supplementary_Tables/"
+    },
+    {
+      "id": "UNCAPPED",
+      "scope": "Full 64-step replay and calibrated policies",
+      "inputs": [
+        "uncapped64/analysis_manifest.json",
+        "historical/encore6g_sensors_stage3/data/",
+        "historical/encore6g_sensors_stage3/frozen/",
+        "historical/encore6g_sensors_stage3/models/",
+        "inputs/deepsense/"
+      ],
+      "scripts": [
+        "uncapped64/run_uncapped64.py",
+        "historical/encore6g_sensors_stage3/run_external.py",
+        "historical/encore6g_sensors_stage3/data_access.py"
+      ],
+      "command": "python -B workflow.py uncapped --out runs/uncapped",
+      "outputs": [
+        "runs/uncapped/run/",
+        "runs/uncapped/RESULT.json"
+      ],
+      "verification": "Five CSVs, 32 outcome/order arrays and ten calibration arrays"
+    },
+    {
+      "id": "PAIRED-DEEPSENSE",
+      "scope": "Original paired bootstrap endpoints in section 4.4",
+      "inputs": [
+        "historical/encore6g_sensors_stage3/results/",
+        "historical/encore6g_sensors_stage3/post_test/POST_TEST_ANALYSIS.json"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage3/post_test/analyze_frozen_results.py"
+      ],
+      "command": "python -B workflow.py paired --out runs/paired",
+      "outputs": [
+        "runs/paired/encore6g_sensors_stage3/post_test/paired_comparisons.csv",
+        "runs/paired/RESULT.json"
+      ],
+      "verification": "40 rows, original seed and rng.integers; numeric rtol=atol=1e-10"
+    },
+    {
+      "id": "SYNTHETIC",
+      "scope": "IID simulation, 1,000 replicates and Figure 6",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/models/",
+        "historical/encore6g_sensors_stage2/simulation/PROTOCOL.json"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/simulation/run_iid_study.py",
+        "historical/encore6g_sensors_stage2/simulation/make_report.py"
+      ],
+      "command": "python -B workflow.py synthetic --out runs/synthetic",
+      "outputs": [
+        "runs/synthetic/encore6g_sensors_stage2/simulation/results/",
+        "runs/synthetic/RESULT.json"
+      ],
+      "verification": "3000 replicate rows; seven arrays at each sample size, abs 1e-10"
+    },
+    {
+      "id": "CRC",
+      "scope": "Direct binary-CRC numerical comparison",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/frozen/",
+        "historical/encore6g_sensors_stage2/models/",
+        "historical/encore6g_sensors_stage2/data/",
+        "direct_crc_equivalence.csv",
+        "historical/encore6g_sensors_stage2/results/A/policy_outcomes.npz"
+      ],
+      "scripts": [
+        "verify_direct_crc_equivalence.py",
+        "workflow.py",
+        "verify_crc_archived_decisions.py"
+      ],
+      "command": "python -B workflow.py crc --out runs/crc",
+      "outputs": [
+        "runs/crc/diagnostic/",
+        "runs/crc/RESULT.json",
+        "runs/crc/ARCHIVED_DECISIONS.json"
+      ],
+      "verification": "18 exact configurations/ranks/discrete counts/flags; threshold abs 1e-12, corrected risk abs 1e-14; diagnostic counters not equality constraints; both current solvers checked against 18 frozen A-development policies (cost, chosen beam, mask exact; regret abs 1e-9 dB)"
+    },
+    {
+      "id": "S5-S7-RUNTIME",
+      "scope": "Failure traces, per-sequence scores, callback checks, new runtime data",
+      "inputs": [
+        "core/vienna/",
+        "core/deepsense/",
+        "inputs/deepsense/",
+        "reference/Supplementary_Tables/S6_local_computation_times.csv"
+      ],
+      "scripts": [
+        "revision_replay.py"
+      ],
+      "command": "python -B workflow.py revision --out runs/revision",
+      "outputs": [
+        "runs/revision/replay/gmm_failure_prefix_trace.csv",
+        "runs/revision/replay/gmm_failure_summary.csv",
+        "runs/revision/replay/deepsense_sequence_scores.csv",
+        "runs/revision/replay/revision_timing.csv",
+        "runs/revision/replay/revision_timing_samples.csv",
+        "runs/revision/RESULT.json"
+      ],
+      "verification": "378 configurations, 241353 decisions, 2400 callback checks; S5 and S7 match; S6 non-time settings match, timings are new measurements"
+    },
+    {
+      "id": "HISTORICAL-RUNTIME",
+      "scope": "Original Vienna timing protocol",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/models/",
+        "historical/encore6g_sensors_stage2/data/"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/runtime_development.py"
+      ],
+      "command": "python -B workflow.py original-runtime --out runs/original_runtime",
+      "outputs": [
+        "runs/original_runtime/timing/",
+        "runs/original_runtime/RESULT.json"
+      ],
+      "verification": "New measured times only; historical reported values retained"
+    },
+    {
+      "id": "S7-SELECTION",
+      "scope": "Historical configuration records and partition/selection manifests",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/frozen/",
+        "historical/encore6g_sensors_stage3/frozen/",
+        "verification/v3_1/V3_RELEASE_SHA256.json"
+      ],
+      "scripts": [
+        "workflow.py"
+      ],
+      "command": "python -B workflow.py export-s7 --out runs/s7",
+      "outputs": [
+        "runs/s7/S7_configuration_and_selection/",
+        "runs/s7/RESULT.json"
+      ],
+      "verification": "54 restored records checked against original SHA-256 values; verify also checks 15 original selection hashes and 118 historical sealed files"
+    },
+    {
+      "id": "THEORY",
+      "scope": "Original mathematical and implementation tests",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/",
+        "historical/encore6g_sensors_stage3/",
+        "inputs/deepsense/"
+      ],
+      "scripts": [
+        "historical/encore6g_sensors_stage2/benchmark/selfcheck.py",
+        "historical/encore6g_sensors_stage2/theory/check_math.py",
+        "historical/encore6g_sensors_stage2/theory/audit_conditionals.py",
+        "historical/encore6g_sensors_stage2/theory/audit_validation_replay.py",
+        "historical/encore6g_sensors_stage3/verify_generalized_replay.py",
+        "historical/encore6g_sensors_stage3/verify_general_mixture.py",
+        "historical/encore6g_sensors_stage3/verify_external_comparators.py"
+      ],
+      "command": "python -B workflow.py theory --out runs/theory",
+      "outputs": [
+        "runs/theory/*.log",
+        "runs/theory/commands.jsonl"
+      ],
+      "verification": "All seven scripts exit zero"
+    },
+    {
+      "id": "INDEPENDENT",
+      "scope": "Independent audit of numerical values, failures, tables and callback",
+      "inputs": [
+        "core/",
+        "reference/Supplementary_Tables/",
+        "uncapped64/",
+        "inputs/deepsense/"
+      ],
+      "scripts": [
+        "audit/independent_data_audit.py",
+        "audit/independent_failure_audit.py",
+        "audit/verify_reporting_tables.py",
+        "audit/check_runtime_callback.py"
+      ],
+      "command": "python -B workflow.py independent --out runs/independent",
+      "outputs": [
+        "runs/independent/RESULT.json"
+      ],
+      "verification": "Independent mismatch counts zero; 672 decisions, 2576 hidden-input checks"
+    },
+    {
+      "id": "Table 1",
+      "scope": "vienna-eligibility",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/data/preparation_metadata.json",
+        "historical/encore6g_sensors_stage2/prepare_data.py",
+        "reference/table_templates/tab_vienna-eligibility.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 2",
+      "scope": "vienna-splits",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/data/preparation_metadata.json",
+        "reference/table_templates/tab_vienna-splits.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 3",
+      "scope": "external-splits",
+      "inputs": [
+        "historical/encore6g_sensors_stage3/data/manifests/",
+        "reference/table_templates/tab_external-splits.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 4",
+      "scope": "vienna-primary",
+      "inputs": [
+        "reference/Supplementary_Tables/S1_all_policy_metrics.csv",
+        "reference/table_templates/tab_vienna-primary.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 5",
+      "scope": "vienna-distribution",
+      "inputs": [
+        "reference/Supplementary_Tables/S1_all_policy_metrics.csv",
+        "reference/table_templates/tab_vienna-distribution.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 6",
+      "scope": "external-primary",
+      "inputs": [
+        "reference/Supplementary_Tables/S1_all_policy_metrics.csv",
+        "reference/table_templates/tab_external-primary.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 7",
+      "scope": "external-distribution",
+      "inputs": [
+        "reference/Supplementary_Tables/S1_all_policy_metrics.csv",
+        "reference/table_templates/tab_external-distribution.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 8",
+      "scope": "gmm-failure-trace",
+      "inputs": [
+        "reference/Supplementary_Tables/S5_gmm_failure_summary.csv",
+        "reference/table_templates/tab_gmm-failure-trace.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 9",
+      "scope": "sequence-failures",
+      "inputs": [
+        "reference/Supplementary_Tables/S2_deepsense_per_sequence.csv",
+        "reference/table_templates/tab_sequence-failures.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table 10",
+      "scope": "runtime-revision",
+      "inputs": [
+        "reference/Supplementary_Tables/S6_local_computation_times.csv",
+        "reference/table_templates/tab_runtime-revision.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table A1",
+      "scope": "external-sensitivity",
+      "inputs": [
+        "reference/Supplementary_Tables/S1_all_policy_metrics.csv",
+        "reference/table_templates/tab_external-sensitivity.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Table A2",
+      "scope": "uncapped-sensitivity",
+      "inputs": [
+        "uncapped64/cap_comparison.csv",
+        "reference/table_templates/tab_uncapped-sensitivity.tex"
+      ],
+      "scripts": [
+        "generate_displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/tables/",
+        "runs/displays/displays/RESULT.json"
+      ],
+      "verification": "Numeric cells regenerated and verified against the printed precision; original S6 timing values retained"
+    },
+    {
+      "id": "Figure 1",
+      "scope": "calibration_workflow",
+      "inputs": [
+        "reference/figures/calibration_workflow.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "reference/figures/calibration_workflow_source.tex"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/calibration_workflow.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure 2",
+      "scope": "measurement_policy",
+      "inputs": [
+        "reference/figures/measurement_policy.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "reference/figures/measurement_policy_source.tex"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/measurement_policy.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure 3",
+      "scope": "heldout_primary_comparison",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/results/all_metrics.csv",
+        "historical/encore6g_sensors_stage2/results/primary_per_day.csv",
+        "reference/figures/heldout_primary_comparison.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "historical/encore6g_sensors_stage2/make_figures.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/heldout_primary_comparison.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure 4",
+      "scope": "external_cost_reliability",
+      "inputs": [
+        "core/deepsense/results/all_metrics.csv",
+        "core/vienna/results/all_metrics.csv",
+        "reference/figures/external_cost_reliability.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "core/displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/external_cost_reliability.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure 5",
+      "scope": "calibration_unit",
+      "inputs": [
+        "core/deepsense/results/all_metrics.csv",
+        "core/vienna/results/all_metrics.csv",
+        "reference/figures/calibration_unit.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "core/displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/calibration_unit.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure 6",
+      "scope": "synthetic_iid",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/simulation/results/",
+        "reference/figures/synthetic_iid.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "historical/encore6g_sensors_stage2/simulation/make_report.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/synthetic_iid.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure A1",
+      "scope": "same_path_calibration",
+      "inputs": [
+        "core/vienna/results/all_metrics.csv",
+        "core/deepsense/results/all_metrics.csv",
+        "reference/figures/same_path_calibration.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "core/displays.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/same_path_calibration.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure diagnostic",
+      "scope": "heldout_day_risk",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/results/primary_per_day.csv",
+        "reference/figures/heldout_day_risk.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "historical/encore6g_sensors_stage2/make_figures.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/heldout_day_risk.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "Figure diagnostic",
+      "scope": "fixed_model_objective_sensitivity",
+      "inputs": [
+        "historical/encore6g_sensors_stage2/results/all_metrics.csv",
+        "reference/figures/fixed_model_objective_sensitivity.pdf"
+      ],
+      "scripts": [
+        "generate_displays.py",
+        "historical/encore6g_sensors_stage2/make_figures.py"
+      ],
+      "command": "python -B workflow.py displays --out runs/displays",
+      "outputs": [
+        "runs/displays/displays/figures/fixed_model_objective_sensitivity.pdf"
+      ],
+      "verification": "Page dimensions and rendered pixel comparison at 72 dpi; new PDF metadata can differ"
+    },
+    {
+      "id": "GUARDS-V3.1",
+      "scope": "N1/N2 targeted control-flow regression checks; no new model fitting",
+      "inputs": [
+        "runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "direct_crc_equivalence.csv",
+        "historical/encore6g_sensors_stage2/results/A/policy_outcomes.npz"
+      ],
+      "scripts": [
+        "test_verification_guards.py",
+        "workflow.py",
+        "verify_crc_archived_decisions.py"
+      ],
+      "command": "python -B test_verification_guards.py --out runs/guards_v3_1 --crc-current runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+      "outputs": [
+        "runs/guards_v3_1/RESULT.json",
+        "runs/guards_v3_1/*/RESULT.json",
+        "runs/guards_v3_1/*.log"
+      ],
+      "verification": "Expected zero status for diagnostic-only change and matched training fixtures; expected nonzero status plus persisted scientific mismatch reports for negative tests. The child training/solver calls are mocked for the fixtures; real comparators and main dispatch are used."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "generate_displays", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/generate_displays.py", "$RUNS/displays2/displays"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 11.971503123000048, "threads": 1}

@@ -1,0 +1,3 @@
+{"release_files": 824, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+crc_archived_decisions : /opt/pyvenv/bin/python -B /mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/verify_crc_archived_decisions.py --stage2 /mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/historical/encore6g_sensors_stage2 --crc-current /mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_diagnostics/diagnostic/direct_crc_equivalence.csv --out /mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_diagnostics/ARCHIVED_DECISIONS.json
+{"release_files": 824, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

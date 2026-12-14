@@ -1,0 +1,4 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+marginal_summaries : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/audit_frozen_outcomes.py $EXTRACTED_RELEASE/core $RUNS/summaries2/marginal
+uncapped_summaries : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/audit_uncapped_outcomes.py $EXTRACTED_RELEASE/uncapped64 $RUNS/summaries2/uncapped
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

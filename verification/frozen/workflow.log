@@ -1,0 +1,4 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+replay_vienna : /opt/pyvenv/bin/python -B $RUNS/frozen/core/reproduce.py replay --dataset vienna --all --output $RUNS/frozen/vienna
+replay_deepsense : /opt/pyvenv/bin/python -B $RUNS/frozen/core/reproduce.py replay --dataset deepsense --all --output $RUNS/frozen/deepsense
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

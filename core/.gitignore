@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+figures/
+tables/
+deepsense/data/raw_locked/
+deepsense/data/source_metadata/
+*.part

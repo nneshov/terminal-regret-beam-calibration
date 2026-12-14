@@ -1,0 +1,12 @@
+{
+  "id": "gaussian_absolute_s0.01",
+  "family": "gaussian_absolute",
+  "kind": "gaussian",
+  "relative": false,
+  "shrinkage": 0.01,
+  "operator": "A",
+  "training_rows": 24804,
+  "fit_seconds": 0.0029998790014360566,
+  "model_sha256": "6dfddb695064de7b596d3ab12f7fa04cec0941f540f57ffb8665a4cef3e4c98e",
+  "fit_info": {}
+}

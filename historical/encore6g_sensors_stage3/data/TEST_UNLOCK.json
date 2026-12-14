@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    8
+  ],
+  "protocol_sha256": "a2c4363506a498171d4eaa748f35ba2351828e9cbcc56ed1be4224dccec66966",
+  "split_manifest_sha256": {
+    "8": "846b227d41946650eb0d3d023e8a5512919b6950a58f310e04b9f6e3e5bc9c9e"
+  },
+  "model_policy_seal_sha256": "c31a144d040e307d7079a23f846e83b0f2d3d292e4abc7ad8fc02cfcfc32ac6b",
+  "unlocked_by": "/root",
+  "unlocked_at": "2026-11-27T02:34:05.993941+00:00",
+  "authorization": "User requested autonomous research experiments; this unlock follows fixed models and calibrated thresholds",
+  "scenario1_role": "development only"
+}

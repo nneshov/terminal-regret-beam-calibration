@@ -1,0 +1,47 @@
+{
+  "test_accessed_during_training": false,
+  "new_model_selection": "training and validation only",
+  "historical_artifacts_unchanged": true,
+  "refit_test_evaluation": true,
+  "new_independent_test": false,
+  "vienna": {
+    "policies": 2,
+    "new_policies": 2,
+    "changed_policy_ids": [],
+    "missing_policy_ids": [],
+    "extra_policy_ids": [],
+    "duplicate_ids": false,
+    "policy_order_matches": true,
+    "comparison_tolerance": 1e-10,
+    "matches": true
+  },
+  "vienna_refit_outcomes": {
+    "A": {
+      "elements_compared": 12,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [
+        {
+          "array": "regrets",
+          "different_elements": 1
+        }
+      ],
+      "matches": false
+    },
+    "B": {
+      "elements_compared": 12,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [],
+      "matches": true
+    },
+    "C": {
+      "elements_compared": 12,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [],
+      "matches": true
+    }
+  },
+  "verification_failures": [
+    "vienna outcome A"
+  ],
+  "passed": false
+}

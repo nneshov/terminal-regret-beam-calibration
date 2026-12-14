@@ -1,0 +1,12 @@
+{
+  "id": "gaussian_relative_s0.3",
+  "family": "gaussian_relative",
+  "kind": "gaussian",
+  "relative": true,
+  "shrinkage": 0.3,
+  "operator": "C",
+  "training_rows": 4335,
+  "fit_seconds": 0.0015984759993443731,
+  "model_sha256": "24dfb5563ce30357690be052a5ccd3e7a003d4f95a1ba1f576509a553e3e155c",
+  "fit_info": {}
+}

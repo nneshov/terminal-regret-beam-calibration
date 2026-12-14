@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "seed": 20261129,
+  "checks": {
+    "stage2_equivalent_models": 4,
+    "stage2_equivalent_paths": 8,
+    "stage2_equivalent_replays": 13440,
+    "stage2_equivalent_scores": 3840,
+    "B64_identity_comparisons": 6360,
+    "B64_exact_boundary_comparisons": 26,
+    "B64_pointwise_order_comparisons": 240,
+    "B64_hidden_noninterference_prefixes": 31,
+    "masked_input_guards": 1,
+    "B64_common_shift_paths": 8,
+    "B64_row_covariance_paths": 8,
+    "B64_fallback_cases": 82
+  },
+  "test_scope": "Synthetic arrays only; no real data or saved model artifact was loaded.",
+  "stage2_sources_unchanged": true,
+  "stage3_module_sha256": "217693a1738a38348678dcd810f02dc128d87dac4c3f2711f101b6edca28ee97"
+}

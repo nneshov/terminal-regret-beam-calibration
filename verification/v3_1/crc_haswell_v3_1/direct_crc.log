@@ -1,0 +1,12 @@
+{
+  "status": "post-test numerical equivalence diagnostic",
+  "cases": 18,
+  "all_multipliers_match_tolerance": true,
+  "max_multiplier_absolute_difference": 2.4424906541753444e-15,
+  "bitwise_equal_multiplier_cases": 13,
+  "all_calibration_outcomes_identical": true,
+  "all_development_test_outcomes_identical": true,
+  "calibration_record_comparisons": 92124,
+  "development_test_record_comparisons": 62370,
+  "input_hashes_unchanged": true
+}

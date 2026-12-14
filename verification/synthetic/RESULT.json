@@ -1,0 +1,16 @@
+{
+  "rows": 3000,
+  "numeric_values": 21000,
+  "other_values": 3000,
+  "tolerance": 1e-10,
+  "arrays_50": {
+    "arrays": 7,
+    "elements": 751503,
+    "absolute_tolerance": 1e-10
+  },
+  "arrays_200": {
+    "arrays": 7,
+    "elements": 901503,
+    "absolute_tolerance": 1e-10
+  }
+}

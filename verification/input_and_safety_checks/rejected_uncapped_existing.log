@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "$EXTRACTED_RELEASE/audit_uncapped_outcomes.py", line 34, in <module>
+    p=argparse.ArgumentParser();p.add_argument('archive',type=Path);p.add_argument('out',type=Path);a=p.parse_args();run(a.archive,a.out)
+                                                                                                                     ~~~^^^^^^^^^^^^^^^^^
+  File "$EXTRACTED_RELEASE/audit_uncapped_outcomes.py", line 10, in run
+    out.mkdir(parents=True,exist_ok=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 724, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '$RUNS/summaries2/uncapped'

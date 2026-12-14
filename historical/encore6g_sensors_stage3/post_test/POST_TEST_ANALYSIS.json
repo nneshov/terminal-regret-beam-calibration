@@ -1,0 +1,519 @@
+{
+  "analysis_stage": "Post-test descriptive analysis of already frozen outcomes",
+  "model_or_threshold_changes": false,
+  "policy_reexecution": false,
+  "all_frozen_outcomes_recomputed_from_saved_arrays": 378,
+  "source_hashes_unchanged": true,
+  "source_sha256": {
+    "frozen/POLICIES.json": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c",
+    "frozen/SOURCE_SEAL.json": "c31a144d040e307d7079a23f846e83b0f2d3d292e4abc7ad8fc02cfcfc32ac6b",
+    "results/all_metrics.csv": "74be32e6693f715d69191310ebab1049e0fa668f15e8306c4f505dd79018a6e8",
+    "results/primary_per_sequence.csv": "e5006e854e08824b25b23386fe0ed50bb81926723b826526e7768bb5178ee915",
+    "results/scenario1_outcomes.npz": "72c58d559d59f6aa25acf2f33629da88722280543fb9b0e4f2f5e36986270818",
+    "results/scenario8_outcomes.npz": "ad715b1905f3633879d74c0d214ff6613c739ec45886265ec05e1992a8fb241f"
+  },
+  "bootstrap": {
+    "seed": 20261127,
+    "replicates": 2000,
+    "resampling_unit": "complete observed scenario8 sequence",
+    "n_sequences": 21,
+    "n_rows": 907,
+    "paired_resampling": true,
+    "interval_type": "2.5 and 97.5 percentiles of resampled observed sequences",
+    "limitations": "Conditional descriptive sensitivity to this 21-sequence set. No exchangeability test, population coverage claim or multiplicity-adjusted inference. Zero-event intervals can collapse and do not bound unseen failure risk."
+  },
+  "comparisons": [
+    {
+      "name": "GMM critical minus same-path residual",
+      "left_policy": "e0289",
+      "right_policy": "e0290",
+      "pointwise_cost_counts": {
+        "left_lower": 901,
+        "equal": 6,
+        "left_higher": 0
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 0,
+        "equal": 550,
+        "left_higher": 357
+      },
+      "sequence_failure_discordance": {
+        "left_only": 3,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -5.054024255788313,
+          "descriptive_bootstrap_percentiles_95": [
+            -6.132092486094752,
+            -4.489217509246166
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -6.361594693189873,
+          "descriptive_bootstrap_percentiles_95": [
+            -9.958861941340713,
+            -4.486090388102135
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.13431078718454623,
+          "descriptive_bootstrap_percentiles_95": [
+            0.1149314975108977,
+            0.15403132838005323
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0033076074972436605,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.006818181818181818
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.14285714285714285,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.2857142857142857
+          ]
+        }
+      }
+    },
+    {
+      "name": "Gaussian critical minus same-path residual",
+      "left_policy": "e0217",
+      "right_policy": "e0218",
+      "pointwise_cost_counts": {
+        "left_lower": 906,
+        "equal": 1,
+        "left_higher": 0
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 0,
+        "equal": 540,
+        "left_higher": 367
+      },
+      "sequence_failure_discordance": {
+        "left_only": 0,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -34.06174200661521,
+          "descriptive_bootstrap_percentiles_95": [
+            -35.83183959156785,
+            -32.105200039032006
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -34.524782458927994,
+          "descriptive_bootstrap_percentiles_95": [
+            -36.90042596314272,
+            -32.31863268688797
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.21934057037946275,
+          "descriptive_bootstrap_percentiles_95": [
+            0.19614370098941705,
+            0.24285867130782
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "GMM critical minus GMM fixed budget 7",
+      "left_policy": "e0289",
+      "right_policy": "e0292",
+      "pointwise_cost_counts": {
+        "left_lower": 786,
+        "equal": 67,
+        "left_higher": 54
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 19,
+        "equal": 588,
+        "left_higher": 300
+      },
+      "sequence_failure_discordance": {
+        "left_only": 2,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -2.1190738699007716,
+          "descriptive_bootstrap_percentiles_95": [
+            -2.2296206116488175,
+            -1.967701613764525
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -1.973745370819644,
+          "descriptive_bootstrap_percentiles_95": [
+            -2.236823809660983,
+            -1.5286859887869293
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.09018332342999899,
+          "descriptive_bootstrap_percentiles_95": [
+            0.06977096038807203,
+            0.11147500334037905
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.002205071664829107,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.005488624986429596
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.09523809523809523,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.23809523809523808
+          ]
+        }
+      }
+    },
+    {
+      "name": "Gaussian critical minus Gaussian fixed budget 12",
+      "left_policy": "e0217",
+      "right_policy": "e0220",
+      "pointwise_cost_counts": {
+        "left_lower": 848,
+        "equal": 32,
+        "left_higher": 27
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 4,
+        "equal": 550,
+        "left_higher": 353
+      },
+      "sequence_failure_discordance": {
+        "left_only": 0,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -5.730981256890849,
+          "descriptive_bootstrap_percentiles_95": [
+            -5.935749538001232,
+            -5.4578037162799475
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -5.476772586512297,
+          "descriptive_bootstrap_percentiles_95": [
+            -5.941482753797873,
+            -4.69566641010678
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.20954226677675478,
+          "descriptive_bootstrap_percentiles_95": [
+            0.184686630415454,
+            0.2347676496362537
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "Gaussian critical minus GMM fixed budget 7",
+      "left_policy": "e0217",
+      "right_policy": "e0292",
+      "pointwise_cost_counts": {
+        "left_lower": 560,
+        "equal": 123,
+        "left_higher": 224
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 38,
+        "equal": 538,
+        "left_higher": 331
+      },
+      "sequence_failure_discordance": {
+        "left_only": 0,
+        "right_only": 1
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -0.7309812568908489,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.935749538001232,
+            -0.45780371627994726
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -0.47677258651229665,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.9414827537978722,
+            0.30433358989322
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.17580194015255685,
+          "descriptive_bootstrap_percentiles_95": [
+            0.14584914892774709,
+            0.20437675311768386
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": -0.0011025358324145535,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.0033594624860022394,
+            0.0
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": -0.047619047619047616,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.14285714285714285,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "GMM critical minus GMM one-shot batch",
+      "left_policy": "e0289",
+      "right_policy": "e0291",
+      "pointwise_cost_counts": {
+        "left_lower": 907,
+        "equal": 0,
+        "left_higher": 0
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 125,
+        "equal": 544,
+        "left_higher": 238
+      },
+      "sequence_failure_discordance": {
+        "left_only": 3,
+        "right_only": 3
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -38.756339581036386,
+          "descriptive_bootstrap_percentiles_95": [
+            -38.9173059041894,
+            -38.563719433719434
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -38.62796960804169,
+          "descriptive_bootstrap_percentiles_95": [
+            -38.91558353676,
+            -38.20572759446281
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": 0.004121215515459787,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.02080933810980475,
+            0.02909007518779019
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.005650037430178321,
+            0.0053824216223497204
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.23809523809523808,
+            0.23809523809523808
+          ]
+        }
+      }
+    },
+    {
+      "name": "Gaussian critical minus training greedy budget 11",
+      "left_policy": "e0217",
+      "right_policy": "e0355",
+      "pointwise_cost_counts": {
+        "left_lower": 822,
+        "equal": 26,
+        "left_higher": 59
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 465,
+        "equal": 353,
+        "left_higher": 89
+      },
+      "sequence_failure_discordance": {
+        "left_only": 0,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -4.730981256890849,
+          "descriptive_bootstrap_percentiles_95": [
+            -4.935749538001232,
+            -4.4578037162799475
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -4.476772586512297,
+          "descriptive_bootstrap_percentiles_95": [
+            -4.941482753797873,
+            -3.6956664101067798
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": -0.3454771971417317,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.37096459050857256,
+            -0.3207491881421714
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.0,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "GMM critical minus Gaussian critical",
+      "left_policy": "e0289",
+      "right_policy": "e0217",
+      "pointwise_cost_counts": {
+        "left_lower": 560,
+        "equal": 115,
+        "left_higher": 232
+      },
+      "pointwise_regret_counts": {
+        "left_lower": 238,
+        "equal": 485,
+        "left_higher": 184
+      },
+      "sequence_failure_discordance": {
+        "left_only": 3,
+        "right_only": 0
+      },
+      "differences": {
+        "row_weighted_mean_query_difference": {
+          "observed": -1.388092613009923,
+          "descriptive_bootstrap_percentiles_95": [
+            -1.5489283541578924,
+            -1.2507566898520792
+          ]
+        },
+        "sequence_balanced_mean_query_difference": {
+          "observed": -1.4969727843073475,
+          "descriptive_bootstrap_percentiles_95": [
+            -1.8580017524971724,
+            -1.261992602566994
+          ]
+        },
+        "mean_regret_db_difference": {
+          "observed": -0.08561861672255783,
+          "descriptive_bootstrap_percentiles_95": [
+            -0.11747816656714223,
+            -0.053003988719336016
+          ]
+        },
+        "row_failure_rate_difference": {
+          "observed": 0.0033076074972436605,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.006818181818181818
+          ]
+        },
+        "sequence_failure_rate_difference": {
+          "observed": 0.14285714285714285,
+          "descriptive_bootstrap_percentiles_95": [
+            0.0,
+            0.2857142857142857
+          ]
+        }
+      }
+    }
+  ],
+  "primary_failed_rows": [
+    {
+      "row_id": "scenario8:row3507",
+      "sequence_id": 72,
+      "e0289_cost": 4,
+      "e0289_regret_db": 3.674202967520614,
+      "e0292_cost": 7,
+      "e0292_regret_db": 0.0,
+      "e0290_cost": 11,
+      "e0290_regret_db": 0.0,
+      "e0217_cost": 4,
+      "e0217_regret_db": 0.36761317506137736,
+      "e0355_cost": 11,
+      "e0355_regret_db": 1.523623139457305
+    },
+    {
+      "row_id": "scenario8:row3596",
+      "sequence_id": 74,
+      "e0289_cost": 4,
+      "e0289_regret_db": 3.7126851034522232,
+      "e0292_cost": 7,
+      "e0292_regret_db": 0.0,
+      "e0290_cost": 11,
+      "e0290_regret_db": 0.0,
+      "e0217_cost": 4,
+      "e0217_regret_db": 0.2030768793747093,
+      "e0355_cost": 11,
+      "e0355_regret_db": 1.6670143345602124
+    },
+    {
+      "row_id": "scenario8:row3744",
+      "sequence_id": 77,
+      "e0289_cost": 7,
+      "e0289_regret_db": 4.202396667355236,
+      "e0292_cost": 7,
+      "e0292_regret_db": 4.202396667355236,
+      "e0290_cost": 13,
+      "e0290_regret_db": 0.0,
+      "e0217_cost": 3,
+      "e0217_regret_db": 0.0,
+      "e0355_cost": 11,
+      "e0355_regret_db": 1.3826830563265933
+    }
+  ]
+}

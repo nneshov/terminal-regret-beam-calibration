@@ -1,0 +1,18 @@
+\begin{table}[H]
+	\caption{Vienna complete vectors by partition. Parentheses give the number of calendar dates. Training fits the predictor. Validation is reused for configuration selection and threshold calibration. Every partition of A is development data. B and C provide evaluation on held-out dates with operator-specific training.}
+	\label{tab:vienna-splits}
+	\centering
+	\small
+	\begin{tabular}{lccc}
+		\toprule
+		\multirow{2}{*}{\textbf{Operator}}
+		& \multicolumn{3}{c}{\textbf{Complete vectors (calendar dates)}}\\
+		\cmidrule(lr){2-4}
+		& \textbf{Training} & \textbf{Validation} & \textbf{Evaluation}\\
+		\midrule
+		A & 24,804 (10) & 5,118 (3) & 3,465 (4)\\
+		B & 11,204 (6) & 3,455 (2) & 2,679 (2)\\
+		C & 4,335 (6) & 1,996 (2) & 1,464 (2)\\
+		\bottomrule
+	\end{tabular}
+\end{table}

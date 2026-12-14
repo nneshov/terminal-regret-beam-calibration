@@ -1,0 +1,52 @@
+[
+  {
+    "scenario": 1,
+    "model_id": "gaussian_relative",
+    "train_rows": 1540,
+    "train_sequences": 17,
+    "model_sha256": "ac825c46f701f7d11c898b69fed1d97a2983da73d5a6596acb51b121e1c23e68",
+    "fit_seconds": 0.00521231099992292,
+    "fit_info": {}
+  },
+  {
+    "scenario": 1,
+    "model_id": "gmm4_relative",
+    "train_rows": 1540,
+    "train_sequences": 17,
+    "model_sha256": "7a35571ee008c7132787471f03241b31c502f4bb14ad51035555f705393974eb",
+    "fit_seconds": 0.20405290899907413,
+    "fit_info": {
+      "converged": true,
+      "iterations": 28,
+      "training_lower_bound": -44.3958024581463,
+      "components": 4,
+      "reg_covar": 0.25,
+      "seed": 20261127
+    }
+  },
+  {
+    "scenario": 8,
+    "model_id": "gaussian_relative",
+    "train_rows": 2148,
+    "train_sequences": 41,
+    "model_sha256": "f2daf3190c07ebba7b453c3747660cf1d73e4cb918f1908cf1e1e779550a330b",
+    "fit_seconds": 0.002953918999992311,
+    "fit_info": {}
+  },
+  {
+    "scenario": 8,
+    "model_id": "gmm4_relative",
+    "train_rows": 2148,
+    "train_sequences": 41,
+    "model_sha256": "ce6c247670bfb5d0713a835cb308cb4c247db556df2c6c8320c5fd2fd0fe7d07",
+    "fit_seconds": 0.07325382899944088,
+    "fit_info": {
+      "converged": true,
+      "iterations": 2,
+      "training_lower_bound": -29.298588161634697,
+      "components": 4,
+      "reg_covar": 0.25,
+      "seed": 20261127
+    }
+  }
+]

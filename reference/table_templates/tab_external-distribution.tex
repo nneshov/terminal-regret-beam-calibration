@@ -1,0 +1,28 @@
+\begin{table}[H]
+\caption{Distribution of scalar measurement cost and power regret (dB) for the DeepSense scenario 8 nominal comparison. Cost intervals are descriptive sequence-cluster bootstrap intervals. The two-sided 95\% Clopper--Pearson sequence intervals require an additional IID Bernoulli assumption, which has not been established. A full scan is a structural zero-regret reference. Bold policy labels identify the proposed terminal-critical policies, not the best numerical result. Table S1 gives all remaining distribution and interval statistics.}
+\label{tab:external-distribution}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabularx}{\fulllength}{>{\raggedright\arraybackslash}Xcccccccc}
+\toprule
+\textbf{Policy} & \shortstack{\textbf{Mean}\\\textbf{cost}} & \shortstack{\textbf{Cost}\\\textbf{P25/50/75/95}} & \shortstack{\textbf{95\% cost}\\\textbf{interval}} & \shortstack{\textbf{Mean}\\\textbf{regret}} & \shortstack{\textbf{Regret}\\\textbf{P50/95/99}} & \shortstack{\textbf{Max.}\\\textbf{regret}} & \textbf{Failed seq.} & \shortstack{\textbf{95\% IID}\\\textbf{interval (\%)}}\\
+\midrule
+\textbf{GMM4 critical (primary)} & 4.881 & 4.0/5.0/6.0/8.0 & [4.77, 5.03] & 0.135 & 0.00/0.65/1.27 & 4.20 & 3/21 & [3.05, 36.34]\\
+GMM4 path residual & 9.935 & 8.0/10.0/11.0/13.0 & [9.29, 11.14] & 0.000 & 0.00/0.00/0.00 & 0.10 & 0/21 & [0.00, 16.11]\\
+GMM4 fixed budget & 7.000 & 7.0/7.0/7.0/7.0 & [7.00, 7.00] & 0.044 & 0.00/0.19/1.13 & 4.20 & 1/21 & [0.12, 23.82]\\
+GMM4 batch & 43.637 & 44.0/44.0/44.0/45.0 & [43.48, 43.77] & 0.130 & 0.00/0.74/2.28 & 3.55 & 3/21 & [3.05, 36.34]\\
+\midrule
+\textbf{Gaussian critical (ablation)} & 6.269 & 4.0/6.0/7.0/12.0 & [6.07, 6.55] & 0.220 & 0.00/1.13/1.95 & 2.35 & 0/21 & [0.00, 16.11]\\
+Gaussian path residual & 40.331 & 14.0/64.0/64.0/64.0 & [38.30, 42.23] & 0.001 & 0.00/0.00/0.00 & 0.21 & 0/21 & [0.00, 16.11]\\
+Gaussian fixed budget & 12.000 & 12.0/12.0/12.0/12.0 & [12.00, 12.00] & 0.011 & 0.00/0.00/0.40 & 1.48 & 0/21 & [0.00, 16.11]\\
+Gaussian batch & 51.773 & 51.5/53.0/54.0/55.0 & [51.60, 51.94] & 0.063 & 0.00/0.46/1.04 & 2.45 & 0/21 & [0.00, 16.11]\\
+\midrule
+Static greedy rank & 11.000 & 11.0/11.0/11.0/11.0 & [11.00, 11.00] & 0.566 & 0.32/2.02/2.37 & 2.95 & 0/21 & [0.00, 16.11]\\
+Static mean-power rank & 24.000 & 24.0/24.0/24.0/24.0 & [24.00, 24.00] & 0.368 & 0.00/1.84/2.45 & 2.95 & 0/21 & [0.00, 16.11]\\
+Full scan & 64.000 & 64.0/64.0/64.0/64.0 & [64.00, 64.00] & 0.000 & 0.00/0.00/0.00 & 0.00 & 0/21 & Structural zero\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

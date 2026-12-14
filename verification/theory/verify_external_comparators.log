@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "data": "generated synthetic arrays only",
+  "complete_codebook_size": 64,
+  "exact_failure_identity_record_checks": 12308,
+  "unpaid_input_noninterference_record_checks": 306,
+  "greedy_known_order_checks": 3,
+  "group_rank_checks": 4,
+  "checks": [
+    "linear-scale transformation not performed here",
+    "paid initial values only passed to conditional predictor",
+    "batch predictor called once or zero times for a full initial scan",
+    "inverse threshold ties and adjacent representable q values",
+    "bit 63 and full 64-bit mask without signed overflow",
+    "fixed-budget charged full fallback and invalid intermediate budget",
+    "sequence-any-failure critical-score inversion",
+    "exact-budget equality accepted without a spurious increment"
+  ]
+}

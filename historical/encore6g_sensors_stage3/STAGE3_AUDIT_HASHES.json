@@ -1,0 +1,14 @@
+{
+  "scope": "Metadata and source review only; no real power arrays or fitted models loaded",
+  "files": {
+    "generalized_replay.py": "217693a1738a38348678dcd810f02dc128d87dac4c3f2711f101b6edca28ee97",
+    "general_mixture.py": "9bef1f7018cd20dce0121cc043407d008ea5151c5c7d0a38ed4321981efd3339",
+    "external_comparators.py": "c31d820042604eb9f5102fda3f66569be10bd92497792434991af4bb3c3d32ef",
+    "run_external.py": "4ed0e617207f6827f4ba951cc901e365ce7ec93fb89bc62f0760d577b0f5caec",
+    "data_access.py": "20e31b5a35510abc80551ff4e9ac901184f0de537124f3274b9a347a1f690366",
+    "seal_external.py": "adc011a7ca0872972b6111de37fab0a830fd6bd4fc4063fa4dc90abe91438a6b",
+    "PROTOCOL.json": "a2c4363506a498171d4eaa748f35ba2351828e9cbcc56ed1be4224dccec66966",
+    "frozen/POLICIES.json": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c",
+    "STAGE3_AUDIT.md": "55a49c3ba3855479d675b3ba4b5fb2c4dd8a0f6131d8d2c419c30b84799ef703"
+  }
+}

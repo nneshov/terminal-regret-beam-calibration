@@ -1,0 +1,28 @@
+\begin{table}[H]
+	\caption{Vienna comparison at a 3 dB tolerance and nominal 5\% risk. Query counts are means out of eight. Fractions and percentages report observed snapshot violations. Bold rows identify the proposed sequential terminal-critical policies and their results, including the maximum-day calibration variants.}
+	\label{tab:vienna-primary}
+	\centering
+	\small
+	\setlength{\tabcolsep}{3pt}
+	\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xcccc}
+		\toprule
+		\multirow{2}{*}{\textbf{Policy}}
+		& \multicolumn{2}{c}{\textbf{Operator B}}
+		& \multicolumn{2}{c}{\textbf{Operator C}}\\
+		\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+		& \textbf{Queries} & \textbf{Violations} & \textbf{Queries} & \textbf{Violations}\\
+		\midrule
+		\textbf{Selected GMM, critical (primary)} & \textbf{4.200} & \textbf{137/2679 (5.11\%)} & \textbf{4.449} & \textbf{87/1464 (5.94\%)} \\
+		\textbf{Selected GMM, maximum day} & \textbf{4.191} & \textbf{141/2679 (5.26\%)} & \textbf{4.767} & \textbf{54/1464 (3.69\%)} \\
+		\textbf{Fixed GMM4, maximum day} & \textbf{4.515} & \textbf{118/2679 (4.40\%)} & \textbf{5.338} & \textbf{31/1464 (2.12\%)} \\
+		\textbf{Selected Gaussian, critical} & \textbf{4.372} & \textbf{177/2679 (6.61\%)} & \textbf{4.667} & \textbf{63/1464 (4.30\%)} \\
+		\textbf{Masked boosting, maximum day} & \textbf{4.810} & \textbf{122/2679 (4.55\%)} & \textbf{4.921} & \textbf{55/1464 (3.76\%)} \\
+		\midrule
+		Batch GMM, maximum day & 7.000 & 53/2679 (1.98\%) & 6.487 & 60/1464 (4.10\%) \\
+		Fixed-budget GMM & 5.000 & 84/2679 (3.14\%) & 6.000 & 55/1464 (3.76\%) \\
+		Optimal training static subset & 6.000 & 103/2679 (3.84\%) & 7.000 & 80/1464 (5.46\%) \\
+		Full scan & 8.000 & 0/2679 (0.00\%) & 8.000 & 0/1464 (0.00\%) \\
+		\bottomrule
+	\end{tabularx}
+	\par\smallskip\begin{minipage}{\linewidth}\footnotesize The fixed GMM4 result is a prespecified secondary analysis. Maximum-day calibration is a development heuristic, not a day-conditional guarantee.\end{minipage}
+\end{table}

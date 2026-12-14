@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": {
+    "equivalent_synthetic_fits": 2,
+    "equivalent_masked_conditionals": 390,
+    "equivalent_B64_paths": 8,
+    "cache_eviction_masks": 78,
+    "hidden_input_guards": 2,
+    "common_shift_conditionals": 10
+  },
+  "scope": "Synthetic arrays only; no saved model or real data loaded.",
+  "stage2_mixture_source_unchanged": true,
+  "stage3_mixture_sha256": "9bef1f7018cd20dce0121cc043407d008ea5151c5c7d0a38ed4321981efd3339"
+}

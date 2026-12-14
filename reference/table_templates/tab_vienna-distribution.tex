@@ -1,0 +1,34 @@
+\begin{table}[H]
+\caption{Distribution of measurement cost and regret for the Vienna policies in Table~\ref{tab:vienna-primary}. Cost is measured in scalar queries and regret in dB. P denotes percentiles. The 95\% intervals are descriptive cell-cluster bootstrap intervals (2,000 replicates), not future-day confidence bounds. Bold policy labels identify sequential terminal-critical variants, not the best numerical result. Full scanning has zero recorded regret by construction. Table S1 includes the remaining quantiles, mean-regret intervals and every saved configuration.}
+\label{tab:vienna-distribution}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabularx}{\fulllength}{c>{\raggedright\arraybackslash}Xcccccccc}
+\toprule
+\textbf{Op.} & \textbf{Policy} & \shortstack{\textbf{Mean}\\\textbf{cost}} & \shortstack{\textbf{Cost}\\\textbf{P25/50/75/95}} & \shortstack{\textbf{95\% cost}\\\textbf{interval}} & \shortstack{\textbf{Violation}\\\textbf{(\%)}} & \shortstack{\textbf{95\% rate}\\\textbf{interval}} & \shortstack{\textbf{Mean}\\\textbf{regret}} & \shortstack{\textbf{Regret}\\\textbf{P50/95/99}} & \shortstack{\textbf{Max.}\\\textbf{regret}}\\
+\midrule
+\multirow{9}{*}{B} & \textbf{Selected GMM, critical} & 4.200 & 3.0/4.0/5.0/6.0 & [4.10, 4.31] & 5.11 & [3.95, 6.54] & 0.465 & 0.00/3.20/7.62 & 12.40\\
+ & \textbf{Selected GMM, max. day} & 4.191 & 4.0/4.0/5.0/6.0 & [4.10, 4.28] & 5.26 & [4.09, 6.67] & 0.454 & 0.00/3.20/7.60 & 15.40\\
+ & \textbf{Fixed GMM4, max. day} & 4.515 & 4.0/4.0/5.0/7.0 & [4.41, 4.63] & 4.40 & [3.24, 5.75] & 0.375 & 0.00/2.60/7.44 & 15.40\\
+ & \textbf{Selected Gaussian, critical} & 4.372 & 3.0/4.0/5.0/7.0 & [4.25, 4.49] & 6.61 & [4.90, 8.41] & 0.528 & 0.00/3.60/8.00 & 13.90\\
+ & \textbf{Boosting, max. day} & 4.810 & 4.0/4.0/6.0/8.0 & [4.70, 4.94] & 4.55 & [3.32, 6.05] & 0.355 & 0.00/2.71/8.12 & 13.90\\
+ & Batch GMM, max. day & 7.000 & 7.0/7.0/7.0/7.0 & [7.00, 7.00] & 1.98 & [1.06, 3.20] & 0.179 & 0.00/1.50/4.10 & 7.40\\
+ & Fixed-budget GMM & 5.000 & 5.0/5.0/5.0/5.0 & [5.00, 5.00] & 3.14 & [2.26, 4.05] & 0.310 & 0.00/2.00/6.00 & 15.40\\
+ & Training-optimal static & 6.000 & 6.0/6.0/6.0/6.0 & [6.00, 6.00] & 3.84 & [2.62, 5.34] & 0.391 & 0.00/2.80/4.40 & 6.40\\
+ & Full scan & 8.000 & 8.0/8.0/8.0/8.0 & [8.00, 8.00] & 0.00 & [0.00, 0.00] & 0.000 & 0.00/0.00/0.00 & 0.00\\
+\midrule
+\multirow{9}{*}{C} & \textbf{Selected GMM, critical} & 4.449 & 3.0/4.0/5.0/7.0 & [4.24, 4.70] & 5.94 & [4.66, 7.31] & 0.479 & 0.00/4.00/10.11 & 21.00\\
+ & \textbf{Selected GMM, max. day} & 4.767 & 4.0/5.0/6.0/8.0 & [4.56, 5.02] & 3.69 & [2.40, 5.14] & 0.309 & 0.00/1.70/8.75 & 21.00\\
+ & \textbf{Fixed GMM4, max. day} & 5.338 & 4.0/5.0/6.0/8.0 & [5.15, 5.58] & 2.12 & [1.22, 3.19] & 0.207 & 0.00/0.27/7.00 & 21.60\\
+ & \textbf{Selected Gaussian, critical} & 4.667 & 4.0/4.0/5.0/7.0 & [4.49, 4.88] & 4.30 & [2.92, 5.70] & 0.342 & 0.00/2.10/8.54 & 21.00\\
+ & \textbf{Boosting, max. day} & 4.921 & 3.0/5.0/6.0/8.0 & [4.70, 5.20] & 3.76 & [2.84, 4.61] & 0.329 & 0.00/1.88/8.64 & 21.60\\
+ & Batch GMM, max. day & 6.487 & 5.0/8.0/8.0/8.0 & [6.32, 6.69] & 4.10 & [2.80, 5.43] & 0.360 & 0.00/0.98/10.07 & 21.00\\
+ & Fixed-budget GMM & 6.000 & 6.0/6.0/6.0/6.0 & [6.00, 6.00] & 3.76 & [2.44, 5.60] & 0.318 & 0.00/1.60/7.94 & 19.50\\
+ & Training-optimal static & 7.000 & 7.0/7.0/7.0/7.0 & [7.00, 7.00] & 5.46 & [3.48, 7.57] & 0.487 & 0.00/3.78/11.50 & 22.90\\
+ & Full scan & 8.000 & 8.0/8.0/8.0/8.0 & [8.00, 8.00] & 0.00 & [0.00, 0.00] & 0.000 & 0.00/0.00/0.00 & 0.00\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,9 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+selfcheck : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage2/benchmark/selfcheck.py
+check_math : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage2/theory/check_math.py
+audit_conditionals : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage2/theory/audit_conditionals.py
+audit_validation_replay : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage2/theory/audit_validation_replay.py
+verify_generalized_replay : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage3/verify_generalized_replay.py
+verify_general_mixture : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage3/verify_general_mixture.py
+verify_external_comparators : /opt/pyvenv/bin/python -B $RUNS/theory/encore6g_sensors_stage3/verify_external_comparators.py
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

@@ -1,0 +1,14 @@
+{
+  "freeze_evaluation.py": "726138b4c722f5a0420fad72b0ba347f50ec3f7a62746db12d9897968dbe2223",
+  "run_development.py": "70bd838e896adf45cdb200c74f54459c8713d1e26efac8505197c19b580e448b",
+  "run_evaluation.py": "c25d7d48415ce4ea2d92d6949710c679ef69ee382bf19b0256cedb1ee21304da",
+  "calibration.py": "a0bbca946ff7d3f7e3a3c840fbbef04ddd714078dfd4c9c15a3d2950de5cab4d",
+  "mixture_model.py": "c35a9fb530c6b384a3a7bd914bc8529fcbb260ff4c0961bf02f51680f01a04e9",
+  "learned_baseline.py": "15a203b00b31c6b3e245a928929ecad68525ed04a3648fa47b066be8201860c1",
+  "benchmark/primitives.py": "ff968457315cc81379d36c6d28ceb4b6ebe703338844f36f3827ae3f974c1566",
+  "evaluation_helpers.py": "5fa83617eb5a481da55f020e04923aa2fa7d8c2d64e088af4c964a5535e62daf",
+  "data/dataset_io.py": "64b7feb18fc11b33e4a628b9bcb7e5f204d82c26516518250c2a9df0d8d32d55",
+  "RESEARCH_PROTOCOL.json": "786f7ad83b40f8ac912089e9e15745c94c921312cf895865b62658ea9c60e44f",
+  "frozen/TEST_PLAN.json": "71c6a1287869e055df20be26b26e5029b6df58e4bfb2f14a935ff16817e84c04",
+  "data/file_catalog.json": "dbbff0f42a1fab1ad3e61be060e55e7664c9368b18ca03063240b8f9e9a23dbb"
+}

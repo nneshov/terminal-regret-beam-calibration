@@ -1,0 +1,228 @@
+{
+  "revision": "v3.1",
+  "date": "2026-12-08",
+  "scope": "Targeted N1/N2 verifier and N3 text revision. No new training or scientific validation.",
+  "tested_candidate_zip_sha256": "cce1a0c25bc01c1b928e78232a4aa5ecf6d2fdecf3bea6c613b39554b594cbb0",
+  "tested_functional_files_sha256": {
+    "workflow.py": "02f97c197abf1cbfe299ad497f7ef9a4d78664eee1172f1d2f457d10766e9f4d",
+    "test_verification_guards.py": "0424feaa70c95c724c2e03bb604050bcb50c2e25fe4aff1b1174f0fb75bd6504",
+    "verify_crc_archived_decisions.py": "100c1864e2f87244a2fbd3df12f1acd1b23510bbb854ee76c8ab11cbbc4c1b8a",
+    "verify_direct_crc_equivalence.py": "36c03006553f2aba293901d0ac7100f16a2a94a8337f25e1ef84320471663539",
+    "reference/reporting_manuscript.tex": "2aa562ebca915738b284d9e6ccbb02206c85f3e09f842e8e5d0d613c792a1a50"
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "matplotlib": "3.10.8",
+      "threadpoolctl": "3.6.0",
+      "PyMuPDF": "1.26.7"
+    },
+    "process_affinity_cpu_count": 5
+  },
+  "commands_from_clean_candidate_root": [
+    {
+      "command": "python -B workflow.py verify",
+      "exit_status": 0,
+      "log": "candidate_verify.log"
+    },
+    {
+      "command": "python -B workflow.py crc --out runs/crc_v3_1",
+      "exit_status": 0,
+      "log": "candidate_crc.log"
+    },
+    {
+      "command": "OPENBLAS_CORETYPE=Haswell python -B workflow.py crc --out runs/crc_haswell_v3_1",
+      "exit_status": 0,
+      "log": "candidate_crc_haswell.log"
+    },
+    {
+      "command": "python -B test_verification_guards.py --out runs/guards_v3_1 --crc-current runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+      "status": "Interrupted by the combined tool-call time limit after 10 completed successful cases; not a completed suite. Repeated in fresh output directory.",
+      "log": "candidate_guards.log"
+    },
+    {
+      "command": "python -B test_verification_guards.py --out runs/guards_complete_v3_1 --crc-current runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+      "exit_status": 0,
+      "log": "clean_guards.log"
+    },
+    {
+      "command": "python -B workflow.py verify",
+      "exit_status": 0,
+      "log": "candidate_verify_after.log"
+    }
+  ],
+  "crc": {
+    "crc_v3_1": {
+      "passed": true,
+      "configurations": 18,
+      "changed_affine_candidate_counts": 0,
+      "changed_loss_evaluation_counts": 0,
+      "changed_any_diagnostics": 0,
+      "max_current_rank_direct_difference": 2.4424906541753444e-15,
+      "calibration_solver_pair_rows": 92124,
+      "development_solver_pair_rows": 62370,
+      "archived_decisions_compared": 124740,
+      "max_archived_regret_difference_db": 0.0,
+      "threshold_atol": 1e-12,
+      "regret_atol_db": 1e-09,
+      "exit_status": 0
+    },
+    "crc_haswell_v3_1": {
+      "passed": true,
+      "configurations": 18,
+      "changed_affine_candidate_counts": 18,
+      "changed_loss_evaluation_counts": 1,
+      "changed_any_diagnostics": 18,
+      "max_current_rank_direct_difference": 2.4424906541753444e-15,
+      "calibration_solver_pair_rows": 92124,
+      "development_solver_pair_rows": 62370,
+      "archived_decisions_compared": 124740,
+      "max_archived_regret_difference_db": 0.0,
+      "threshold_atol": 1e-12,
+      "regret_atol_db": 1e-09,
+      "exit_status": 0
+    }
+  },
+  "guards": {
+    "passed": true,
+    "cases": [
+      {
+        "case": "crc_diagnostics",
+        "expected_success": true,
+        "exit_status": 0,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "crc_threshold",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "crc_failure_count",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "crc_outcome_flag",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "crc_configuration",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "crc_rank",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "vienna_positive",
+        "expected_success": true,
+        "exit_status": 0,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "deepsense_positive",
+        "expected_success": true,
+        "exit_status": 0,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "vienna_policy_config",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "deepsense_policy_id",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "vienna_policy_count",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "deepsense_policy_order",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "vienna_outcome_regret",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "deepsense_outcome_discrete",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      },
+      {
+        "case": "deepsense_outcome_shape",
+        "expected_success": false,
+        "exit_status": 1,
+        "result_written": true,
+        "passed": true
+      }
+    ]
+  },
+  "existing_v3_refit_comparison": {
+    "passed": true,
+    "policies": 1512,
+    "elements_compared": 12229909,
+    "new_training": false,
+    "report": "refit_existing_comparison.json",
+    "command": "refit_existing_comparison_command.py.txt"
+  },
+  "unchanged_scientific_artifacts": {
+    "original_crc_solver_sha256": "36c03006553f2aba293901d0ac7100f16a2a94a8337f25e1ef84320471663539",
+    "crc_reference_csv_sha256": "bb568fcda7e8653fdb1427c126b5c470c9316d10b38f6ebb0618bf7cc9d19ce3",
+    "historical_files_changed": false,
+    "all_core_and_supplementary_data_unchanged": true
+  },
+  "original_release_comparison": {
+    "original_files": 822,
+    "changed_existing_files": [
+      "README.md",
+      "RESULT_MAP.json",
+      "reference/reporting_manuscript.tex",
+      "verification/README.txt",
+      "workflow.py"
+    ],
+    "unchanged_existing_files": 817,
+    "removed_existing_files": []
+  }
+}

@@ -1,0 +1,2 @@
+{"name": "train_deepsense", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/train2_deepsense/encore6g_sensors_stage3/run_external.py", "prepare", "--scenarios", "1", "8"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 13.048752753999906, "threads": 2}
+{"name": "evaluate_refitted_deepsense", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/train2_deepsense/encore6g_sensors_stage3/run_external.py", "evaluate", "--scenarios", "8", "1"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 11.635291345000041, "threads": 2}

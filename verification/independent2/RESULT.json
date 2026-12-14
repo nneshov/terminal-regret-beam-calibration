@@ -1,0 +1,81 @@
+{
+  "data": {
+    "scope": "Independent numerical reductions and grouped uncertainty checks of supplied outcomes; no original analysis code imported, no models fitted or policies selected.",
+    "cohorts": [
+      {
+        "dataset": "vienna",
+        "cohort": "A",
+        "policies": 378,
+        "rows": 3465,
+        "groups": 74
+      },
+      {
+        "dataset": "vienna",
+        "cohort": "B",
+        "policies": 378,
+        "rows": 2679,
+        "groups": 71
+      },
+      {
+        "dataset": "vienna",
+        "cohort": "C",
+        "policies": 378,
+        "rows": 1464,
+        "groups": 39
+      },
+      {
+        "dataset": "deepsense",
+        "cohort": "1",
+        "policies": 189,
+        "rows": 370,
+        "groups": 6
+      },
+      {
+        "dataset": "deepsense",
+        "cohort": "8",
+        "policies": 189,
+        "rows": 907,
+        "groups": 21
+      }
+    ],
+    "uncapped_policies": 6,
+    "manifest_errors": [],
+    "numeric_values_checked": 11800455,
+    "mismatch_count": 0,
+    "script_sha256": "268bf925b6e43b97578f6d9f81b23b0b7fab86ca89d1952d923f5ff54a6a3cf1",
+    "sources_unchanged": true
+  },
+  "failure": {
+    "scope": "Independent conditional Gaussian/mixture algebra on supplied frozen parameters and stored acquisition orders. No fitting, policy change, or new measurements.",
+    "sequence_score_rows_verified": 84,
+    "failure_trace_rows_verified": 23,
+    "failure_summary_rows_verified": 3,
+    "unacceptable_prefixes_checked": 6126,
+    "numeric_values_checked": 10349,
+    "mismatch_count": 0,
+    "script_sha256": "cc3d97e1fc9d10b24d60ebd34635b31538181417d2ed8b7ff651a722f2475d8a",
+    "sources_unchanged": true
+  },
+  "table": {
+    "scope": "Exact displayed decimal checks against supplementary tables independently verified from outcomes.",
+    "table_rows_checked": {
+      "tab:vienna-distribution": 18,
+      "tab:external-distribution": 11,
+      "tab:gmm-failure-trace": 3,
+      "tab:sequence-failures": 21
+    },
+    "mismatch_count": 0,
+    "tex_sha256": "5b3c629f0f1c68973e5fc8a2e5cb1a48228027c6898f91ede5cc462b8183d98e",
+    "script_sha256": "aea58baf961f152532f1c751f5cf81ef59bae371168fab463559589bc49605ad"
+  },
+  "callback": {
+    "passed": true,
+    "decisions_checked": 672,
+    "paid_input_helper_checks": 2576,
+    "finite_64beam_fallbacks_checked": 64,
+    "source_sha256": "5cf2912868bda9f169614bb6b92f31e230d358221faeea4dcf29a8609e15ba92",
+    "no_refit": true,
+    "no_new_runtime_measurements": true,
+    "note": "For q=+infinity the callback directly uses model.rank; its complete-scan order need not match the adaptive path retained by offline replay. Choice, cost, regret and distinct paid inputs match."
+  }
+}

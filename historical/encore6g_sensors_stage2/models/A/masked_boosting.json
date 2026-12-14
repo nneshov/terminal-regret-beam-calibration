@@ -1,0 +1,133 @@
+{
+  "id": "masked_boosting",
+  "family": "masked_boosting",
+  "kind": "boosting",
+  "operator": "A",
+  "training_rows": 24804,
+  "fit_seconds": 5.844092642999385,
+  "model_sha256": "d8adb0d36f2f7fda002507dfa5800ece42697ea02cc2680c73df0037218b6d73",
+  "fit_info": {
+    "kind": "masked_histogram_gradient_boosting",
+    "training_rows": 24804,
+    "n_beams": 6,
+    "training_dates": [
+      "2024-06-27",
+      "2024-07-01",
+      "2024-07-04",
+      "2024-07-05",
+      "2024-08-22",
+      "2024-08-23",
+      "2024-08-25",
+      "2024-08-26",
+      "2024-08-27",
+      "2024-08-28"
+    ],
+    "training_power_sha256": "84ba49346cb1e40dd37ed9aee493f3690477c63c50f969bffaa46376de7a679e",
+    "training_dates_sha256": "d0e3ad9b2b999c0d6780499dee3ce531a1f8c402c09059dfe94fae84d94e29d8",
+    "split_guard": "All supplied split labels, if present, must be train",
+    "anchor": 0,
+    "rank": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "anchor_rule": "training mean-power rank[0] unless caller supplied an anchor",
+    "representation": "Only paid contrasts P_b - P_anchor; unknown coordinates are NaN",
+    "mask_samples_per_vector": 8,
+    "mask_distribution": "Uniform with replacement over nonempty anchor-containing proper subsets",
+    "model_parameters": {
+      "loss": "squared_error",
+      "learning_rate": 0.05,
+      "max_iter": 150,
+      "max_leaf_nodes": 15,
+      "max_depth": null,
+      "min_samples_leaf": 50,
+      "l2_regularization": 0.0,
+      "max_bins": 255,
+      "categorical_features": null,
+      "early_stopping": false
+    },
+    "seed": 20261127,
+    "mask_seed_final": 20261127,
+    "mask_seed_internal_fit": 20261128,
+    "mask_seed_internal_residual": 20261129,
+    "regressor_seed": "seed + target beam index",
+    "final_masked_training_counts": [
+      0,
+      102071,
+      101922,
+      102548,
+      102312,
+      101919
+    ],
+    "final_fit_seconds_per_beam": [
+      0.0,
+      0.578276611999172,
+      0.5228514240006916,
+      0.5231733790005819,
+      0.5512737000008201,
+      0.5157140540013643
+    ],
+    "residual_date": "2024-08-28",
+    "residual_source_rows": 5625,
+    "internal_fit_source_rows": 19179,
+    "internal_masked_training_counts": [
+      0,
+      78876,
+      79253,
+      79093,
+      79197,
+      78786
+    ],
+    "internal_fit_seconds_per_beam": [
+      0.0,
+      0.6078600620003272,
+      0.5057732260011107,
+      0.4652831109997351,
+      0.4299254329998803,
+      0.40872470700014674
+    ],
+    "residual_masked_counts": [
+      0,
+      23139,
+      23355,
+      23049,
+      23255,
+      23198
+    ],
+    "centered_residual_sd_db": [
+      0.0,
+      4.930762742686386,
+      5.603185615959904,
+      6.404229098359555,
+      6.503496561879048,
+      7.660777287928328
+    ],
+    "residual_bias_db": [
+      null,
+      -0.15294184895864532,
+      0.11061358084172078,
+      0.6138223746569901,
+      0.389257246056758,
+      1.3491669932866757
+    ],
+    "scale_sources": [
+      "exact_zero_anchor",
+      "last_training_date_centered_residual_sd",
+      "last_training_date_centered_residual_sd",
+      "last_training_date_centered_residual_sd",
+      "last_training_date_centered_residual_sd",
+      "last_training_date_centered_residual_sd"
+    ],
+    "scale_floor_db": 0.1,
+    "scale_interpretation": "Fixed empirical nuisance scales; not calibrated predictive bounds",
+    "internal_anchor_exposure": "The fixed anchor/rank may use all training dates; only the temporary regression fit excludes the last date",
+    "n_threads": 2,
+    "numpy_version": "2.3.5",
+    "sklearn_version": "1.8.0",
+    "total_fit_seconds": 5.776101244999154
+  }
+}

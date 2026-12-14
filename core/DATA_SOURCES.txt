@@ -1,0 +1,9 @@
+Vienna 4G/5G Drive-Test Dataset, Zenodo release v5
+https://doi.org/10.5281/zenodo.21372657
+https://creativecommons.org/licenses/by/4.0/
+The prepared NPZ files are derived from the source scanner measurements. Their fixed partitions, preparation metadata, attribution and source documentation are included under vienna/data. The CC BY 4.0 source attribution remains in source_scanner_README.md. Cite the dataset authors as listed at the DOI.
+
+DeepSense scenario 1 and scenario 8
+https://github.com/jmoraispk/Position-Beam-Prediction
+Pinned revision: a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf
+The upstream code package states CC BY-NC-SA 4.0. Its source code is not copied here. Separate redistribution terms for the source arrays have not been established. The downloader retrieves four pinned files directly from the author repository and checks byte sizes, SHA-256 and Git blob SHA-1. Users should consult the upstream terms. No raw DeepSense source array is distributed in this package. The sequence split manifests, models and stored evaluation outcomes are research artifacts from this study.

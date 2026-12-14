@@ -1,0 +1,18 @@
+% Synthetic IID diagnostic; plus/minus values are replicate-based Monte Carlo SE.
+\begin{table}[t]
+\centering
+\caption{Synthetic IID calibration using a fixed misspecified Gaussian predictor. Entries are means $\pm$ Monte Carlo standard errors across 500 independent calibration/test replicates per sample size; each replicate has 200 test records. Failure means terminal regret greater than 3 dB (up to the implementation tolerance). The nominal marginal target is 5\%.}
+\label{tab:synthetic-iid}
+\begin{tabular}{rlrr}
+\hline
+$n_{\mathrm{cal}}$ & Calibration rule & Failure rate (\%) & Paid queries \\
+\hline
+50 & Critical & 4.024 $\pm$ 0.144 & 3.805 $\pm$ 0.018 \\
+50 & Path residual & 0.054 $\pm$ 0.008 & 5.306 $\pm$ 0.010 \\
+50 & Two-half maximum & 1.868 $\pm$ 0.098 & 4.249 $\pm$ 0.021 \\
+200 & Critical & 4.923 $\pm$ 0.095 & 3.614 $\pm$ 0.009 \\
+200 & Path residual & 0.074 $\pm$ 0.009 & 5.191 $\pm$ 0.005 \\
+200 & Two-half maximum & 3.760 $\pm$ 0.085 & 3.765 $\pm$ 0.010 \\
+\hline
+\end{tabular}
+\end{table}

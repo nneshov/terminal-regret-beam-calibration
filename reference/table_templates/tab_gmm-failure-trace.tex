@@ -1,0 +1,18 @@
+\begin{table}[H]
+\caption{Post-test diagnosis of the three primary GMM violations on DeepSense scenario 8. The same frozen GMM, acquisition path and $q_\alpha=2.608363$ are used. $k_{\mathrm{stop}}$ is the original paid count and $k_{\mathrm{ok}}$ is the first acceptable count on the unchanged path. The excess location, scale and upper bound refer to the globally strongest recorded beam at the original stop, which is hidden at that state. All power quantities are in dB. $C_\delta$ is the row critical score. The maximum calibration sequence score is 2.608363 (before the strict guard). The row identifiers and the full prefix traces are in Table S5.}
+\label{tab:gmm-failure-trace}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\fulllength}{@{\extracolsep{\fill}}ccccccccc@{}}
+\toprule
+\textbf{Seq.} & \textbf{Rows} & $\boldsymbol{k_{\mathrm{stop}}}$ & $\boldsymbol{k_{\mathrm{ok}}}$ & $\boldsymbol{R}$ & $\boldsymbol{\mu_{b^*}}$ & $\boldsymbol{\sigma_{b^*}}$ & $\boldsymbol{\mu_{b^*}+q\sigma_{b^*}}$ & $\boldsymbol{C_\delta}$\\
+\midrule
+72 & 43 & 4 & 6 & 3.674 & -1.288 & 1.553 & 2.763 & 2.755\\
+74 & 45 & 4 & 6 & 3.713 & -1.285 & 1.506 & 2.644 & 2.800\\
+77 & 53 & 7 & 11 & 4.202 & -1.371 & 1.497 & 2.534 & 3.000\\
+\bottomrule
+\end{tabular*}
+\end{adjustwidth}
+\end{table}

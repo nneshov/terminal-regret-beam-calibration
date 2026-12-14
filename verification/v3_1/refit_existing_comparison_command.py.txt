@@ -1,0 +1,8 @@
+# Actual comparison command: python -B - <<'PY' (from the working v3.1 code directory)
+import workflow as w
+from pathlib import Path
+r=Path('/mnt/data/v3_work/tests'); v=r/'train2_vienna/encore6g_sensors_stage2';d=r/'train2_deepsense/encore6g_sensors_stage3'
+report={'scope':'New comparisons of existing v3 refit outputs. No training rerun in v3.1.', 'vienna':w.policies_comparison(w.V/'frozen/POLICIES.json',v/'frozen/POLICIES.json'),'deepsense':w.policies_comparison(w.D/'frozen/POLICIES.json',d/'frozen/POLICIES.json'),'vienna_refit_outcomes':{op:w.outcome_comparison(w.V/f'results/{op}/policy_outcomes.npz',v/f'results/{op}/policy_outcomes.npz') for op in 'ABC'},'deepsense_refit_outcomes':{str(sc):w.outcome_comparison(w.D/f'results/scenario{sc}_outcomes.npz',d/f'results/scenario{sc}_outcomes.npz') for sc in (1,8)}}
+out=Path('/mnt/data/v31_work/refit_existing_comparison');out.mkdir();w.finish_train_report(out,report);print((out/'RESULT.json').read_text())
+# These previously generated refit outputs were locally available during the revision.
+# They are not new inputs or prerequisites of the delivered reproduction package.

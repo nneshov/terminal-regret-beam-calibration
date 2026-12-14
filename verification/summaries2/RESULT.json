@@ -1,0 +1,32 @@
+{
+  "S1_all_policy_metrics.csv": {
+    "rows": 1512,
+    "numeric_values": 93744,
+    "other_values": 22680,
+    "tolerance": 1e-10
+  },
+  "S2_deepsense_per_sequence.csv": {
+    "rows": 5103,
+    "numeric_values": 107163,
+    "other_values": 5103,
+    "tolerance": 1e-10
+  },
+  "S3_vienna_per_date.csv": {
+    "rows": 3024,
+    "numeric_values": 18144,
+    "other_values": 9072,
+    "tolerance": 1e-10
+  },
+  "S4_full_path_metrics.csv": {
+    "rows": 6,
+    "numeric_values": 300,
+    "other_values": 48,
+    "tolerance": 1e-10
+  },
+  "S4_full_path_per_sequence.csv": {
+    "rows": 126,
+    "numeric_values": 882,
+    "other_values": 126,
+    "tolerance": 1e-10
+  }
+}

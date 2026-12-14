@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "status": "written before unlocking B/C test",
+  "primary_objective": {
+    "delta_db": 3,
+    "alpha": 0.05
+  },
+  "fresh_confirmation": [
+    "B",
+    "C"
+  ],
+  "A_status": "development, including earlier test",
+  "primary_candidate": "family_selected mixture_relative critical",
+  "predeclared_robustness_candidate": "family_selected mixture_relative worst_day_critical",
+  "matched_competitors": "Gaussian absolute/relative and masked boosting with the same calibration, plus trained static and fixed-budget adaptive policies",
+  "same_path_ablation": "fixed Gaussian relative shrinkage0.1 UCB beta1 and fixed GMM4 reg0.25 UCB beta1; no validation model selection",
+  "risk_assessment": "Report each operator and date separately. A test violation rate above alpha is a transfer failure at that objective, even if cost falls. Do not declare cost/risk dominance from cheaper but riskier policies.",
+  "success_interpretation": "A supported practical contribution requires held-out cost reduction together with an acceptable measured delta-violation rate and explicit comparisons to direct empirical CRC tuning. No statistical firstness or general future-day guarantee follows from these data.",
+  "sensitivity": "All frozen delta={1,3,6}, alpha={.01,.05,.1} policies are reported; none may replace a failed primary objective without being labelled secondary.",
+  "curves": "For fixed-reference and validation-selected primary paths, q-grid outcomes may be plotted descriptively; the test curve may not select the deployed threshold.",
+  "clustering": "Paired physical-cell cluster bootstrap, conditional on the observed days; per-day and unseen-training-cell strata; no row-IID significance claim.",
+  "implementation_correction": "All deployed q are constrained to q>=0. The earlier protocol's allowance of negative exact thresholds was not used. This does not change any generated validation result.",
+  "additional_baseline": "Fixed-budget adaptive acquisition uses the same frozen model/acquisition grid, with budget and configuration selected on validation only.",
+  "pre_unlock_acquisition_amendment": "The GMM grid also includes exact component-weighted EI and EI-delta as stronger Bayesian acquisition adapters. Earlier ei/ei_delta are explicitly moment-matched heuristics. This was added before any B/C test modeling, after code/literature audit, and selected on validation by the same rule.",
+  "pre_unlock_batch_amendment": "The final unsealed revision adds a calibrated one-shot candidate set after one or two paid initial ranked beams, using the same Gaussian/GMM/boosting models. This is a scalar-RSRP/dB-loss adapter inspired by candidate-set CRC, not an exact SCAN-BEST reproduction. Its models, initial count and thresholds are validation-selected before test.",
+  "locked_data_hashes_source": "data/file_catalog.json",
+  "no_post_test_tuning": true
+}

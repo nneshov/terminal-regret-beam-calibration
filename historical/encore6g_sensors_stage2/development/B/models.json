@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gaussian_absolute_s0.01",
+    "family": "gaussian_absolute",
+    "kind": "gaussian",
+    "relative": false,
+    "shrinkage": 0.01,
+    "fit_seconds": 0.0013547399994422449
+  },
+  {
+    "id": "gaussian_absolute_s0.1",
+    "family": "gaussian_absolute",
+    "kind": "gaussian",
+    "relative": false,
+    "shrinkage": 0.1,
+    "fit_seconds": 0.001662022999880719
+  },
+  {
+    "id": "gaussian_absolute_s0.3",
+    "family": "gaussian_absolute",
+    "kind": "gaussian",
+    "relative": false,
+    "shrinkage": 0.3,
+    "fit_seconds": 0.0016859789993759478
+  },
+  {
+    "id": "gaussian_relative_s0.01",
+    "family": "gaussian_relative",
+    "kind": "gaussian",
+    "relative": true,
+    "shrinkage": 0.01,
+    "fit_seconds": 0.0019866709990310483
+  },
+  {
+    "id": "gaussian_relative_s0.1",
+    "family": "gaussian_relative",
+    "kind": "gaussian",
+    "relative": true,
+    "shrinkage": 0.1,
+    "fit_seconds": 0.0021515899989026366
+  },
+  {
+    "id": "gaussian_relative_s0.3",
+    "family": "gaussian_relative",
+    "kind": "gaussian",
+    "relative": true,
+    "shrinkage": 0.3,
+    "fit_seconds": 0.002204419999543461
+  },
+  {
+    "id": "mixture_relative_k1_r0.25",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 1,
+    "reg_covar": 0.25,
+    "fit_seconds": 0.007408588000544114
+  },
+  {
+    "id": "mixture_relative_k1_r1",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 1,
+    "reg_covar": 1.0,
+    "fit_seconds": 0.007287415000973851
+  },
+  {
+    "id": "mixture_relative_k2_r0.25",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 2,
+    "reg_covar": 0.25,
+    "fit_seconds": 0.033527785000842414
+  },
+  {
+    "id": "mixture_relative_k2_r1",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 2,
+    "reg_covar": 1.0,
+    "fit_seconds": 0.029189972001404385
+  },
+  {
+    "id": "mixture_relative_k4_r0.25",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 4,
+    "reg_covar": 0.25,
+    "fit_seconds": 0.08766267800092464
+  },
+  {
+    "id": "mixture_relative_k4_r1",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 4,
+    "reg_covar": 1.0,
+    "fit_seconds": 0.08033639099994616
+  },
+  {
+    "id": "mixture_relative_k8_r0.25",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 8,
+    "reg_covar": 0.25,
+    "fit_seconds": 0.16403422100120224
+  },
+  {
+    "id": "mixture_relative_k8_r1",
+    "family": "mixture_relative",
+    "kind": "mixture",
+    "components": 8,
+    "reg_covar": 1.0,
+    "fit_seconds": 0.09096076999958314
+  }
+]

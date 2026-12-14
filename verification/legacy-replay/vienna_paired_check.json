@@ -1,0 +1,6 @@
+{
+  "records": 93,
+  "exact_decoded_json_equality": true,
+  "reference": "historical/encore6g_sensors_stage2/results/paired_comparisons.json",
+  "reconstructed": "runs/legacy/vienna/paired_comparisons.json"
+}

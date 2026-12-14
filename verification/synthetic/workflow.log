@@ -1,0 +1,4 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+original_synthetic : /opt/pyvenv/bin/python -B $RUNS/synthetic/encore6g_sensors_stage2/simulation/run_iid_study.py
+synthetic_displays : /opt/pyvenv/bin/python -B $RUNS/synthetic/encore6g_sensors_stage2/simulation/make_report.py
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

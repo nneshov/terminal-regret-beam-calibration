@@ -1,0 +1,14 @@
+{
+  "operators": [
+    "B",
+    "C"
+  ],
+  "frozen_protocol_sha256": "71c6a1287869e055df20be26b26e5029b6df58e4bfb2f14a935ff16817e84c04",
+  "frozen_hyperparameters_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33",
+  "source_model_seal_sha256": "2cb3a196fe7ab9332628fdbb93883dbf022f2bf46ea3ae23bfbd8e43878a598b",
+  "unlocked_by": "/root",
+  "unlocked_at": "2026-11-27T01:57:24.523130+00:00",
+  "client_research_date": "2026-11-27",
+  "authorization": "User requested autonomous experiments until a defensible paper contribution; no further consent requested",
+  "scope": "First frozen-policy evaluation only; no refitting or test-based policy selection"
+}

@@ -1,0 +1,2 @@
+{"name": "original_synthetic", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/synthetic/encore6g_sensors_stage2/simulation/run_iid_study.py"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 4.116659888999948, "threads": 2}
+{"name": "synthetic_displays", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/synthetic/encore6g_sensors_stage2/simulation/make_report.py"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 2.244666471000073, "threads": 1}

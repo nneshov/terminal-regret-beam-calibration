@@ -1,0 +1,2 @@
+{"name": "uncapped_prepare", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/uncapped/run/run_uncapped64.py", "--stage3", "$RUNS/uncapped/encore6g_sensors_stage3", "--prepare"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 1.1375845590000608, "threads": 2}
+{"name": "uncapped_run", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/uncapped/run/run_uncapped64.py", "--stage3", "$RUNS/uncapped/encore6g_sensors_stage3", "--run"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 91.22435251599995, "threads": 2}

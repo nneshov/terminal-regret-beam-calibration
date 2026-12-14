@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the manuscript and the relevant source datasets."
+title: "Terminal-Regret Calibration for Sequential Beam Measurements"
+type: software
+authors:
+  - family-names: Neshov
+    given-names: Nikolay
+  - family-names: Bozhilov
+    given-names: Ivaylo
+  - family-names: Petkova
+    given-names: Radostina
+  - family-names: Manolova
+    given-names: Agata
+  - family-names: Poulkov
+    given-names: Vladimir
+version: 1.0.0

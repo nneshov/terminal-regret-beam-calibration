@@ -1,0 +1,49 @@
+{
+  "test_accessed_during_training": false,
+  "new_model_selection": "training and validation only",
+  "historical_artifacts_unchanged": true,
+  "refit_test_evaluation": true,
+  "new_independent_test": false,
+  "deepsense": {
+    "policies": 2,
+    "new_policies": 2,
+    "changed_policy_ids": [],
+    "missing_policy_ids": [],
+    "extra_policy_ids": [],
+    "duplicate_ids": false,
+    "policy_order_matches": true,
+    "comparison_tolerance": 1e-10,
+    "matches": true
+  },
+  "deepsense_refit_outcomes": {
+    "1": {
+      "elements_compared": 8,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [
+        {
+          "array": "regrets",
+          "reason": "shape",
+          "reference_shape": [
+            2,
+            2
+          ],
+          "current_shape": [
+            1,
+            2
+          ]
+        }
+      ],
+      "matches": false
+    },
+    "8": {
+      "elements_compared": 12,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [],
+      "matches": true
+    }
+  },
+  "verification_failures": [
+    "deepsense outcome 1"
+  ],
+  "passed": false
+}

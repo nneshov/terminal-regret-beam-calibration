@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/jmoraispk/Position-Beam-Prediction",
+  "commit_sha": "a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf",
+  "source_manifest_sha256": "ee7b9ba1e1ad8747369ffa3ab753d4c03b2b6248918ee72beafe41ed0b665ea9",
+  "files": {
+    "scenario1_sequence_id": {
+      "scenario": 1,
+      "kind": "sequence_id",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario1_seq_index_1-2422.npy",
+      "git_blob_sha1": "bcac3599f82c68199660560a0901495d9e95994a",
+      "size": 19504,
+      "shape": [
+        2422
+      ],
+      "dtype": "int64",
+      "local_path": "data/source_metadata/scenario1_sequence_id.npy",
+      "header_bytes": 128,
+      "sha256": "ff8674b2a14384eb7624bbebd9d67cf17c077b73a5a11027acdb48b9a93d10f8",
+      "bytes": 19504,
+      "power_values_interpreted": false,
+      "verified_utc": "2026-11-27T02:25:39.718520+00:00"
+    },
+    "scenario8_sequence_id": {
+      "scenario": 8,
+      "kind": "sequence_id",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario8_seq_index_1-4043.npy",
+      "git_blob_sha1": "b1ec9f80ba018d37c02b2b0b7b12d05e707dae5d",
+      "size": 32472,
+      "shape": [
+        4043
+      ],
+      "dtype": "int64",
+      "local_path": "data/source_metadata/scenario8_sequence_id.npy",
+      "header_bytes": 128,
+      "sha256": "f70b7030726e4f610bcfb80affb4661a76dc1034b739287aec29546e67d69914",
+      "bytes": 32472,
+      "power_values_interpreted": false,
+      "verified_utc": "2026-11-27T02:25:39.718849+00:00"
+    }
+  },
+  "power_values_interpreted": false,
+  "download_script_sha256": "50b4a0d2c04cc6ce2c1b34b2726a67b7ee9271af24c0782cb576b1e4f6d8f538"
+}

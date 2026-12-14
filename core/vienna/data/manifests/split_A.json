@@ -1,0 +1,65 @@
+{
+  "operator": "A",
+  "source_sha256": "a8afb7aa81eaf622d93ba0f7e6e83edfc4c484445834690470c1667df53b0883",
+  "created_date": "2026-11-27",
+  "calendar_dates": [
+    "2024-06-27",
+    "2024-07-01",
+    "2024-07-04",
+    "2024-07-05",
+    "2024-08-22",
+    "2024-08-23",
+    "2024-08-25",
+    "2024-08-26",
+    "2024-08-27",
+    "2024-08-28",
+    "2024-08-30",
+    "2024-10-13",
+    "2024-10-14",
+    "2024-10-26",
+    "2024-10-27",
+    "2025-02-08",
+    "2025-03-08"
+  ],
+  "train_dates": [
+    "2024-06-27",
+    "2024-07-01",
+    "2024-07-04",
+    "2024-07-05",
+    "2024-08-22",
+    "2024-08-23",
+    "2024-08-25",
+    "2024-08-26",
+    "2024-08-27",
+    "2024-08-28"
+  ],
+  "validation_dates": [
+    "2024-08-30",
+    "2024-10-13",
+    "2024-10-14"
+  ],
+  "test_dates": [
+    "2024-10-26",
+    "2024-10-27",
+    "2025-02-08",
+    "2025-03-08"
+  ],
+  "n_dates": 17,
+  "expected_dates": 17,
+  "expected_date_count_matches": true,
+  "split_rule": "First 10/next 3/final 4 days",
+  "status": "Development split already used in stage1",
+  "freeze_uses_powers": false,
+  "prior_exposure": "A prior descriptive source-data audit included B/C aggregate availability and margins; no B/C model scores were evaluated",
+  "channel_number": 636000,
+  "frequency_khz": 3540000,
+  "candidate_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "candidate_definition": "All globally observed indices; full configured SSB codebook not independently verified"
+}

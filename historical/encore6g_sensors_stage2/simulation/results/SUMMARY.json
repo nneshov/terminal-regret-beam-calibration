@@ -1,0 +1,657 @@
+{
+  "study": "Independent synthetic IID calibration check",
+  "started_utc": "2026-11-27T02:08:18.624123+00:00",
+  "protocol": {
+    "study": "Independent synthetic IID calibration check",
+    "version": 1,
+    "seed": 20261128,
+    "replicates_per_calibration_size": 500,
+    "n_calibration": [
+      50,
+      200
+    ],
+    "n_test_per_replicate": 200,
+    "delta_db": 3.0,
+    "alpha": 0.05,
+    "n_beams": 6,
+    "predictor": "models/A/gaussian_relative_s0.1.joblib",
+    "ground_truth": "models/A/mixture_relative_k8_r1.joblib",
+    "ground_truth_sampling": "Draw an independent mixture component, draw Gaussian contrast coordinates in a fixed orthonormal zero-sum basis, and add an independent common power offset to all beams.",
+    "common_offset_normal_mean_dbm": -90.0,
+    "common_offset_normal_sd_db": 12.0,
+    "acquisition": "ucb",
+    "acquisition_beta": 1.0,
+    "anchor": "Saved Gaussian model anchor, fixed before simulation",
+    "calibration_rules": [
+      "critical",
+      "path_residual",
+      "worst_of_two_equal_halves_critical"
+    ],
+    "half_split": "First and second contiguous halves of each independently generated calibration sample; both use alpha=0.05, then take the larger threshold.",
+    "numerical_rules": "Use unchanged calibration.py rank_threshold and scale floor, and unchanged benchmark.primitives.evaluate_paths with regret > delta + 1e-7.",
+    "primary_reporting": "Average replicate test violation rate, Monte Carlo SE across 500 independent replicates, average paid query count, threshold distributions, and pointwise cost/regret/score ordering checks.",
+    "uncertainty": "Use sample SD across replicate estimates divided by sqrt(500), not a pooled binomial standard error. Report normal-approximation Monte Carlo intervals as descriptive simulation uncertainty.",
+    "comparisons": "All three rules share each replicate's exact generated calibration/test powers, fixed predictor and query path. Replicates and the two calibration-size scenarios use independent SeedSequence child streams.",
+    "batching": "Pool ten complete independent replicates per path-generation call, then slice traces for calibration and test replay. Batching does not alter sample generation streams.",
+    "no_tuning": "No fitting, hyperparameter selection, stopping-rule selection or additional scenario search is performed. Preserve unfavorable results.",
+    "scope": "Synthetic IID check conditional on two saved training artifacts. No field data, validation arrays or heldout test arrays are read. This is not additional real data and cannot repair chronological field failures.",
+    "protocol_timing": "Written before generating any synthetic calibration or test sample. The simulation script records this file's hash in its output."
+  },
+  "source_sha256": {
+    "simulation/PROTOCOL.json": "bad774c8daa88c5c0acc315761cbe723f529c75bf6601c51ef884dbdd09eedf1",
+    "simulation/run_iid_study.py": "3f273316a96bfe1298bcf8a7bafe08693457f8cb30ae42318e478001f9e49a2d",
+    "benchmark/primitives.py": "ff968457315cc81379d36c6d28ceb4b6ebe703338844f36f3827ae3f974c1566",
+    "calibration.py": "a0bbca946ff7d3f7e3a3c840fbbef04ddd714078dfd4c9c15a3d2950de5cab4d",
+    "mixture_model.py": "c35a9fb530c6b384a3a7bd914bc8529fcbb260ff4c0961bf02f51680f01a04e9",
+    "models/A/gaussian_relative_s0.1.joblib": "456d689a8eda577d5a8837333ac49611937ea59f3d857075b9e79e54837b3358",
+    "models/A/mixture_relative_k8_r1.joblib": "3998fbf2d3febd548b44c200fa31482f6ceaf8169ba5e75f1c84c6b3e20e6860"
+  },
+  "model_anchor": 0,
+  "model_rank": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generator_component_weights": [
+    0.20749959166498505,
+    0.06853402189516464,
+    0.12197744503516507,
+    0.1930744401606038,
+    0.119606375005163,
+    0.05880381689993994,
+    0.0943656364452285,
+    0.13613867289374998
+  ],
+  "generator_contrast_covariance_min_eigenvalue": 3.8331809981508416,
+  "calibration_scenarios": [
+    {
+      "n_calibration": 50,
+      "independent_replicates": 500,
+      "test_samples_per_replicate": 200,
+      "pooled_sample_sha256": "b45f6e0d69c3b91454ed4a8d1220b98e56c2b8443424783ce7e036fc7c6eec9e",
+      "methods": {
+        "critical": {
+          "test_violation_rate": {
+            "mean": 0.04024000000000001,
+            "mc_standard_error": 0.0014407067960359905,
+            "mc_normal_95_interval": [
+              0.03741621467976947,
+              0.04306378532023055
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 3.8045600000000004,
+            "mc_standard_error": 0.018094663481064963,
+            "mc_normal_95_interval": [
+              3.769094459577113,
+              3.8400255404228876
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.3659066666666667,
+            "mc_standard_error": 0.003015777246844161,
+            "mc_normal_95_interval": [
+              0.35999574326285216,
+              0.37181759007048126
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.33530629923065663,
+            "mc_standard_error": 0.01217590095961506,
+            "mc_normal_95_interval": [
+              0.3114415333498111,
+              0.35917106511150215
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 0.9457318164571028,
+              "p05": 1.0683218449336094,
+              "p25": 1.2859880976681535,
+              "median": 1.4495932580070892,
+              "p75": 1.6559171664755215,
+              "p95": 1.9829075864180414,
+              "max": 2.3299068221968
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 24,
+            "finite_quantiles": {
+              "min": 0.0,
+              "p05": 0.005,
+              "p25": 0.015,
+              "median": 0.035,
+              "p75": 0.055,
+              "p95": 0.1,
+              "max": 0.175
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 144,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        },
+        "path_residual": {
+          "test_violation_rate": {
+            "mean": 0.00054,
+            "mc_standard_error": 7.892565183154377e-05,
+            "mc_normal_95_interval": [
+              0.00038530572241017423,
+              0.0006946942775898257
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 5.30624,
+            "mc_standard_error": 0.009851244532427125,
+            "mc_normal_95_interval": [
+              5.286931560716443,
+              5.325548439283557
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.11562666666666667,
+            "mc_standard_error": 0.0016418740887378545,
+            "mc_normal_95_interval": [
+              0.11240859345274047,
+              0.11884473988059287
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.004023059382500934,
+            "mc_standard_error": 0.0005266996519194549,
+            "mc_normal_95_interval": [
+              0.0029907280647388026,
+              0.005055390700263066
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 1.9859897209724897,
+              "p05": 2.4377209859755196,
+              "p25": 2.788015959581003,
+              "median": 3.0022267976996586,
+              "p75": 3.280368151274219,
+              "p95": 3.741719698412881,
+              "max": 4.528306218693798
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 452,
+            "finite_quantiles": {
+              "min": 0.0,
+              "p05": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0,
+              "p95": 0.005,
+              "max": 0.015
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 0,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        },
+        "worst_of_two_equal_halves_critical": {
+          "test_violation_rate": {
+            "mean": 0.01868,
+            "mc_standard_error": 0.000976741135866093,
+            "mc_normal_95_interval": [
+              0.016765587373702456,
+              0.02059441262629754
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 4.24901,
+            "mc_standard_error": 0.020991078833189167,
+            "mc_normal_95_interval": [
+              4.2078674854869496,
+              4.290152514513051
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.2918316666666667,
+            "mc_standard_error": 0.0034985131388648614,
+            "mc_normal_95_interval": [
+              0.28497458091449157,
+              0.29868875241884185
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.15403102696318438,
+            "mc_standard_error": 0.0081210637893691,
+            "mc_normal_95_interval": [
+              0.13811374193602094,
+              0.16994831199034782
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 1.0193704082544044,
+              "p05": 1.2569031440830718,
+              "p25": 1.5303081976655104,
+              "median": 1.7699397275184785,
+              "p75": 2.0300215843571383,
+              "p95": 2.5648542526965086,
+              "max": 3.4958765147340523
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 100,
+            "finite_quantiles": {
+              "min": 0.0,
+              "p05": 0.0,
+              "p25": 0.005,
+              "median": 0.01,
+              "p75": 0.025,
+              "p95": 0.055,
+              "max": 0.16
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 35,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        }
+      },
+      "paired_differences": {
+        "critical_minus_path_residual": {
+          "violation_rate": {
+            "mean": 0.039700000000000006,
+            "mc_standard_error": 0.0014372722438724028,
+            "mc_normal_95_interval": [
+              0.0368829464020101,
+              0.042517053597989914
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": -1.50168,
+            "mc_standard_error": 0.017919267716930344,
+            "mc_normal_95_interval": [
+              -1.5368017647251835,
+              -1.4665582352748163
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.3312832398481556,
+            "mc_standard_error": 0.012160954811321036,
+            "mc_normal_95_interval": [
+              0.3074477684179664,
+              0.3551187112783448
+            ],
+            "independent_replicates": 500
+          },
+          "records_with_strictly_lower_critical_cost": 86206,
+          "records_with_strictly_higher_critical_regret": 7975
+        },
+        "critical_minus_worst_of_two_halves": {
+          "violation_rate": {
+            "mean": 0.02156,
+            "mc_standard_error": 0.001072769532070088,
+            "mc_normal_95_interval": [
+              0.019457371717142628,
+              0.02366262828285737
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": -0.44445,
+            "mc_standard_error": 0.016619112033124366,
+            "mc_normal_95_interval": [
+              -0.47702345958492376,
+              -0.41187654041507626
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.1812752722674722,
+            "mc_standard_error": 0.009050033229991284,
+            "mc_normal_95_interval": [
+              0.1635372071366893,
+              0.1990133373982551
+            ],
+            "independent_replicates": 500
+          },
+          "records_with_strictly_lower_critical_cost": 35176,
+          "records_with_strictly_higher_critical_regret": 4278
+        }
+      }
+    },
+    {
+      "n_calibration": 200,
+      "independent_replicates": 500,
+      "test_samples_per_replicate": 200,
+      "pooled_sample_sha256": "98837bf9c4dbc1eb5cf49a15376ed15c1e219516be9ae17d0d6f7869b318dab4",
+      "methods": {
+        "critical": {
+          "test_violation_rate": {
+            "mean": 0.04923,
+            "mc_standard_error": 0.0009501155925878478,
+            "mc_normal_95_interval": [
+              0.04736777343852782,
+              0.051092226561472186
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 3.61374,
+            "mc_standard_error": 0.008513564845160073,
+            "mc_normal_95_interval": [
+              3.5970534129034863,
+              3.6304265870965136
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.39771000000000006,
+            "mc_standard_error": 0.0014189274741933456,
+            "mc_normal_95_interval": [
+              0.39492890215058113,
+              0.400491097849419
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.40341822240175396,
+            "mc_standard_error": 0.007809393722618214,
+            "mc_normal_95_interval": [
+              0.3881118107054223,
+              0.41872463409808564
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 1.068466073517574,
+              "p05": 1.1684291076123436,
+              "p25": 1.2576908182091997,
+              "median": 1.3325832897768661,
+              "p75": 1.4112645504566046,
+              "p95": 1.5288161525459403,
+              "max": 1.677682224877033
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 0.01,
+              "p05": 0.02,
+              "p25": 0.035,
+              "median": 0.045,
+              "p75": 0.06,
+              "p95": 0.09,
+              "max": 0.125
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 194,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        },
+        "path_residual": {
+          "test_violation_rate": {
+            "mean": 0.00074,
+            "mc_standard_error": 8.78648990266416e-05,
+            "mc_normal_95_interval": [
+              0.0005677847979077825,
+              0.0009122152020922175
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 5.191409999999999,
+            "mc_standard_error": 0.005327916778102749,
+            "mc_normal_95_interval": [
+              5.180967283114918,
+              5.201852716885081
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.134765,
+            "mc_standard_error": 0.0008879861296837916,
+            "mc_normal_95_interval": [
+              0.13302454718581977,
+              0.13650545281418022
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.004986363222995355,
+            "mc_standard_error": 0.0005414172495941359,
+            "mc_normal_95_interval": [
+              0.003925185413790849,
+              0.006047541032199862
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 2.225024608689428,
+              "p05": 2.5401732356380906,
+              "p25": 2.701642598158199,
+              "median": 2.799490474288903,
+              "p75": 2.9230343779627828,
+              "p95": 3.106586850418739,
+              "max": 3.3831091529992285
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 432,
+            "finite_quantiles": {
+              "min": 0.0,
+              "p05": 0.0,
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0,
+              "p95": 0.005,
+              "max": 0.015
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 0,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        },
+        "worst_of_two_equal_halves_critical": {
+          "test_violation_rate": {
+            "mean": 0.03760000000000001,
+            "mc_standard_error": 0.0008530741298046048,
+            "mc_normal_95_interval": [
+              0.03592797470558298,
+              0.039272025294417034
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": 3.7653999999999996,
+            "mc_standard_error": 0.010139096733197205,
+            "mc_normal_95_interval": [
+              3.7455273704029333,
+              3.785272629597066
+            ],
+            "independent_replicates": 500
+          },
+          "measurement_saving_fraction": {
+            "mean": 0.37243333333333334,
+            "mc_standard_error": 0.0016898494555328677,
+            "mc_normal_95_interval": [
+              0.36912122840048894,
+              0.37574543826617773
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.30515158793883185,
+            "mc_standard_error": 0.0069217909454990815,
+            "mc_normal_95_interval": [
+              0.29158487768565367,
+              0.31871829819201003
+            ],
+            "independent_replicates": 500
+          },
+          "q_stop_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 0,
+            "finite_quantiles": {
+              "min": 1.1341974508950152,
+              "p05": 1.2422724845400317,
+              "p25": 1.3402187907347691,
+              "median": 1.429611617622247,
+              "p75": 1.516745321412627,
+              "p95": 1.719975458988394,
+              "max": 1.9123907971521088
+            }
+          },
+          "replicate_risk_distribution": {
+            "n": 500,
+            "negative_infinity_count": 0,
+            "positive_infinity_count": 0,
+            "zero_count": 5,
+            "finite_quantiles": {
+              "min": 0.0,
+              "p05": 0.01,
+              "p25": 0.025,
+              "median": 0.035,
+              "p75": 0.05,
+              "p95": 0.07024999999999978,
+              "max": 0.11
+            }
+          },
+          "replicates_with_test_rate_above_alpha": 97,
+          "note": "Per-replicate test rates may exceed alpha; the theorem is marginal over calibration and test randomness."
+        }
+      },
+      "paired_differences": {
+        "critical_minus_path_residual": {
+          "violation_rate": {
+            "mean": 0.04849000000000001,
+            "mc_standard_error": 0.0009438864567767529,
+            "mc_normal_95_interval": [
+              0.04663998254471757,
+              0.05034001745528245
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": -1.5776700000000001,
+            "mc_standard_error": 0.007738307632164802,
+            "mc_normal_95_interval": [
+              -1.5928370829590432,
+              -1.562502917040957
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.3984318591787586,
+            "mc_standard_error": 0.007741887692844427,
+            "mc_normal_95_interval": [
+              0.38325775930078354,
+              0.4136059590567337
+            ],
+            "independent_replicates": 500
+          },
+          "records_with_strictly_lower_critical_cost": 90442,
+          "records_with_strictly_higher_critical_regret": 9582
+        },
+        "critical_minus_worst_of_two_halves": {
+          "violation_rate": {
+            "mean": 0.011630000000000001,
+            "mc_standard_error": 0.0005644674010904328,
+            "mc_normal_95_interval": [
+              0.010523643893862754,
+              0.012736356106137249
+            ],
+            "independent_replicates": 500
+          },
+          "mean_queries": {
+            "mean": -0.15166000000000002,
+            "mc_standard_error": 0.00589919399406047,
+            "mc_normal_95_interval": [
+              -0.16322242022835853,
+              -0.1400975797716415
+            ],
+            "independent_replicates": 500
+          },
+          "mean_regret_db": {
+            "mean": 0.09826663446292211,
+            "mc_standard_error": 0.0045694226055653635,
+            "mc_normal_95_interval": [
+              0.089310566156014,
+              0.10722270276983022
+            ],
+            "independent_replicates": 500
+          },
+          "records_with_strictly_lower_critical_cost": 14146,
+          "records_with_strictly_higher_critical_regret": 2228
+        }
+      }
+    }
+  ],
+  "checks": {
+    "records_checked_for_score_ordering": 125000,
+    "score_order_violations": 0,
+    "test_policy_replays_checked_for_identity": 600000,
+    "identity_violations": 0,
+    "paired_test_records": 200000,
+    "critical_vs_path_cost_order_violations": 0,
+    "critical_vs_path_regret_order_violations": 0,
+    "critical_vs_halves_cost_order_violations": 0,
+    "critical_vs_halves_regret_order_violations": 0,
+    "calibrations_checked_for_multiplier_ordering": 1000,
+    "critical_vs_path_multiplier_order_violations": 0,
+    "critical_vs_halves_multiplier_order_violations": 0,
+    "selected_unmeasured_beam_count": 0,
+    "query_count_outside_one_to_B": 0,
+    "source_hashes_unchanged": true,
+    "changed_sources": [],
+    "all_checks_passed": true
+  },
+  "elapsed_seconds": 2.7015581100004056,
+  "completed_utc": "2026-11-27T02:08:21.325700+00:00",
+  "interpretation": "Synthetic IID diagnostic under a fixed mixture distribution and a misspecified fixed Gaussian predictor. Monte Carlo estimates are not a proof, additional field observations, or a remedy for chronological distribution shift."
+}

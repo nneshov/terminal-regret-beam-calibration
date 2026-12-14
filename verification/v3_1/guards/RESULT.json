@@ -1,0 +1,2819 @@
+{
+  "scope": "controlled comparison/control-flow regression fixtures; not full training or a new scientific experiment",
+  "cases": [
+    {
+      "case": "crc_diagnostics",
+      "expected_success": true,
+      "exit_status": 0,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_diagnostics",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_diagnostics"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33958,
+              "direct_loss_evaluations": 18,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [],
+        "passed": true,
+        "archived_decisions": {
+          "scope": "previously examined Vienna A development-evaluation records only; not a new independent test",
+          "configurations": 18,
+          "solutions": 36,
+          "record_decisions_compared": 124740,
+          "discrete_fields": [
+            "cost",
+            "chosen",
+            "mask"
+          ],
+          "threshold_absolute_tolerance": 1e-12,
+          "regret_absolute_tolerance_db": 1e-09,
+          "failures": [],
+          "passed": true
+        }
+      }
+    },
+    {
+      "case": "crc_threshold",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_threshold",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_threshold"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [
+          {
+            "check": "absolute tolerance",
+            "column": "q_rank",
+            "tolerance": 1e-12
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "q_direct",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "crc_failure_count",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_failure_count",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_failure_count"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [
+          {
+            "check": "exact agreement",
+            "column": "calibration_failures"
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "corrected_empirical_risk",
+            "tolerance": 1e-14
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "crc_outcome_flag",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_outcome_flag",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_outcome_flag"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [
+          {
+            "check": "exact agreement",
+            "column": "test_outcomes_identical"
+          },
+          {
+            "check": "required true solver flag",
+            "column": "test_outcomes_identical",
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "crc_configuration",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_configuration",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_configuration"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 2.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [
+          {
+            "check": "exact agreement",
+            "column": "delta_db"
+          },
+          {
+            "check": "exact agreement",
+            "column": "alpha"
+          },
+          {
+            "check": "exact agreement",
+            "column": "calibration_failures"
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "q_rank",
+            "tolerance": 1e-12
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "q_direct",
+            "tolerance": 1e-12
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "corrected_empirical_risk",
+            "tolerance": 1e-14
+          },
+          {
+            "check": "corrected rank / feasible count",
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "rank": 4864
+          },
+          {
+            "check": "corrected rank / feasible count",
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "rank": 4608
+          },
+          {
+            "check": "corrected rank / feasible count",
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 2.0,
+            "alpha": 0.01,
+            "rank": 5068
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "crc_rank",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/crc_rank",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "crc_rank"
+      ],
+      "result": {
+        "reference_rows": 18,
+        "current_rows": 18,
+        "multiplier_absolute_tolerance": 1e-12,
+        "risk_absolute_tolerance": 1e-14,
+        "exact_columns": [
+          "model_id",
+          "delta_db",
+          "alpha",
+          "multiplier_matches_tolerance",
+          "previous_event_infeasible",
+          "calibration_failures",
+          "validation_rows",
+          "validation_outcomes_identical",
+          "test_rows",
+          "test_outcomes_identical"
+        ],
+        "diagnostic_columns": [
+          "affine_event_candidates",
+          "direct_loss_evaluations",
+          "multiplier_bitwise_equal",
+          "multiplier_absolute_difference"
+        ],
+        "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+        "diagnostics": [
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5069,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33951,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33939,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            },
+            "current": {
+              "affine_event_candidates": 33927,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.1102230246251565e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 1.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 32194,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.9984014443252818e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 3.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            },
+            "current": {
+              "affine_event_candidates": 33840,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 1.4432899320127035e-15
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.01,
+            "corrected_rank": 5068,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.05,
+            "corrected_rank": 4864,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": true,
+              "multiplier_absolute_difference": 0.0
+            }
+          },
+          {
+            "model_id": "mixture_relative_k4_r0.25",
+            "delta_db": 6.0,
+            "alpha": 0.1,
+            "corrected_rank": 4608,
+            "reference": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            },
+            "current": {
+              "affine_event_candidates": 33971,
+              "direct_loss_evaluations": 17,
+              "multiplier_bitwise_equal": false,
+              "multiplier_absolute_difference": 2.4424906541753444e-15
+            }
+          }
+        ],
+        "errors": [
+          {
+            "check": "exact agreement",
+            "column": "validation_rows"
+          },
+          {
+            "check": "absolute tolerance",
+            "column": "corrected_empirical_risk",
+            "tolerance": 1e-14
+          },
+          {
+            "check": "corrected rank / feasible count",
+            "model_id": "gaussian_relative_s0.1",
+            "delta_db": 1.0,
+            "alpha": 0.01,
+            "rank": 5069
+          }
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "vienna_positive",
+      "expected_success": true,
+      "exit_status": 0,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/vienna_positive",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "vienna_positive"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "vienna": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": true
+        },
+        "vienna_refit_outcomes": {
+          "A": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          },
+          "B": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          },
+          "C": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          }
+        },
+        "verification_failures": [],
+        "passed": true
+      }
+    },
+    {
+      "case": "deepsense_positive",
+      "expected_success": true,
+      "exit_status": 0,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_positive",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "deepsense_positive"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "deepsense": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": true
+        },
+        "deepsense_refit_outcomes": {
+          "1": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          },
+          "8": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          }
+        },
+        "verification_failures": [],
+        "passed": true
+      }
+    },
+    {
+      "case": "vienna_policy_config",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/vienna_policy_config",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "vienna_policy_config"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "vienna": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [
+            "fixture-0"
+          ],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": false
+        },
+        "vienna_refit_evaluation_skipped": "policy mismatch",
+        "verification_failures": [
+          "vienna policy comparison"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "deepsense_policy_id",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_policy_id",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "deepsense_policy_id"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "deepsense": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [
+            "fixture-0"
+          ],
+          "extra_policy_ids": [
+            "changed-id"
+          ],
+          "duplicate_ids": false,
+          "policy_order_matches": false,
+          "comparison_tolerance": 1e-10,
+          "matches": false
+        },
+        "deepsense_refit_evaluation_skipped": "policy mismatch",
+        "verification_failures": [
+          "deepsense policy comparison"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "vienna_policy_count",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/vienna_policy_count",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "vienna_policy_count"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "vienna": {
+          "policies": 2,
+          "new_policies": 1,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [
+            "fixture-1"
+          ],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": false,
+          "comparison_tolerance": 1e-10,
+          "matches": false
+        },
+        "vienna_refit_evaluation_skipped": "policy mismatch",
+        "verification_failures": [
+          "vienna policy comparison"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "deepsense_policy_order",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_policy_order",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "deepsense_policy_order"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "deepsense": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": false,
+          "comparison_tolerance": 1e-10,
+          "matches": false
+        },
+        "deepsense_refit_evaluation_skipped": "policy mismatch",
+        "verification_failures": [
+          "deepsense policy comparison"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "vienna_outcome_regret",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/vienna_outcome_regret",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "vienna_outcome_regret"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "vienna": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": true
+        },
+        "vienna_refit_outcomes": {
+          "A": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [
+              {
+                "array": "regrets",
+                "different_elements": 1
+              }
+            ],
+            "matches": false
+          },
+          "B": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          },
+          "C": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          }
+        },
+        "verification_failures": [
+          "vienna outcome A"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "deepsense_outcome_discrete",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_outcome_discrete",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "deepsense_outcome_discrete"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "deepsense": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": true
+        },
+        "deepsense_refit_outcomes": {
+          "1": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [
+              {
+                "array": "chosen",
+                "different_elements": 1
+              }
+            ],
+            "matches": false
+          },
+          "8": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          }
+        },
+        "verification_failures": [
+          "deepsense outcome 1"
+        ],
+        "passed": false
+      }
+    },
+    {
+      "case": "deepsense_outcome_shape",
+      "expected_success": false,
+      "exit_status": 1,
+      "result_written": true,
+      "passed": true,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-B",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/test_verification_guards.py",
+        "--out",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_outcome_shape",
+        "--crc-current",
+        "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/crc_v3_1/diagnostic/direct_crc_equivalence.csv",
+        "--child",
+        "deepsense_outcome_shape"
+      ],
+      "result": {
+        "test_accessed_during_training": false,
+        "new_model_selection": "training and validation only",
+        "historical_artifacts_unchanged": true,
+        "refit_test_evaluation": true,
+        "new_independent_test": false,
+        "deepsense": {
+          "policies": 2,
+          "new_policies": 2,
+          "changed_policy_ids": [],
+          "missing_policy_ids": [],
+          "extra_policy_ids": [],
+          "duplicate_ids": false,
+          "policy_order_matches": true,
+          "comparison_tolerance": 1e-10,
+          "matches": true
+        },
+        "deepsense_refit_outcomes": {
+          "1": {
+            "elements_compared": 8,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [
+              {
+                "array": "regrets",
+                "reason": "shape",
+                "reference_shape": [
+                  2,
+                  2
+                ],
+                "current_shape": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "matches": false
+          },
+          "8": {
+            "elements_compared": 12,
+            "absolute_tolerance": 1e-09,
+            "different_arrays": [],
+            "matches": true
+          }
+        },
+        "verification_failures": [
+          "deepsense outcome 1"
+        ],
+        "passed": false
+      }
+    }
+  ],
+  "passed": true
+}

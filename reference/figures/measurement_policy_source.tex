@@ -1,0 +1,30 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,shapes.geometric,positioning}
+\definecolor{edge}{HTML}{40596D}
+\definecolor{highlight}{HTML}{EDF2F5}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily\small, line width=0.65pt, box/.style={draw=edge,rounded corners=1.5pt,align=center,minimum height=0.85cm,inner sep=4pt,text width=6.9cm}, decision/.style={draw=edge,diamond,aspect=3.0,align=center,inner sep=1pt,text width=3.35cm}, flow/.style={draw=edge,-{Latex[length=2.1mm]},line width=0.7pt}, lbl/.style={font=\sffamily\scriptsize,fill=white,inner sep=1pt}]
+\node[box,text width=10.4cm,minimum height=1.18cm] (input) at (1.0,0) {\textbf{Input}\par Candidate set $\mathcal B$, trained predictor, fixed next-query rule\par Calibrated multiplier $q_\alpha$, tolerance $\delta$, acquisition limit $L$};
+\node[decision,text width=2.9cm] (inf) at (2.2,-1.7) {$q_\alpha=+\infty$?};
+\node[box,text width=5.1cm] (anchor) at (2.2,-3.15) {\textbf{Acquire the fixed anchor}\par $k=1$};
+\node[box,text width=5.1cm,fill=highlight] (update) at (2.2,-4.55) {\textbf{Update from paid powers}\par If $k<B$, compute $\mu_{k,b}$ and $\sigma_{k,b}$};
+\node[decision,text width=3.8cm] (stop) at (2.2,-6.15) {$k=B$ or\\ $U_k(q_\alpha)\leq\delta$?};
+\node[decision,text width=2.2cm] (cap) at (2.2,-7.85) {$k=L$?};
+\node[box,text width=5.1cm] (next) at (2.2,-9.25) {\textbf{Query the next policy beam}\par $k\leftarrow k+1$};
+\node[box,text width=3.05cm,minimum height=1.13cm] (scan) at (-3.35,-7.85) {\textbf{Complete the scan}\par Acquire only missing powers\par $k\leftarrow B$};
+\node[box,text width=10.4cm,minimum height=1.04cm,fill=highlight] (output) at (1.0,-11.05) {\textbf{Output}\par Strongest measured beam $\hat b=\arg\max_{b\in M_k}P_b$; paid measurement count $k$};
+\draw[flow] (input.south) -- ++(0,-0.16) -| (inf.north);
+\draw[flow] (inf.south) -- node[lbl,right]{No} (anchor.north);
+\draw[flow] (anchor.south) -- (update.north);
+\draw[flow] (update.south) -- (stop.north);
+\draw[flow] (stop.south) -- node[lbl,right]{No} (cap.north);
+\draw[flow] (cap.south) -- node[lbl,right]{No} (next.north);
+\draw[flow] (cap.west) -- node[lbl,above]{Yes} (scan.east);
+\draw[flow] (inf.west) -- node[lbl,above,pos=.24]{Yes} (-3.35,-1.7) -- (scan.north);
+\draw[flow] (next.east) -- (6.2,-9.25) |- (update.east);
+\draw[flow] (stop.east) -- node[lbl,above,pos=.24]{Yes} (7.0,-6.15) -- (7.0,-10.25) -| ([xshift=38mm]output.north);
+\draw[flow] (scan.south) -- (-3.35,-10.1) -| ([xshift=-38mm]output.north);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,25 @@
+{
+  "test_accessed_during_training": false,
+  "new_model_selection": "training and validation only",
+  "historical_artifacts_unchanged": true,
+  "refit_test_evaluation": true,
+  "new_independent_test": false,
+  "vienna": {
+    "policies": 2,
+    "new_policies": 2,
+    "changed_policy_ids": [
+      "fixture-0"
+    ],
+    "missing_policy_ids": [],
+    "extra_policy_ids": [],
+    "duplicate_ids": false,
+    "policy_order_matches": true,
+    "comparison_tolerance": 1e-10,
+    "matches": false
+  },
+  "vienna_refit_evaluation_skipped": "policy mismatch",
+  "verification_failures": [
+    "vienna policy comparison"
+  ],
+  "passed": false
+}

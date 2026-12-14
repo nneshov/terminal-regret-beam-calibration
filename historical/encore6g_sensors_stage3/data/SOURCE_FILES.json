@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/jmoraispk/Position-Beam-Prediction",
+  "commit_sha": "a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf",
+  "source_kind": "Public dataset-author repository linked by the author laboratory and official DeepSense papers list",
+  "licensing_evidence": "README explicitly invites research use of included Gathered_data_DEV; code package is CC BY-NC-SA4.0; separate standalone array redistribution terms not explicit. Preserve citations and exclude raw arrays from redistribution by default.",
+  "power_unit": "Linear received-power values in unspecified absolute calibration; 10log10 ratios are meaningful; do not label dBm",
+  "ordering": "Original CSV/source row order preserved by author loader; seq_index marks runs; absolute UTC timestamps are not packaged and global chronological ordering is not independently established",
+  "files": {
+    "scenario1_sequence_id": {
+      "scenario": 1,
+      "kind": "sequence_id",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario1_seq_index_1-2422.npy",
+      "git_blob_sha1": "bcac3599f82c68199660560a0901495d9e95994a",
+      "size": 19504,
+      "shape": [
+        2422
+      ],
+      "dtype": "int64",
+      "local_path": "data/source_metadata/scenario1_sequence_id.npy",
+      "header_bytes": 128,
+      "sha256": "ff8674b2a14384eb7624bbebd9d67cf17c077b73a5a11027acdb48b9a93d10f8"
+    },
+    "scenario1_power_linear": {
+      "scenario": 1,
+      "kind": "power_linear",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario1_unit1_pwr_60ghz_1-2422.npy",
+      "git_blob_sha1": "ffccf69a433912b06423faef43b315a53834515a",
+      "size": 1240192,
+      "shape": [
+        2422,
+        64
+      ],
+      "dtype": "float64",
+      "local_path": "data/raw_locked/scenario1_power_linear.npy",
+      "header_bytes": 128
+    },
+    "scenario8_sequence_id": {
+      "scenario": 8,
+      "kind": "sequence_id",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario8_seq_index_1-4043.npy",
+      "git_blob_sha1": "b1ec9f80ba018d37c02b2b0b7b12d05e707dae5d",
+      "size": 32472,
+      "shape": [
+        4043
+      ],
+      "dtype": "int64",
+      "local_path": "data/source_metadata/scenario8_sequence_id.npy",
+      "header_bytes": 128,
+      "sha256": "f70b7030726e4f610bcfb80affb4661a76dc1034b739287aec29546e67d69914"
+    },
+    "scenario8_power_linear": {
+      "scenario": 8,
+      "kind": "power_linear",
+      "url": "https://raw.githubusercontent.com/jmoraispk/Position-Beam-Prediction/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/Gathered_data_DEV/scenario8_unit1_pwr_60ghz_1-4043.npy",
+      "git_blob_sha1": "5113f18530acd2631f235a80844ebb3b650f888e",
+      "size": 2070144,
+      "shape": [
+        4043,
+        64
+      ],
+      "dtype": "float64",
+      "local_path": "data/raw_locked/scenario8_power_linear.npy",
+      "header_bytes": 128
+    }
+  },
+  "power_values_inspected": false
+}

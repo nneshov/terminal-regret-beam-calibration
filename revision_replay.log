@@ -1,0 +1,41 @@
+External 1 checked 189 policies
+External 8 checked 189 policies
+ sequence_id            row_id  sequence_length  stopped_cost  regret_db  first_sufficient_cost        q  critical_score  calibration_max_score  global_best_beam  returned_beam  stopped_max_upper  best_hidden_mean  best_hidden_sd  best_hidden_upper  best_hidden_actual
+          72 scenario8:row3507               43             4   3.674203                      6 2.608363        2.754814               2.608363                43             47           2.763235         -1.287903        1.553134           2.763235            3.674203
+          74 scenario8:row3596               45             4   3.712685                      6 2.608363        2.800371               2.608363                43             47           2.667481         -1.284622        1.505989           2.643545            3.712685
+          77 scenario8:row3744               53             7   4.202397                     11 2.608363        3.000122               2.608363                25             12           2.533940         -1.371067        1.497110           2.533940            4.202397
+Timing vienna A Gaussian
+Timing vienna A GMM4
+Timing vienna B Gaussian
+Timing vienna B GMM4
+Timing vienna C Gaussian
+Timing vienna C GMM4
+Timing deepsense 1 Gaussian
+Timing deepsense 1 GMM4
+Timing deepsense 8 Gaussian
+Timing deepsense 8 GMM4
+  dataset unit  B    model         setting        q               cache   n  median_ms   p95_ms   p99_ms  mean_queries max_cache_entries
+   vienna    A  6 Gaussian          common 1.500000          continuous 200   0.247418 0.465540 1.708983         4.045         unbounded
+   vienna    A  6 Gaussian          common 1.500000 clear_each_decision 200   0.381603 0.750693 1.001280         4.045         unbounded
+   vienna    A  6     GMM4          common 1.500000          continuous 200   0.729835 1.141265 1.351861         3.830         unbounded
+   vienna    A  6     GMM4          common 1.500000 clear_each_decision 200   1.273135 2.010121 2.459594         3.830         unbounded
+   vienna    B  8 Gaussian          common 1.500000          continuous 200   0.242295 0.419275 0.524909         4.190         unbounded
+   vienna    B  8 Gaussian          common 1.500000 clear_each_decision 200   0.388277 0.772383 1.005055         4.190         unbounded
+   vienna    B  8     GMM4          common 1.500000          continuous 200   0.745449 1.307886 1.565645         4.045         unbounded
+   vienna    B  8     GMM4          common 1.500000 clear_each_decision 200   1.285364 2.183891 2.587873         4.045         unbounded
+   vienna    C  8 Gaussian          common 1.500000          continuous 200   0.273709 0.454788 0.514320         4.745         unbounded
+   vienna    C  8 Gaussian          common 1.500000 clear_each_decision 200   0.432947 0.651264 0.941382         4.745         unbounded
+   vienna    C  8     GMM4          common 1.500000          continuous 200   0.910094 1.688780 2.017569         4.675         unbounded
+   vienna    C  8     GMM4          common 1.500000 clear_each_decision 200   1.605719 2.704744 2.956159         4.675         unbounded
+deepsense    1 64 Gaussian          common 1.500000          continuous 200   0.212194 0.536319 0.678883         2.610               256
+deepsense    1 64 Gaussian          common 1.500000 clear_each_decision 200   0.399483 0.717258 0.931685         2.610               256
+deepsense    1 64     GMM4          common 1.500000          continuous 200   1.029513 2.863916 3.663445         3.710               256
+deepsense    1 64     GMM4          common 1.500000 clear_each_decision 200   1.991334 4.146019 5.328993         3.710               256
+deepsense    8 64 Gaussian          common 1.500000          continuous 200   0.081266 0.157066 0.205620         1.000               256
+deepsense    8 64 Gaussian          common 1.500000 clear_each_decision 200   0.107826 0.150827 0.230316         1.000               256
+deepsense    8 64 Gaussian frozen_sequence 3.515997          continuous 200   0.547754 1.529064 1.666129         6.405               256
+deepsense    8 64 Gaussian frozen_sequence 3.515997 clear_each_decision 200   1.059338 2.548589 4.106368         6.405               256
+deepsense    8 64     GMM4          common 1.500000          continuous 200   0.729285 1.599324 2.235867         2.955               256
+deepsense    8 64     GMM4          common 1.500000 clear_each_decision 200   1.476726 3.007626 4.463224         2.955               256
+deepsense    8 64     GMM4 frozen_sequence 2.608363          continuous 200   1.366856 3.061051 4.550389         4.910               256
+deepsense    8 64     GMM4 frozen_sequence 2.608363 clear_each_decision 200   2.634346 5.308058 6.080513         4.910               256

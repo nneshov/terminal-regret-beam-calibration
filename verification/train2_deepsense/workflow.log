@@ -1,0 +1,4 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+train_deepsense : /opt/pyvenv/bin/python -B $RUNS/train2_deepsense/encore6g_sensors_stage3/run_external.py prepare --scenarios 1 8
+evaluate_refitted_deepsense : /opt/pyvenv/bin/python -B $RUNS/train2_deepsense/encore6g_sensors_stage3/run_external.py evaluate --scenarios 8 1
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

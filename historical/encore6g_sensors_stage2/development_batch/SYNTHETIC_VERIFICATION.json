@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "synthetic_cases": 13,
+  "identity_comparisons": 37115,
+  "strict_boundary_checks": true,
+  "tolerance_boundary_checks": true,
+  "unpaid_power_noninterference": true,
+  "posterior_calls_per_trace": 1,
+  "query_accounting": true,
+  "scale_floor": 1e-06,
+  "violation_tolerance": 1e-07,
+  "dataset_accessed": false
+}

@@ -1,0 +1,42 @@
+{
+  "uncapped64_metrics.csv": {
+    "rows": 6,
+    "numeric_values": 162,
+    "other_values": 36,
+    "tolerance": 1e-10
+  },
+  "cap_comparison.csv": {
+    "rows": 12,
+    "numeric_values": 336,
+    "other_values": 96,
+    "tolerance": 1e-10
+  },
+  "cap_differences.csv": {
+    "rows": 6,
+    "numeric_values": 42,
+    "other_values": 12,
+    "tolerance": 1e-10
+  },
+  "per_sequence_metrics.csv": {
+    "rows": 378,
+    "numeric_values": 3402,
+    "other_values": 2268,
+    "tolerance": 1e-10
+  },
+  "calibration_metrics.csv": {
+    "rows": 6,
+    "numeric_values": 162,
+    "other_values": 36,
+    "tolerance": 1e-10
+  },
+  "outcomes_and_orders.npz": {
+    "arrays": 32,
+    "elements": 268118,
+    "absolute_tolerance": 1e-09
+  },
+  "calibration_scores.npz": {
+    "arrays": 10,
+    "elements": 4078,
+    "absolute_tolerance": 1e-09
+  }
+}

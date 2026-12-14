@@ -1,0 +1,364 @@
+{
+  "reference_rows": 18,
+  "current_rows": 18,
+  "multiplier_absolute_tolerance": 1e-12,
+  "risk_absolute_tolerance": 1e-14,
+  "exact_columns": [
+    "model_id",
+    "delta_db",
+    "alpha",
+    "multiplier_matches_tolerance",
+    "previous_event_infeasible",
+    "calibration_failures",
+    "validation_rows",
+    "validation_outcomes_identical",
+    "test_rows",
+    "test_outcomes_identical"
+  ],
+  "diagnostic_columns": [
+    "affine_event_candidates",
+    "direct_loss_evaluations",
+    "multiplier_bitwise_equal",
+    "multiplier_absolute_difference"
+  ],
+  "rank_check": "ceil((validation_rows + 1) * (1 - alpha))",
+  "diagnostics": [
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 1.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 1.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 1.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33951,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 3.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 3.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 3.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33939,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 6.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 6.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.1102230246251565e-15
+      },
+      "current": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.1102230246251565e-15
+      }
+    },
+    {
+      "model_id": "gaussian_relative_s0.1",
+      "delta_db": 6.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.1102230246251565e-15
+      },
+      "current": {
+        "affine_event_candidates": 33927,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.1102230246251565e-15
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 1.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 1.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 1.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 32194,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 3.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 3.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.9984014443252818e-15
+      },
+      "current": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.9984014443252818e-15
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 3.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.4432899320127035e-15
+      },
+      "current": {
+        "affine_event_candidates": 33840,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 1.4432899320127035e-15
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 6.0,
+      "alpha": 0.01,
+      "corrected_rank": 5068,
+      "reference": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 6.0,
+      "alpha": 0.05,
+      "corrected_rank": 4864,
+      "reference": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      },
+      "current": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": true,
+        "multiplier_absolute_difference": 0.0
+      }
+    },
+    {
+      "model_id": "mixture_relative_k4_r0.25",
+      "delta_db": 6.0,
+      "alpha": 0.1,
+      "corrected_rank": 4608,
+      "reference": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 2.4424906541753444e-15
+      },
+      "current": {
+        "affine_event_candidates": 33971,
+        "direct_loss_evaluations": 17,
+        "multiplier_bitwise_equal": false,
+        "multiplier_absolute_difference": 2.4424906541753444e-15
+      }
+    }
+  ],
+  "errors": [
+    {
+      "check": "absolute tolerance",
+      "column": "q_rank",
+      "tolerance": 1e-12
+    },
+    {
+      "check": "absolute tolerance",
+      "column": "q_direct",
+      "tolerance": 1e-12
+    }
+  ],
+  "passed": false
+}

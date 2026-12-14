@@ -1,0 +1,47 @@
+{
+  "A_train": {
+    "arrays": 14,
+    "elements": 446478,
+    "absolute_tolerance": 1e-10
+  },
+  "A_validation": {
+    "arrays": 14,
+    "elements": 92130,
+    "absolute_tolerance": 1e-10
+  },
+  "A_test": {
+    "arrays": 14,
+    "elements": 62376,
+    "absolute_tolerance": 1e-10
+  },
+  "B_train": {
+    "arrays": 14,
+    "elements": 224088,
+    "absolute_tolerance": 1e-10
+  },
+  "B_validation": {
+    "arrays": 14,
+    "elements": 69108,
+    "absolute_tolerance": 1e-10
+  },
+  "B_test": {
+    "arrays": 14,
+    "elements": 53588,
+    "absolute_tolerance": 1e-10
+  },
+  "C_train": {
+    "arrays": 14,
+    "elements": 86708,
+    "absolute_tolerance": 1e-10
+  },
+  "C_validation": {
+    "arrays": 14,
+    "elements": 39928,
+    "absolute_tolerance": 1e-10
+  },
+  "C_test": {
+    "arrays": 14,
+    "elements": 29288,
+    "absolute_tolerance": 1e-10
+  }
+}

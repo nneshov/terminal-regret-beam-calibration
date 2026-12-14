@@ -1,0 +1,15 @@
+{
+  "scope": "previously examined Vienna A development-evaluation records only; not a new independent test",
+  "configurations": 18,
+  "solutions": 36,
+  "record_decisions_compared": 124740,
+  "discrete_fields": [
+    "cost",
+    "chosen",
+    "mask"
+  ],
+  "threshold_absolute_tolerance": 1e-12,
+  "regret_absolute_tolerance_db": 1e-09,
+  "failures": [],
+  "passed": true
+}

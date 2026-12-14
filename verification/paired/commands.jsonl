@@ -1,0 +1,1 @@
+{"name": "original_paired_bootstrap", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/paired/encore6g_sensors_stage3/post_test/analyze_frozen_results.py"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 1.387439114000017, "threads": 1}

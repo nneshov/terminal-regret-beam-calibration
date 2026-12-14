@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "policies": 1512,
+  "outcome_arrays_checked": 4536,
+  "discrete_equality": "Exact paid costs and chosen beams",
+  "regret_absolute_tolerance_db": 1e-09,
+  "sklearn_model_version_warning": "Saved sklearn 1.8.0 boosting models were replayed under 1.7.2 with InconsistentVersionWarning; every stored outcome matched. Original pins are retained for normal use.",
+  "fits_verified": [
+    "Vienna B, fixed GMM4, train/validation only",
+    "DeepSense 8, fixed Gaussian, train/calibration only"
+  ],
+  "tests": "Four numerical tests, including paid-query callback, score identity, relative offsets, 64-beam masks, grouped scores and batch checks",
+  "fresh_test": false,
+  "original_archive_modified": false
+}

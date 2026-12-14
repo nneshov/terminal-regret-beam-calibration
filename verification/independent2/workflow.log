@@ -1,0 +1,6 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+independent_data : /opt/pyvenv/bin/python -B $RUNS/independent2/audit/independent_data_audit.py --package $RUNS/independent2/audit/extracted/MDPI_Paper_v2 --output $RUNS/independent2/data_audit.json
+independent_failure : /opt/pyvenv/bin/python -B $RUNS/independent2/audit/independent_failure_audit.py --package $RUNS/independent2/audit/extracted/MDPI_Paper_v2 --raw $VERIFIED_INPUTS/scenario8_unit1_pwr_60ghz_1-4043.npy --output $RUNS/independent2/failure_audit.json
+independent_tables : /opt/pyvenv/bin/python -B $RUNS/independent2/audit/verify_reporting_tables.py --package $RUNS/independent2/audit/extracted/MDPI_Paper_v2 --output $RUNS/independent2/table_audit.json
+independent_callback : /opt/pyvenv/bin/python -B $RUNS/independent2/audit/check_runtime_callback.py
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

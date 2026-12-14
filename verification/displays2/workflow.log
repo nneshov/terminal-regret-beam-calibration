@@ -1,0 +1,3 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+generate_displays : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/generate_displays.py $RUNS/displays2/displays
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

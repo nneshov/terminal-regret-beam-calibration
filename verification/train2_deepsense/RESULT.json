@@ -1,0 +1,26 @@
+{
+  "test_accessed_during_training": false,
+  "new_model_selection": "training and validation only",
+  "historical_artifacts_unchanged": true,
+  "refit_test_evaluation": true,
+  "new_independent_test": false,
+  "deepsense": {
+    "policies": 378,
+    "changed_policy_ids": [],
+    "comparison_tolerance": 1e-10
+  },
+  "deepsense_refit_outcomes": {
+    "1": {
+      "elements_compared": 210530,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [],
+      "matches": true
+    },
+    "8": {
+      "elements_compared": 516083,
+      "absolute_tolerance": 1e-09,
+      "different_arrays": [],
+      "matches": true
+    }
+  }
+}

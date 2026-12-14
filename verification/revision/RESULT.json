@@ -1,0 +1,71 @@
+{
+  "S5_gmm_failure_prefix_trace.csv": {
+    "rows": 23,
+    "numeric_values": 299,
+    "other_values": 23,
+    "tolerance": 1e-10
+  },
+  "S5_gmm_failure_summary.csv": {
+    "rows": 3,
+    "numeric_values": 45,
+    "other_values": 3,
+    "tolerance": 1e-10
+  },
+  "S7_deepsense_sequence_scores.csv": {
+    "rows": 84,
+    "numeric_values": 252,
+    "other_values": 168,
+    "tolerance": 1e-10
+  },
+  "callback_checks": {
+    "external_policies": 378,
+    "external_policy_rows": 241353,
+    "callback_decisions_checked": 2400,
+    "source_hashes_verified": 4,
+    "refit": false,
+    "test_selection": false,
+    "new_independent_test": false,
+    "software": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "joblib": "1.5.3"
+    },
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "libgomp",
+        "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      }
+    ],
+    "threads": 2
+  },
+  "timing_cases": 24,
+  "timing_samples": 4800,
+  "historical_wall_clock_reproduced": false,
+  "raw_samples_regenerated_as_new_run": true
+}

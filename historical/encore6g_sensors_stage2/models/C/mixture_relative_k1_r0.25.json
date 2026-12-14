@@ -1,0 +1,20 @@
+{
+  "id": "mixture_relative_k1_r0.25",
+  "family": "mixture_relative",
+  "kind": "mixture",
+  "components": 1,
+  "reg_covar": 0.25,
+  "exact_acquisition_only": true,
+  "operator": "C",
+  "training_rows": 4335,
+  "fit_seconds": 0.004487199999857694,
+  "model_sha256": "127038a9bf62dca3ad989f15078bd31dc457689e7ae5ae40b22615ca906d6484",
+  "fit_info": {
+    "converged": true,
+    "iterations": 2,
+    "training_lower_bound": -21.790709106277582,
+    "components": 1,
+    "reg_covar": 0.25,
+    "seed": 20261127
+  }
+}

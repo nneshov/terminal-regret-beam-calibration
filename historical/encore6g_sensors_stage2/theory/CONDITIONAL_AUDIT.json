@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "synthetic_only": true,
+  "models_fitted": false,
+  "research_data_read": false,
+  "reports": [
+    {
+      "n_beams": 6,
+      "component_likelihood_matches_scipy": true,
+      "conditional_components_match_independent_solve": true,
+      "total_covariance_matches_second_moment_formula": true,
+      "omitted_minus_measured_best_variance_correct": true,
+      "one_component_equals_same_parameter_gaussian": true,
+      "acquired_contrasts_recovered": true,
+      "hidden_values_rejected": true,
+      "common_offset_invariant": true,
+      "masked_booster_integration": true,
+      "exact_component_ei_matches_independent_quadrature": true,
+      "exact_ei_and_ei_delta_paths_shift_invariant": true,
+      "scalar_ei_quadrature_checks": 162,
+      "maximum_ei_error": 5.551115123125783e-16,
+      "maximum_mean_error": 7.149836278586008e-14,
+      "maximum_covariance_error": 4.667377595524158e-13,
+      "maximum_weight_error": 2.042810365310288e-14
+    },
+    {
+      "n_beams": 8,
+      "component_likelihood_matches_scipy": true,
+      "conditional_components_match_independent_solve": true,
+      "total_covariance_matches_second_moment_formula": true,
+      "omitted_minus_measured_best_variance_correct": true,
+      "one_component_equals_same_parameter_gaussian": true,
+      "acquired_contrasts_recovered": true,
+      "hidden_values_rejected": true,
+      "common_offset_invariant": true,
+      "masked_booster_integration": true,
+      "exact_component_ei_matches_independent_quadrature": true,
+      "exact_ei_and_ei_delta_paths_shift_invariant": true,
+      "scalar_ei_quadrature_checks": 216,
+      "maximum_ei_error": 1.4210854715202004e-14,
+      "maximum_mean_error": 1.199040866595169e-13,
+      "maximum_covariance_error": 1.2887468869848817e-12,
+      "maximum_weight_error": 2.881028748902281e-14
+    }
+  ],
+  "source_hashes": {
+    "mixture_model.py": "c35a9fb530c6b384a3a7bd914bc8529fcbb260ff4c0961bf02f51680f01a04e9",
+    "learned_baseline.py": "15a203b00b31c6b3e245a928929ecad68525ed04a3648fa47b066be8201860c1",
+    "benchmark/primitives.py": "ff968457315cc81379d36c6d28ceb4b6ebe703338844f36f3827ae3f974c1566"
+  }
+}

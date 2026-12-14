@@ -1,0 +1,2 @@
+{"name": "marginal_summaries", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/audit_frozen_outcomes.py", "$EXTRACTED_RELEASE/core", "$RUNS/summaries2/marginal"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 5.511950919000128, "threads": 2}
+{"name": "uncapped_summaries", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/audit_uncapped_outcomes.py", "$EXTRACTED_RELEASE/uncapped64", "$RUNS/summaries2/uncapped"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 2.3181064390000756, "threads": 1}

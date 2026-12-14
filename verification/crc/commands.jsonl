@@ -1,0 +1,1 @@
+{"name": "direct_crc", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/verify_direct_crc_equivalence.py", "--stage2", "$EXTRACTED_RELEASE/historical/encore6g_sensors_stage2", "--out", "$RUNS/crc/diagnostic"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 3.062438109000027, "threads": 2}

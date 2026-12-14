@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "stage": 2,
+  "candidate": "$RUNS/legacy-replay/vienna/all_metrics.csv",
+  "cohorts": [
+    "B",
+    "C",
+    "A"
+  ],
+  "policies": 1134,
+  "numeric_columns": [
+    "n",
+    "mean_queries",
+    "query_fraction",
+    "measurement_saving_fraction",
+    "violation_rate",
+    "violation_count",
+    "mean_regret_db",
+    "p95_regret_db",
+    "p99_regret_db",
+    "max_regret_db",
+    "top1_power_match_fraction"
+  ],
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 1e-10,
+  "wall_clock_timing_compared": false,
+  "original_results_modified": false
+}

@@ -1,0 +1,31 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+{
+  "scenario1_sequence_id": {
+    "filename": "scenario1_seq_index_1-2422.npy",
+    "status": "cached",
+    "sha256": "ff8674b2a14384eb7624bbebd9d67cf17c077b73a5a11027acdb48b9a93d10f8",
+    "bytes": 19504,
+    "git_blob_sha1": "bcac3599f82c68199660560a0901495d9e95994a"
+  },
+  "scenario1_power_linear": {
+    "filename": "scenario1_unit1_pwr_60ghz_1-2422.npy",
+    "status": "cached",
+    "sha256": "4f5dc95bddd320b5d9fe741af711800b7308488ceba985f3fb62a0a62a386b70",
+    "bytes": 1240192,
+    "git_blob_sha1": "ffccf69a433912b06423faef43b315a53834515a"
+  },
+  "scenario8_sequence_id": {
+    "filename": "scenario8_seq_index_1-4043.npy",
+    "status": "cached",
+    "sha256": "f70b7030726e4f610bcfb80affb4661a76dc1034b739287aec29546e67d69914",
+    "bytes": 32472,
+    "git_blob_sha1": "b1ec9f80ba018d37c02b2b0b7b12d05e707dae5d"
+  },
+  "scenario8_power_linear": {
+    "filename": "scenario8_unit1_pwr_60ghz_1-4043.npy",
+    "status": "cached",
+    "sha256": "5a62b9f940a572bc2ca8a661d9152af0d92fa5fc2710444799b1c193d7e35047",
+    "bytes": 2070144,
+    "git_blob_sha1": "5113f18530acd2631f235a80844ebb3b650f888e"
+  }
+}

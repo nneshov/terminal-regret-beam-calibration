@@ -1,0 +1,1 @@
+{"name": "original_runtime", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/historical/encore6g_sensors_stage2/runtime_development.py", "--out", "$RUNS/original-runtime/timing"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 13.055339803000038, "threads": 2}

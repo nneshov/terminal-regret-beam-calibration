@@ -1,0 +1,14 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+Traceback (most recent call last):
+  File "$EXTRACTED_RELEASE/workflow.py", line 398, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 370, in main
+    if args.action=='fetch':fetch(args.out or args.inputs,args.from_directory);return
+                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 99, in fetch
+    validate_raw(origin,item)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 80, in validate_raw
+    raise ValueError('Size or SHA-256 mismatch: '+str(path))
+ValueError: Size or SHA-256 mismatch: $RUNS/corrupt_input/scenario1_seq_index_1-2422.npy

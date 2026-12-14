@@ -1,0 +1,2 @@
+{"release_files": 824, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+Refit reproduction failed: deepsense outcome 1; see /mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/runs/guards_complete_v3_1/deepsense_outcome_shape/RESULT.json

@@ -1,0 +1,379 @@
+design,split,analysis_status,model_id,kind,calibration,sequence_id,n_rows,mean_queries,full_scan_fraction,row_violation_count,sequence_failed,mean_regret_db,p95_regret_db,max_regret_db
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,42,52,6.423076923076923,0.0,0,False,0.1428128596426845,0.5814862116811433,0.9771799027390564
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,43,47,6.361702127659575,0.0,0,False,0.22512201164056794,1.2827582931498178,2.1443059518183336
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,44,49,6.204081632653061,0.0,0,False,0.21692938931360867,1.0916809891188104,2.1534308450161888
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,45,49,6.469387755102041,0.0,0,False,0.18596528915861196,1.0778777582477779,1.3964318601917753
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,46,45,6.377777777777778,0.0,0,False,0.22140696411447103,0.9941070009090196,1.5971268785919577
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,47,47,5.808510638297872,0.0,0,False,0.1891490178282129,0.9938599498293775,1.2623712457499003
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,48,43,6.3023255813953485,0.0,0,False,0.25605092418930947,1.1813011242960763,1.4501822569423979
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,49,49,6.3061224489795915,0.0,0,False,0.1935145251523107,0.9536582789059105,1.8797265505992726
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,50,45,5.711111111111111,0.0,0,False,0.26635318644138306,1.1717286793191306,2.2524929038944457
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,51,46,6.3478260869565215,0.0,0,False,0.2381755220016091,1.1607703985291158,1.7310563463476747
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,52,45,6.2,0.0,0,False,0.29828933752570685,1.677737273082241,2.479486814519124
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,53,45,5.911111111111111,0.0,0,False,0.23383183548268935,0.8869806583948601,1.8908779107951155
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,54,46,6.260869565217392,0.0,0,False,0.20814854972822477,0.9946783963379002,1.613040581244853
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,55,47,6.76595744680851,0.0,0,False,0.19224280593252785,0.9902698949537228,1.7660855243447848
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,56,48,6.541666666666667,0.0,0,False,0.2112480294599822,0.8989906414602646,1.1022276318762003
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,57,48,6.125,0.0,0,False,0.22649748987756427,0.902899157987493,1.4120917026817992
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,58,43,6.4186046511627906,0.0,0,False,0.2322779118461467,1.3188790994923023,1.4314019003390719
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,59,58,6.172413793103448,0.0,0,False,0.19664317443055623,0.9096672841100338,2.2277166461472504
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,60,42,5.928571428571429,0.0,0,False,0.20921905667603152,0.9179039074125614,1.6069233612334415
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,61,48,6.229166666666667,0.0,0,False,0.2548553570509077,1.0332115329629519,1.6171772953675276
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,62,46,6.586956521739131,0.0,0,False,0.16679781100481872,0.6076357273574771,1.896035419186978
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,42,52,19.076923076923077,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,43,47,16.4468085106383,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,44,49,16.918367346938776,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,45,49,17.285714285714285,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,46,45,16.2,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,47,47,17.06382978723404,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,48,43,16.837209302325583,0.0,0,False,0.0010573162071509624,0.0,0.045464596907491384
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,49,49,17.081632653061224,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,50,45,14.733333333333333,0.0,0,False,0.00137324504261341,0.0,0.06179602691760344
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,51,46,15.869565217391305,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,52,45,15.28888888888889,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,53,45,15.244444444444444,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,54,46,16.195652173913043,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,55,47,18.04255319148936,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,56,48,18.083333333333332,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,57,48,16.416666666666668,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,58,43,17.209302325581394,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,59,58,16.724137931034484,0.0,0,False,0.00033041141886213824,0.0,0.01916386229400402
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,60,42,16.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,61,48,15.958333333333334,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,62,46,17.217391304347824,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,42,52,12.0,0.0,0,False,0.042403116251713543,0.46068539607298165,0.7261684983029824
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,43,47,12.0,0.0,0,False,0.004913371724892812,0.0,0.11623315987348093
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,44,49,12.0,0.0,0,False,0.03159095150476243,0.0,1.3147376841935134
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,45,49,12.0,0.0,0,False,0.01856150390257874,0.1296859866244564,0.45259853495820934
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,46,45,12.0,0.0,0,False,0.020398263020638928,0.0,0.7299658902577413
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,47,47,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,48,43,12.0,0.0,0,False,0.012883715216944614,0.0,0.33008182333978553
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,49,49,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,50,45,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,51,46,12.0,0.0,0,False,0.023230809308551786,0.0,0.625490665611995
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,52,45,12.0,0.0,0,False,0.03893019124473571,0.266107902434938,0.9224124424659443
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,53,45,12.0,0.0,0,False,0.025490426458527636,0.03373675452644692,0.5861984697819516
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,54,46,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,55,47,12.0,0.0,0,False,0.002286489020675959,0.0,0.06361290249941476
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,56,48,12.0,0.0,0,False,0.03123014091954442,0.15964927024456815,0.6895103319069413
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,57,48,12.0,0.0,0,False,0.014031327676266766,0.010614666982015186,0.4128967355304596
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,58,43,12.0,0.0,0,False,0.018706347818733992,0.05932147051892746,0.616721668907612
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,59,58,12.0,0.0,0,False,0.010545495971063985,0.0028745793441005757,0.5323437508653726
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,60,42,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,61,48,12.0,0.0,0,False,0.02440720797886098,0.0,1.171545982985327
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,62,46,12.0,0.0,0,False,0.012483323101986637,0.014750374262114008,0.2859755564201514
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,42,52,5.4423076923076925,0.0,0,False,0.09983274680585347,0.4739896834376642,0.6031234216566546
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,43,47,4.872340425531915,0.0,0,False,0.0626894261998236,0.34836543294984723,0.48689468567833316
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,44,49,4.673469387755102,0.0,0,False,0.049570147448048316,0.2723684277445302,0.602270973205961
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,45,49,5.183673469387755,0.0,0,False,0.09928725736969057,0.6195506900053742,0.7315934271290025
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,46,45,4.844444444444444,0.0,0,False,0.15929606736887408,0.705004034228962,1.2008719902889595
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,47,47,4.659574468085107,0.0,0,False,0.10267056351216891,0.3791098965912542,0.7609259305239817
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,48,43,5.093023255813954,0.0,0,False,0.1414123241531993,0.5352781957609289,2.967283736461823
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,49,49,5.0,0.0,0,False,0.07597958210621628,0.363250232785841,1.2910591032699088
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,50,45,4.555555555555555,0.0,0,False,0.12359989709175455,0.5183899167909738,1.3101638625356653
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,51,46,4.804347826086956,0.0,0,False,0.19147520293976714,0.7675955818182092,1.767300033687384
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,52,45,4.622222222222222,0.0,0,False,0.11762403608081679,0.42816009737364885,0.8674292091223688
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,53,45,4.7555555555555555,0.0,0,False,0.11481450196629288,0.6313795359557522,0.6676198192409579
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,54,46,4.717391304347826,0.0,0,False,0.10991936746259817,0.4865605684428935,0.897968871200316
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,55,47,5.191489361702128,0.0,0,False,0.09991992664341628,0.4828723880401093,0.7636376920555357
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,56,48,5.25,0.0,0,False,0.10252341608356967,0.4338659036732796,0.8198563406995589
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,57,48,5.020833333333333,0.0,0,False,0.10007359640025781,0.43510598018402874,1.0984630370926833
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,58,43,5.093023255813954,0.0,0,False,0.12718648674387756,0.3938530329835433,1.454380819809053
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,59,58,4.9655172413793105,0.0,0,False,0.13229165101462048,0.7434253563847327,1.0130693818811114
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,60,42,4.785714285714286,0.0,0,False,0.1936195258560094,0.7880625514332479,2.4198552132234727
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,61,48,4.729166666666667,0.0,0,False,0.08252281303470539,0.36745956332753726,0.5232001894382705
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,62,46,4.934782608695652,0.0,0,False,0.08903297107072908,0.41699316989619994,0.933211758216764
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,42,52,10.326923076923077,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,43,47,9.553191489361701,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,44,49,9.36734693877551,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,45,49,9.83673469387755,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,46,45,9.2,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,47,47,9.446808510638299,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,48,43,9.511627906976743,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,49,49,9.63265306122449,0.0,0,False,0.0019996179076728587,0.0,0.09798127747597007
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,50,45,8.733333333333333,0.0,0,False,0.006441248620337979,0.0,0.2700097196675024
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,51,46,8.608695652173912,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,52,45,8.911111111111111,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,53,45,9.311111111111112,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,54,46,9.173913043478262,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,55,47,10.340425531914894,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,56,48,10.041666666666666,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,57,48,9.354166666666666,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,58,43,9.720930232558139,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,59,58,9.948275862068966,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,60,42,9.047619047619047,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,61,48,9.020833333333334,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,62,46,9.76086956521739,0.0,0,False,0.0,0.0,0.0
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,42,52,7.0,0.0,0,False,0.11167140631347348,0.7740395859781748,1.4123005355355644
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,43,47,7.0,0.0,0,False,0.049247785841845367,0.23900613098251366,1.1596638997002913
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,44,49,7.0,0.0,0,False,0.04448656543814928,0.14695269846901113,1.2133656550564424
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,45,49,7.0,0.0,0,False,0.08305196314287576,0.725270501500373,1.1499067218787058
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,46,45,7.0,0.0,0,False,0.08366971739291916,0.4038331222430567,1.6355560947421885
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,47,47,7.0,0.0,0,False,0.011430425501955334,0.0,0.33848621714473737
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,48,43,7.0,0.0,0,False,0.04686536665194825,0.32580438765633907,0.643162129131504
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,49,49,7.0,0.0,0,False,0.030109931565139338,0.0,1.3506287398900625
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,50,45,7.0,0.0,0,False,0.024182105354878934,0.0,0.6418276000956311
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,51,46,7.0,0.0,0,False,0.06584141980621612,0.5594991473408859,0.9813381296430705
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,52,45,7.0,0.0,0,False,0.045994401778616495,0.2517328416548154,1.347996715132041
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,53,45,7.0,0.0,0,False,0.010271993650758817,0.034304544905075465,0.24566951335871678
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,54,46,7.0,0.0,0,False,0.029815372256692594,0.16262194133942653,0.897968871200316
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,55,47,7.0,0.0,0,False,0.03576974479677556,0.2027022705023307,1.0053665534395577
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,56,48,7.0,0.0,0,False,0.056186722065870054,0.3282457258786034,1.231260007232759
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,57,48,7.0,0.0,0,False,0.022980348964021163,0.12149545685861257,0.6481965620563805
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,58,43,7.0,0.0,0,False,0.07337266671069548,0.4225314196930027,1.3749493338465015
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,59,58,7.0,0.0,0,False,0.05069711333389507,0.16516369207373233,1.2409110928057387
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,60,42,7.0,0.0,0,False,0.03221841157773609,0.08787001872797069,1.0099883176028328
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,61,48,7.0,0.0,0,False,0.06359710517658024,0.44210955697662285,1.3443873190812567
+uncapped64,calibration,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,62,46,7.0,0.0,0,False,0.015477084911008285,0.13748064959316464,0.2859755564201514
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,63,41,5.804878048780488,0.0,0,False,0.3759971452543806,2.3077300402731744,2.3502511856200243
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,64,43,6.441860465116279,0.0,0,False,0.24550134455464842,1.0268874447888248,2.3401442406386703
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,65,45,6.311111111111111,0.0,0,False,0.23074907950248189,1.1853358456836534,1.9601625747507896
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,66,45,6.466666666666667,0.0,0,False,0.15002926937022426,0.8249685254752871,1.3411514109973695
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,67,45,6.533333333333333,0.0,0,False,0.26276056387172386,1.27747453006915,2.1593900567781823
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,68,11,13.545454545454545,0.0,0,False,0.010131063555039788,0.05572084955271883,0.10904950290725424
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,69,44,6.0227272727272725,0.0,0,False,0.21926249391777575,1.1419101351934589,1.5934516003994403
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,70,46,6.086956521739131,0.0,0,False,0.2005089474080119,1.0819809210618856,1.9653087231173174
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,71,37,6.081081081081081,0.0,0,False,0.19806765106545596,0.9350035853461443,1.454114203270242
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,72,43,5.674418604651163,0.0,0,False,0.20445998869283127,0.6919485740130553,1.1584176808576316
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,73,47,5.723404255319149,0.0,0,False,0.2546913147386543,1.2989376098900953,1.6820275383668992
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,74,45,6.266666666666667,0.0,0,False,0.13866642743398452,0.6560545302853126,1.1422168507729147
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,75,45,6.444444444444445,0.0,0,False,0.22946016734242447,1.0698438728749655,2.283230975992522
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,76,45,6.977777777777778,0.0,0,False,0.19140704432969907,1.2419537250718513,1.3542058101251726
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,77,53,6.471698113207547,0.0,0,False,0.13594657200059063,0.7176730952287194,0.9343726800651595
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,78,47,6.361702127659575,0.0,0,False,0.2639684458142151,1.1003187463202722,1.767891582464589
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,79,47,6.042553191489362,0.0,0,False,0.276096501497667,1.2838545096310967,1.9072482008594296
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,80,46,6.326086956521739,0.0,0,False,0.21900443532905248,0.9364739786255294,1.785094826329356
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,81,43,5.3023255813953485,0.0,0,False,0.22269272375783097,0.9080771207200993,1.9124265853377054
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,82,43,5.906976744186046,0.0,0,False,0.2795335406271324,1.3260283697147286,2.060046100701193
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,critical,83,46,6.195652173913044,0.0,0,False,0.1788859898836444,0.8118377001871933,1.1158693556889148
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,63,41,14.414634146341463,0.0,0,False,0.013783871309684493,0.15708531510561485,0.2080150129292626
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,64,43,16.46511627906977,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,65,45,16.288888888888888,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,66,45,16.91111111111111,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,67,45,17.11111111111111,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,68,11,28.636363636363637,0.0,0,False,0.00879790733981361,0.04838849036897486,0.09677698073794971
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,69,44,16.454545454545453,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,70,46,16.58695652173913,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,71,37,15.81081081081081,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,72,43,16.72093023255814,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,73,47,15.574468085106384,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,74,45,16.866666666666667,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,75,45,17.4,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,76,45,17.133333333333333,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,77,53,17.264150943396228,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,78,47,16.638297872340427,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,79,47,15.851063829787234,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,80,46,16.195652173913043,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,81,43,15.906976744186046,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,82,43,15.69767441860465,0.0,0,False,0.0038082958813405836,0.0,0.1637567228976451
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,sequential,path_residual,83,46,16.543478260869566,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,63,41,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,64,43,12.0,0.0,0,False,0.028652842401174737,0.05432068790946305,0.7954398830000997
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,65,45,12.0,0.0,0,False,0.007580487513046721,0.0,0.34112193808710245
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,66,45,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,67,45,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,68,11,12.0,0.0,0,False,0.010131063555039788,0.05572084955271883,0.10904950290725424
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,69,44,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,70,46,12.0,0.0,0,False,0.0023253336139168854,0.0,0.10696534624017673
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,71,37,12.0,0.0,0,False,0.01862045908653884,0.0,0.6889569862019371
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,72,43,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,73,47,12.0,0.0,0,False,0.01582324053067779,0.0,0.743692304941856
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,74,45,12.0,0.0,0,False,0.026200065885439647,0.0,0.6781402554976594
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,75,45,12.0,0.0,0,False,0.019767836049344744,0.10441783826054016,0.41273630786677273
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,76,45,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,77,53,12.0,0.0,0,False,0.009791981882622052,0.007531492459582951,0.36754512226896807
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,78,47,12.0,0.0,0,False,0.008602730741965589,0.0,0.4043283448723827
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,79,47,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,80,46,12.0,0.0,0,False,0.018730161044312264,0.0,0.8615874080383641
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,81,43,12.0,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,82,43,12.0,0.0,0,False,0.035713397747381095,0.0,1.4795056410229073
+uncapped64,test,post-test secondary cap-sensitivity analysis,gaussian_relative,fixed_budget,sufficient_cost_rank,83,46,12.0,0.0,0,False,0.021795300728944172,0.0,0.8259751036503111
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,63,41,5.804878048780488,0.0,0,False,0.3759971452543806,2.3077300402731744,2.3502511856200243
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,64,43,6.441860465116279,0.0,0,False,0.24550134455464842,1.0268874447888248,2.3401442406386703
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,65,45,6.311111111111111,0.0,0,False,0.23074907950248189,1.1853358456836534,1.9601625747507896
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,66,45,6.466666666666667,0.0,0,False,0.15002926937022426,0.8249685254752871,1.3411514109973695
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,67,45,6.533333333333333,0.0,0,False,0.26276056387172386,1.27747453006915,2.1593900567781823
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,68,11,13.545454545454545,0.0,0,False,0.010131063555039788,0.05572084955271883,0.10904950290725424
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,69,44,6.0227272727272725,0.0,0,False,0.21926249391777575,1.1419101351934589,1.5934516003994403
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,70,46,6.086956521739131,0.0,0,False,0.2005089474080119,1.0819809210618856,1.9653087231173174
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,71,37,6.081081081081081,0.0,0,False,0.19806765106545596,0.9350035853461443,1.454114203270242
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,72,43,5.674418604651163,0.0,0,False,0.20445998869283127,0.6919485740130553,1.1584176808576316
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,73,47,5.723404255319149,0.0,0,False,0.2546913147386543,1.2989376098900953,1.6820275383668992
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,74,45,6.266666666666667,0.0,0,False,0.13866642743398452,0.6560545302853126,1.1422168507729147
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,75,45,6.444444444444445,0.0,0,False,0.22946016734242447,1.0698438728749655,2.283230975992522
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,76,45,6.977777777777778,0.0,0,False,0.19140704432969907,1.2419537250718513,1.3542058101251726
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,77,53,6.471698113207547,0.0,0,False,0.13594657200059063,0.7176730952287194,0.9343726800651595
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,78,47,6.361702127659575,0.0,0,False,0.2639684458142151,1.1003187463202722,1.767891582464589
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,79,47,6.042553191489362,0.0,0,False,0.276096501497667,1.2838545096310967,1.9072482008594296
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,80,46,6.326086956521739,0.0,0,False,0.21900443532905248,0.9364739786255294,1.785094826329356
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,81,43,5.3023255813953485,0.0,0,False,0.22269272375783097,0.9080771207200993,1.9124265853377054
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,82,43,5.906976744186046,0.0,0,False,0.2795335406271324,1.3260283697147286,2.060046100701193
+cap16,test,original cap16 result,gaussian_relative,sequential,critical,83,46,6.195652173913044,0.0,0,False,0.1788859898836444,0.8118377001871933,1.1158693556889148
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,63,41,27.4390243902439,0.2926829268292683,0,False,0.013783871309684493,0.15708531510561485,0.2080150129292626
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,64,43,41.58139534883721,0.5581395348837209,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,65,45,39.0,0.5111111111111111,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,66,45,40.6,0.5333333333333333,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,67,45,39.62222222222222,0.5111111111111111,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,68,11,64.0,1.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,69,44,39.63636363636363,0.5227272727272727,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,70,46,42.93478260869565,0.5869565217391305,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,71,37,39.054054054054056,0.5135135135135135,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,72,43,39.325581395348834,0.5116279069767442,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,73,47,33.8936170212766,0.40425531914893614,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,74,45,43.8,0.6,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,75,45,40.62222222222222,0.5333333333333333,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,76,45,44.68888888888889,0.6222222222222222,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,77,53,46.905660377358494,0.660377358490566,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,78,47,44.53191489361702,0.6170212765957447,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,79,47,37.191489361702125,0.46808510638297873,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,80,46,41.82608695652174,0.5652173913043478,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,81,43,37.93023255813954,0.4883720930232558,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,82,43,34.51162790697674,0.4186046511627907,0,False,0.0038082958813405836,0.0,0.1637567228976451
+cap16,test,original cap16 result,gaussian_relative,sequential,path_residual,83,46,42.91304347826087,0.5869565217391305,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,63,41,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,64,43,12.0,0.0,0,False,0.028652842401174737,0.05432068790946305,0.7954398830000997
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,65,45,12.0,0.0,0,False,0.007580487513046721,0.0,0.34112193808710245
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,66,45,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,67,45,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,68,11,12.0,0.0,0,False,0.010131063555039788,0.05572084955271883,0.10904950290725424
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,69,44,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,70,46,12.0,0.0,0,False,0.0023253336139168854,0.0,0.10696534624017673
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,71,37,12.0,0.0,0,False,0.01862045908653884,0.0,0.6889569862019371
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,72,43,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,73,47,12.0,0.0,0,False,0.01582324053067779,0.0,0.743692304941856
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,74,45,12.0,0.0,0,False,0.026200065885439647,0.0,0.6781402554976594
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,75,45,12.0,0.0,0,False,0.019767836049344744,0.10441783826054016,0.41273630786677273
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,76,45,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,77,53,12.0,0.0,0,False,0.009791981882622052,0.007531492459582951,0.36754512226896807
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,78,47,12.0,0.0,0,False,0.008602730741965589,0.0,0.4043283448723827
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,79,47,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,80,46,12.0,0.0,0,False,0.018730161044312264,0.0,0.8615874080383641
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,81,43,12.0,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,82,43,12.0,0.0,0,False,0.035713397747381095,0.0,1.4795056410229073
+cap16,test,original cap16 result,gaussian_relative,fixed_budget,sufficient_cost_rank,83,46,12.0,0.0,0,False,0.021795300728944172,0.0,0.8259751036503111
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,63,41,4.658536585365853,0.0,0,False,0.152403701490269,0.5610563486508227,1.2662851342090384
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,64,43,4.883720930232558,0.0,0,False,0.16018347383290327,0.6400112318776566,2.0192565661975337
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,65,45,4.911111111111111,0.0,0,False,0.08859610261618805,0.33335349628822425,1.0434708783851452
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,66,45,5.133333333333334,0.0,0,False,0.1022894961978101,0.36468981225009495,0.9338100663349422
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,67,45,4.977777777777778,0.0,0,False,0.18875555466380295,0.8739603690353402,1.3973095825635298
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,68,11,9.090909090909092,0.0,0,False,0.015690960745201335,0.08630028409860735,0.10904950290725424
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,69,44,4.7727272727272725,0.0,0,False,0.10875037377287398,0.5475985877788013,0.6726780258039149
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,70,46,5.021739130434782,0.0,0,False,0.07521628997647258,0.29839059297895254,1.2732901032549524
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,71,37,4.45945945945946,0.0,0,False,0.10261711243995522,0.6357201309104351,0.7317322278397267
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,72,43,4.813953488372093,0.0,1,True,0.20240541004948806,0.6331078277695343,3.674202967520614
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,73,47,4.680851063829787,0.0,0,False,0.1858373096854579,0.8506398606186119,1.2328194441029279
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,74,45,4.622222222222222,0.0,1,True,0.21419018156978875,0.7624633478374977,3.7126851034522232
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,75,45,4.977777777777778,0.0,0,False,0.11039761839125377,0.4340182506703783,1.2673917178351815
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,76,45,4.888888888888889,0.0,0,False,0.11789771794229141,0.7094998883079968,1.0612452401686863
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,77,53,5.037735849056604,0.0,1,True,0.13821279948843607,0.4208378977988822,4.202396667355236
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,78,47,5.0212765957446805,0.0,0,False,0.10643046638065805,0.4800006443798112,0.5433272172812451
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,79,47,4.617021276595745,0.0,0,False,0.10557377667307248,0.6110974042666648,1.1208768843117038
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,80,46,4.826086956521739,0.0,0,False,0.0899922154816375,0.48067133642360993,1.0052649102027509
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,81,43,4.558139534883721,0.0,0,False,0.17967226265339134,0.9693976980820239,2.645265808552331
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,82,43,4.837209302325581,0.0,0,False,0.09089949938994091,0.43367868284410643,1.1515752813894
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,critical,83,46,4.760869565217392,0.0,0,False,0.19927554104707004,0.8780157235478896,2.675664514061438
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,63,41,8.609756097560975,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,64,43,9.13953488372093,0.0,0,False,0.001076199941247341,0.0,0.04627659747363566
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,65,45,9.2,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,66,45,9.444444444444445,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,67,45,10.511111111111111,0.0,0,False,0.0003804085667056256,0.0,0.017118385501753153
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,68,11,17.545454545454547,0.0,0,False,0.0002688245442550913,0.0014785349934030023,0.0029570699868060046
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,69,44,9.431818181818182,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,70,46,9.608695652173912,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,71,37,8.91891891891892,0.0,0,False,0.0005026448709070667,0.0,0.01859786022356147
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,72,43,9.465116279069768,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,73,47,8.914893617021276,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,74,45,9.622222222222222,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,75,45,9.866666666666667,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,76,45,9.71111111111111,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,77,53,10.09433962264151,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,78,47,9.48936170212766,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,79,47,8.893617021276595,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,80,46,9.58695652173913,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,81,43,9.418604651162791,0.0,0,False,0.0,0.0,0.0
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,82,43,9.186046511627907,0.0,0,False,0.002213362236101388,0.0,0.09517457615235969
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,sequential,path_residual,83,46,9.304347826086957,0.0,0,False,0.00038382647114648915,0.0,0.0176560176727385
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,63,41,7.0,0.0,0,False,0.03121871275711736,0.057321404238569684,1.061640399229816
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,64,43,7.0,0.0,0,False,0.05709501670727512,0.10628506708307858,1.3701831644194087
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,65,45,7.0,0.0,0,False,0.03504520232107318,0.12979306193260504,1.0919716854270618
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,66,45,7.0,0.0,0,False,0.03489201258236127,0.1580690715490404,0.9873218864240023
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,67,45,7.0,0.0,0,False,0.026938243535564906,0.19374793849086971,0.523964362943591
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,68,11,7.0,0.0,0,False,0.015761981292701677,0.08669089710985922,0.10904950290725424
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,69,44,7.0,0.0,0,False,0.04696948550919012,0.17878741689472832,1.3808294452485192
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,70,46,7.0,0.0,0,False,0.024288694515360313,0.012397579460127872,0.7934116372714897
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,71,37,7.0,0.0,0,False,0.0004900356554457605,0.0,0.01813131925149314
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,72,43,7.0,0.0,0,False,0.04604496586403643,0.20677107096409442,0.8533567371368278
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,73,47,7.0,0.0,0,False,0.0459710249291182,0.3119808979729781,0.9712588696224422
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,74,45,7.0,0.0,0,False,0.07083841849103223,0.3977337897499879,1.8688268032995978
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,75,45,7.0,0.0,0,False,0.050968747231556935,0.3168743336942064,1.1327761129044198
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,76,45,7.0,0.0,0,False,0.0022700529248674507,0.0,0.06820376536247252
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,77,53,7.0,0.0,1,True,0.11906762376954289,0.3553950881451591,4.202396667355236
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,78,47,7.0,0.0,0,False,0.04378773581258199,0.10246966389659773,1.6679289502539039
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,79,47,7.0,0.0,0,False,0.04870420296703275,0.21382795888310205,1.123504709162308
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,80,46,7.0,0.0,0,False,0.03388501081042107,0.04933225006099917,1.3958834253383898
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,81,43,7.0,0.0,0,False,0.014326651953879997,0.0,0.559849309010243
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,82,43,7.0,0.0,0,False,0.08773202174527053,0.25598748156950063,1.6155084274823395
+uncapped64,test,post-test secondary cap-sensitivity analysis,gmm4_relative,fixed_budget,sufficient_cost_rank,83,46,7.0,0.0,0,False,0.0525988886060531,0.458913109904342,0.9142124681312396
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,63,41,4.658536585365853,0.0,0,False,0.152403701490269,0.5610563486508227,1.2662851342090384
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,64,43,4.883720930232558,0.0,0,False,0.16018347383290327,0.6400112318776566,2.0192565661975337
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,65,45,4.911111111111111,0.0,0,False,0.08859610261618805,0.33335349628822425,1.0434708783851452
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,66,45,5.133333333333334,0.0,0,False,0.1022894961978101,0.36468981225009495,0.9338100663349422
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,67,45,4.977777777777778,0.0,0,False,0.18875555466380295,0.8739603690353402,1.3973095825635298
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,68,11,9.090909090909092,0.0,0,False,0.015690960745201335,0.08630028409860735,0.10904950290725424
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,69,44,4.7727272727272725,0.0,0,False,0.10875037377287398,0.5475985877788013,0.6726780258039149
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,70,46,5.021739130434782,0.0,0,False,0.07521628997647258,0.29839059297895254,1.2732901032549524
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,71,37,4.45945945945946,0.0,0,False,0.10261711243995522,0.6357201309104351,0.7317322278397267
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,72,43,4.813953488372093,0.0,1,True,0.20240541004948806,0.6331078277695343,3.674202967520614
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,73,47,4.680851063829787,0.0,0,False,0.1858373096854579,0.8506398606186119,1.2328194441029279
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,74,45,4.622222222222222,0.0,1,True,0.21419018156978875,0.7624633478374977,3.7126851034522232
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,75,45,4.977777777777778,0.0,0,False,0.11039761839125377,0.4340182506703783,1.2673917178351815
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,76,45,4.888888888888889,0.0,0,False,0.11789771794229141,0.7094998883079968,1.0612452401686863
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,77,53,5.037735849056604,0.0,1,True,0.13821279948843607,0.4208378977988822,4.202396667355236
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,78,47,5.0212765957446805,0.0,0,False,0.10643046638065805,0.4800006443798112,0.5433272172812451
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,79,47,4.617021276595745,0.0,0,False,0.10557377667307248,0.6110974042666648,1.1208768843117038
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,80,46,4.826086956521739,0.0,0,False,0.0899922154816375,0.48067133642360993,1.0052649102027509
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,81,43,4.558139534883721,0.0,0,False,0.17967226265339134,0.9693976980820239,2.645265808552331
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,82,43,4.837209302325581,0.0,0,False,0.09089949938994091,0.43367868284410643,1.1515752813894
+cap16,test,original cap16 result,gmm4_relative,sequential,critical,83,46,4.760869565217392,0.0,0,False,0.19927554104707004,0.8780157235478896,2.675664514061438
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,63,41,8.609756097560975,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,64,43,9.13953488372093,0.0,0,False,0.001076199941247341,0.0,0.04627659747363566
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,65,45,9.2,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,66,45,9.444444444444445,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,67,45,10.511111111111111,0.0,0,False,0.0003804085667056256,0.0,0.017118385501753153
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,68,11,50.72727272727273,0.7272727272727273,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,69,44,9.431818181818182,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,70,46,9.608695652173912,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,71,37,8.91891891891892,0.0,0,False,0.0005026448709070667,0.0,0.01859786022356147
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,72,43,9.465116279069768,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,73,47,8.914893617021276,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,74,45,9.622222222222222,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,75,45,9.866666666666667,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,76,45,9.71111111111111,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,77,53,10.09433962264151,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,78,47,9.48936170212766,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,79,47,8.893617021276595,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,80,46,9.58695652173913,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,81,43,9.418604651162791,0.0,0,False,0.0,0.0,0.0
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,82,43,9.186046511627907,0.0,0,False,0.002213362236101388,0.0,0.09517457615235969
+cap16,test,original cap16 result,gmm4_relative,sequential,path_residual,83,46,9.304347826086957,0.0,0,False,0.00038382647114648915,0.0,0.0176560176727385
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,63,41,7.0,0.0,0,False,0.03121871275711736,0.057321404238569684,1.061640399229816
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,64,43,7.0,0.0,0,False,0.05709501670727512,0.10628506708307858,1.3701831644194087
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,65,45,7.0,0.0,0,False,0.03504520232107318,0.12979306193260504,1.0919716854270618
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,66,45,7.0,0.0,0,False,0.03489201258236127,0.1580690715490404,0.9873218864240023
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,67,45,7.0,0.0,0,False,0.026938243535564906,0.19374793849086971,0.523964362943591
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,68,11,7.0,0.0,0,False,0.015761981292701677,0.08669089710985922,0.10904950290725424
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,69,44,7.0,0.0,0,False,0.04696948550919012,0.17878741689472832,1.3808294452485192
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,70,46,7.0,0.0,0,False,0.024288694515360313,0.012397579460127872,0.7934116372714897
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,71,37,7.0,0.0,0,False,0.0004900356554457605,0.0,0.01813131925149314
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,72,43,7.0,0.0,0,False,0.04604496586403643,0.20677107096409442,0.8533567371368278
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,73,47,7.0,0.0,0,False,0.0459710249291182,0.3119808979729781,0.9712588696224422
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,74,45,7.0,0.0,0,False,0.07083841849103223,0.3977337897499879,1.8688268032995978
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,75,45,7.0,0.0,0,False,0.050968747231556935,0.3168743336942064,1.1327761129044198
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,76,45,7.0,0.0,0,False,0.0022700529248674507,0.0,0.06820376536247252
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,77,53,7.0,0.0,1,True,0.11906762376954289,0.3553950881451591,4.202396667355236
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,78,47,7.0,0.0,0,False,0.04378773581258199,0.10246966389659773,1.6679289502539039
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,79,47,7.0,0.0,0,False,0.04870420296703275,0.21382795888310205,1.123504709162308
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,80,46,7.0,0.0,0,False,0.03388501081042107,0.04933225006099917,1.3958834253383898
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,81,43,7.0,0.0,0,False,0.014326651953879997,0.0,0.559849309010243
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,82,43,7.0,0.0,0,False,0.08773202174527053,0.25598748156950063,1.6155084274823395
+cap16,test,original cap16 result,gmm4_relative,fixed_budget,sufficient_cost_rank,83,46,7.0,0.0,0,False,0.0525988886060531,0.458913109904342,0.9142124681312396

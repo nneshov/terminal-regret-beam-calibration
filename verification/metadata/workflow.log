@@ -1,0 +1,3 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+prepare_deepsense_metadata : /opt/pyvenv/bin/python -B $RUNS/metadata/encore6g_sensors_stage3/prepare_metadata.py
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

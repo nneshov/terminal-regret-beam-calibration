@@ -1,0 +1,38 @@
+\begin{table}[H]
+\caption{Violating row counts by vehicle sequence for row-calibrated and sequence-calibrated critical stopping in DeepSense scenario 8 ($\delta=3$ dB, $\alpha=0.05$). Mean scalar queries are reported for the sequence-calibrated policies. Each nonzero failure count identifies a failed sequence. Table S2 provides per-sequence cost and regret summaries, including the recorded quantiles, and failure counts for all evaluated configurations.}
+\label{tab:sequence-failures}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\fulllength}{@{\extracolsep{\fill}}ccrrrrrr@{}}
+\toprule
+\textbf{Seq.} & \textbf{Rows} & \multicolumn{3}{c}{\textbf{GMM4}} & \multicolumn{3}{c}{\textbf{Gaussian}}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+& & \textbf{Row-cal. fail} & \textbf{Seq.-cal. fail} & \textbf{Seq.-cal. queries} & \textbf{Row-cal. fail} & \textbf{Seq.-cal. fail} & \textbf{Seq.-cal. queries}\\
+\midrule
+63 & 41 & 4 & 0 & 4.66 & 4 & 0 & 5.80\\
+64 & 43 & 1 & 0 & 4.88 & 2 & 0 & 6.44\\
+65 & 45 & 1 & 0 & 4.91 & 2 & 0 & 6.31\\
+66 & 45 & 3 & 0 & 5.13 & 3 & 0 & 6.47\\
+67 & 45 & 2 & 0 & 4.98 & 3 & 0 & 6.53\\
+68 & 11 & 0 & 0 & 9.09 & 0 & 0 & 13.55\\
+69 & 44 & 1 & 0 & 4.77 & 2 & 0 & 6.02\\
+70 & 46 & 3 & 0 & 5.02 & 3 & 0 & 6.09\\
+71 & 37 & 3 & 0 & 4.46 & 2 & 0 & 6.08\\
+72 & 43 & 2 & 1 & 4.81 & 0 & 0 & 5.67\\
+73 & 47 & 1 & 0 & 4.68 & 3 & 0 & 5.72\\
+74 & 45 & 2 & 1 & 4.62 & 2 & 0 & 6.27\\
+75 & 45 & 2 & 0 & 4.98 & 3 & 0 & 6.44\\
+76 & 45 & 2 & 0 & 4.89 & 0 & 0 & 6.98\\
+77 & 53 & 1 & 1 & 5.04 & 2 & 0 & 6.47\\
+78 & 47 & 0 & 0 & 5.02 & 1 & 0 & 6.36\\
+79 & 47 & 3 & 0 & 4.62 & 2 & 0 & 6.04\\
+80 & 46 & 2 & 0 & 4.83 & 0 & 0 & 6.33\\
+81 & 43 & 1 & 0 & 4.56 & 2 & 0 & 5.30\\
+82 & 43 & 1 & 0 & 4.84 & 1 & 0 & 5.91\\
+83 & 46 & 2 & 0 & 4.76 & 1 & 0 & 6.20\\
+\bottomrule
+\end{tabular*}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,657 @@
+{
+  "all_pointwise_checks_passed": true,
+  "checks": [
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 1,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 370,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gaussian_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 1.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 3.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.01,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.05,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "sequence",
+      "rows_checked": 907,
+      "passed": true
+    },
+    {
+      "scenario": 8,
+      "model_id": "gmm4_relative",
+      "delta": 6.0,
+      "alpha": 0.1,
+      "unit": "row",
+      "rows_checked": 907,
+      "passed": true
+    }
+  ],
+  "policy_sha256": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c",
+  "source_seal_sha256": "c31a144d040e307d7079a23f846e83b0f2d3d292e4abc7ad8fc02cfcfc32ac6b",
+  "test_parameter_selection": false,
+  "test_model_fitting": false
+}

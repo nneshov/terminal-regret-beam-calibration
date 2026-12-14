@@ -1,0 +1,1 @@
+These are newly measured local CPU times from the v3 verification run, not the historical S6 or manuscript times. The recorded revision timing samples include the sampled IDs and the two cache modes. The original manuscript values remain unchanged.

@@ -1,0 +1,2 @@
+{"name": "replay_vienna", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/frozen/core/reproduce.py", "replay", "--dataset", "vienna", "--all", "--output", "$RUNS/frozen/vienna"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 12.724185820000002, "threads": 1}
+{"name": "replay_deepsense", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/frozen/core/reproduce.py", "replay", "--dataset", "deepsense", "--all", "--output", "$RUNS/frozen/deepsense"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 12.171090305000007, "threads": 1}

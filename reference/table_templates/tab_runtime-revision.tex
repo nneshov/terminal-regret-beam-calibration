@@ -1,0 +1,27 @@
+\begin{table}[H]
+\caption{Local CPU decision times in milliseconds for the fixed Gaussian and GMM4 UCB policies. The common setting uses $q=1.5$ and $\delta=3$ dB. Calibrated means the frozen scenario 8 sequence-critical multiplier. Mean queries describe the same 200 timed decisions in both cache conditions. Each case uses 20 warm-up calls. The continuous cache persists between decisions; the cleared cache is emptied before each decision. Values concern computation and an in-memory scalar callback only. Scenario 1 and the full timing results are in Table S6.}
+\label{tab:runtime-revision}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabularx}{\fulllength}{>{\raggedright\arraybackslash}Xlcccccccccc}
+\toprule
+\multirow{2}{*}{\textbf{Dataset}} & \multirow{2}{*}{\textbf{Model}} & \multirow{2}{*}{$B$} & \multirow{2}{*}{\textbf{Setting}} & \multirow{2}{*}{$q$} & \multirow{2}{*}{\textbf{Queries}} & \multicolumn{3}{c}{\textbf{Continuous cache}} & \multicolumn{3}{c}{\textbf{Cleared cache}}\\
+\cmidrule(lr){7-9}\cmidrule(lr){10-12}
+& & & & & & \textbf{Median} & \textbf{P95} & \textbf{P99} & \textbf{Median} & \textbf{P95} & \textbf{P99}\\
+\midrule
+\multirow{2}{*}{Vienna A} & Gaussian & 6 & Common & 1.500 & 4.04 & 0.247 & 0.466 & 1.709 & 0.382 & 0.751 & 1.001\\
+ & GMM4 & 6 & Common & 1.500 & 3.83 & 0.730 & 1.141 & 1.352 & 1.273 & 2.010 & 2.460\\
+\multirow{2}{*}{Vienna B} & Gaussian & 8 & Common & 1.500 & 4.19 & 0.242 & 0.419 & 0.525 & 0.388 & 0.772 & 1.005\\
+ & GMM4 & 8 & Common & 1.500 & 4.04 & 0.745 & 1.308 & 1.566 & 1.285 & 2.184 & 2.588\\
+\multirow{2}{*}{Vienna C} & Gaussian & 8 & Common & 1.500 & 4.75 & 0.274 & 0.455 & 0.514 & 0.433 & 0.651 & 0.941\\
+ & GMM4 & 8 & Common & 1.500 & 4.67 & 0.910 & 1.689 & 2.018 & 1.606 & 2.705 & 2.956\\
+\multirow{4}{*}{DeepSense 8} & \multirow{2}{*}{Gaussian} & 64 & Common & 1.500 & 1.00 & 0.081 & 0.157 & 0.206 & 0.108 & 0.151 & 0.230\\
+ & & 64 & Calibrated & 3.516 & 6.41 & 0.548 & 1.529 & 1.666 & 1.059 & 2.549 & 4.106\\
+ & \multirow{2}{*}{GMM4} & 64 & Common & 1.500 & 2.96 & 0.729 & 1.599 & 2.236 & 1.477 & 3.008 & 4.463\\
+ & & 64 & Calibrated & 2.608 & 4.91 & 1.367 & 3.061 & 4.550 & 2.634 & 5.308 & 6.081\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}

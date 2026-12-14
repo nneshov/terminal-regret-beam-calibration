@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "synthetic_only": true,
+  "stage2_data_read": false,
+  "seed": 20261127,
+  "checks": [
+    {
+      "n_beams": 6,
+      "relative": false,
+      "masked_input_guard": true,
+      "full_posterior_recovery": true,
+      "full_scan_and_prefix_costs": true,
+      "all_four_acquisitions": true,
+      "hidden_future_prefix_noninterference": true,
+      "batch_covariance_compatible": true,
+      "relative_common_offset_invariance": "not_applicable"
+    },
+    {
+      "n_beams": 6,
+      "relative": true,
+      "masked_input_guard": true,
+      "full_posterior_recovery": true,
+      "full_scan_and_prefix_costs": true,
+      "all_four_acquisitions": true,
+      "hidden_future_prefix_noninterference": true,
+      "batch_covariance_compatible": true,
+      "relative_common_offset_invariance": true
+    },
+    {
+      "n_beams": 8,
+      "relative": false,
+      "masked_input_guard": true,
+      "full_posterior_recovery": true,
+      "full_scan_and_prefix_costs": true,
+      "all_four_acquisitions": true,
+      "hidden_future_prefix_noninterference": true,
+      "batch_covariance_compatible": true,
+      "relative_common_offset_invariance": "not_applicable"
+    },
+    {
+      "n_beams": 8,
+      "relative": true,
+      "masked_input_guard": true,
+      "full_posterior_recovery": true,
+      "full_scan_and_prefix_costs": true,
+      "all_four_acquisitions": true,
+      "hidden_future_prefix_noninterference": true,
+      "batch_covariance_compatible": true,
+      "relative_common_offset_invariance": true
+    }
+  ],
+  "source_sha256": "131e024db7fba4631dc372f6a1a8f4b50cba3228712739c3b4791e70e74e9c06"
+}

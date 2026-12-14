@@ -1,0 +1,41 @@
+comparison,left_policy,right_policy,metric,observed,bootstrap_p025,bootstrap_p975
+GMM critical minus same-path residual,e0289,e0290,row_weighted_mean_query_difference,-5.054024255788313,-6.132092486094752,-4.489217509246166
+GMM critical minus same-path residual,e0289,e0290,sequence_balanced_mean_query_difference,-6.361594693189873,-9.958861941340713,-4.486090388102135
+GMM critical minus same-path residual,e0289,e0290,mean_regret_db_difference,0.13431078718454623,0.1149314975108977,0.15403132838005323
+GMM critical minus same-path residual,e0289,e0290,row_failure_rate_difference,0.0033076074972436605,0.0,0.006818181818181818
+GMM critical minus same-path residual,e0289,e0290,sequence_failure_rate_difference,0.14285714285714285,0.0,0.2857142857142857
+Gaussian critical minus same-path residual,e0217,e0218,row_weighted_mean_query_difference,-34.06174200661521,-35.83183959156785,-32.105200039032006
+Gaussian critical minus same-path residual,e0217,e0218,sequence_balanced_mean_query_difference,-34.524782458927994,-36.90042596314272,-32.31863268688797
+Gaussian critical minus same-path residual,e0217,e0218,mean_regret_db_difference,0.21934057037946275,0.19614370098941705,0.24285867130782
+Gaussian critical minus same-path residual,e0217,e0218,row_failure_rate_difference,0.0,0.0,0.0
+Gaussian critical minus same-path residual,e0217,e0218,sequence_failure_rate_difference,0.0,0.0,0.0
+GMM critical minus GMM fixed budget 7,e0289,e0292,row_weighted_mean_query_difference,-2.1190738699007716,-2.2296206116488175,-1.967701613764525
+GMM critical minus GMM fixed budget 7,e0289,e0292,sequence_balanced_mean_query_difference,-1.973745370819644,-2.236823809660983,-1.5286859887869293
+GMM critical minus GMM fixed budget 7,e0289,e0292,mean_regret_db_difference,0.09018332342999899,0.06977096038807203,0.11147500334037905
+GMM critical minus GMM fixed budget 7,e0289,e0292,row_failure_rate_difference,0.002205071664829107,0.0,0.005488624986429596
+GMM critical minus GMM fixed budget 7,e0289,e0292,sequence_failure_rate_difference,0.09523809523809523,0.0,0.23809523809523808
+Gaussian critical minus Gaussian fixed budget 12,e0217,e0220,row_weighted_mean_query_difference,-5.730981256890849,-5.935749538001232,-5.4578037162799475
+Gaussian critical minus Gaussian fixed budget 12,e0217,e0220,sequence_balanced_mean_query_difference,-5.476772586512297,-5.941482753797873,-4.69566641010678
+Gaussian critical minus Gaussian fixed budget 12,e0217,e0220,mean_regret_db_difference,0.20954226677675478,0.184686630415454,0.2347676496362537
+Gaussian critical minus Gaussian fixed budget 12,e0217,e0220,row_failure_rate_difference,0.0,0.0,0.0
+Gaussian critical minus Gaussian fixed budget 12,e0217,e0220,sequence_failure_rate_difference,0.0,0.0,0.0
+Gaussian critical minus GMM fixed budget 7,e0217,e0292,row_weighted_mean_query_difference,-0.7309812568908489,-0.935749538001232,-0.45780371627994726
+Gaussian critical minus GMM fixed budget 7,e0217,e0292,sequence_balanced_mean_query_difference,-0.47677258651229665,-0.9414827537978722,0.30433358989322
+Gaussian critical minus GMM fixed budget 7,e0217,e0292,mean_regret_db_difference,0.17580194015255685,0.14584914892774709,0.20437675311768386
+Gaussian critical minus GMM fixed budget 7,e0217,e0292,row_failure_rate_difference,-0.0011025358324145535,-0.0033594624860022394,0.0
+Gaussian critical minus GMM fixed budget 7,e0217,e0292,sequence_failure_rate_difference,-0.047619047619047616,-0.14285714285714285,0.0
+GMM critical minus GMM one-shot batch,e0289,e0291,row_weighted_mean_query_difference,-38.756339581036386,-38.9173059041894,-38.563719433719434
+GMM critical minus GMM one-shot batch,e0289,e0291,sequence_balanced_mean_query_difference,-38.62796960804169,-38.91558353676,-38.20572759446281
+GMM critical minus GMM one-shot batch,e0289,e0291,mean_regret_db_difference,0.004121215515459787,-0.02080933810980475,0.02909007518779019
+GMM critical minus GMM one-shot batch,e0289,e0291,row_failure_rate_difference,0.0,-0.005650037430178321,0.0053824216223497204
+GMM critical minus GMM one-shot batch,e0289,e0291,sequence_failure_rate_difference,0.0,-0.23809523809523808,0.23809523809523808
+Gaussian critical minus training greedy budget 11,e0217,e0355,row_weighted_mean_query_difference,-4.730981256890849,-4.935749538001232,-4.4578037162799475
+Gaussian critical minus training greedy budget 11,e0217,e0355,sequence_balanced_mean_query_difference,-4.476772586512297,-4.941482753797873,-3.6956664101067798
+Gaussian critical minus training greedy budget 11,e0217,e0355,mean_regret_db_difference,-0.3454771971417317,-0.37096459050857256,-0.3207491881421714
+Gaussian critical minus training greedy budget 11,e0217,e0355,row_failure_rate_difference,0.0,0.0,0.0
+Gaussian critical minus training greedy budget 11,e0217,e0355,sequence_failure_rate_difference,0.0,0.0,0.0
+GMM critical minus Gaussian critical,e0289,e0217,row_weighted_mean_query_difference,-1.388092613009923,-1.5489283541578924,-1.2507566898520792
+GMM critical minus Gaussian critical,e0289,e0217,sequence_balanced_mean_query_difference,-1.4969727843073475,-1.8580017524971724,-1.261992602566994
+GMM critical minus Gaussian critical,e0289,e0217,mean_regret_db_difference,-0.08561861672255783,-0.11747816656714223,-0.053003988719336016
+GMM critical minus Gaussian critical,e0289,e0217,row_failure_rate_difference,0.0033076074972436605,0.0,0.006818181818181818
+GMM critical minus Gaussian critical,e0289,e0217,sequence_failure_rate_difference,0.14285714285714285,0.0,0.2857142857142857

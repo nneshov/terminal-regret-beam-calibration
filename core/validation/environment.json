@@ -1,0 +1,11 @@
+{
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "scikit_learn": "1.7.2",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0",
+  "omp_threads": 1,
+  "openblas_threads": 1
+}

@@ -1,0 +1,40 @@
+{"release_files": 824, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+{"files_checked": 106, "python_files_checked": 13, "passed": true}
+{
+  "checked_utc": "2026-12-08T10:18:25.146041+00:00",
+  "bundle_root": "/mnt/data/v31_work/clean_candidate/sensors_beam_calibration_code_v3_1/historical",
+  "helper_sha256": "fb74f3e09b20c6603b93c7e71c523dc0318088ebf9149c1f364a6842e82184b3",
+  "frozen_source_files_changed": false,
+  "stages": {
+    "2": {
+      "sealed_files": 85,
+      "seal_sha256": "2cb3a196fe7ab9332628fdbb93883dbf022f2bf46ea3ae23bfbd8e43878a598b",
+      "policy_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33",
+      "prepared_npz_files": 9,
+      "saved_result_provenance_verified": true
+    },
+    "3": {
+      "sealed_files": 33,
+      "seal_sha256": "c31a144d040e307d7079a23f846e83b0f2d3d292e4abc7ad8fc02cfcfc32ac6b",
+      "policy_sha256": "b2b5abd3375fb1c83f35a43d0bb51789acb755a40c175dde95a94ea31bc2a96c",
+      "external_files_verified": [],
+      "missing_external_files": [
+        "data/source_metadata/scenario1_sequence_id.npy",
+        "data/raw_locked/scenario1_power_linear.npy",
+        "data/source_metadata/scenario8_sequence_id.npy",
+        "data/raw_locked/scenario8_power_linear.npy"
+      ],
+      "saved_result_provenance_verified": true
+    }
+  },
+  "passed": true
+}
+test_masked_batch (__main__.Checks.test_masked_batch) ... ok
+test_offset_and_scores (__main__.Checks.test_offset_and_scores) ... ok
+test_paid_queries (__main__.Checks.test_paid_queries) ... ok
+test_sequence_rank (__main__.Checks.test_sequence_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.184s
+
+OK

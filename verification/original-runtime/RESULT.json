@@ -1,0 +1,5 @@
+{
+  "new_run": true,
+  "historical_times_not_replaced": true,
+  "runtime_report": "timing/runtime_report.json"
+}

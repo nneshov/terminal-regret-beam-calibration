@@ -1,0 +1,1 @@
+{"name": "revision_replay", "command": ["/opt/pyvenv/bin/python", "-B", "$EXTRACTED_RELEASE/revision_replay.py", "$RUNS/revision/core", "$RUNS/revision/replay"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 34.55773950999992, "threads": 2}

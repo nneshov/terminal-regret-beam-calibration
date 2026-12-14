@@ -1,0 +1,330 @@
+[
+  {
+    "model_id": "gaussian_absolute_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_absolute_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_absolute_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_absolute_s0.01",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_absolute_s0.01",
+    "acquisition": "ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.1",
+    "acquisition": "fixedrank",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.01",
+    "acquisition": "ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.01",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "masked_boosting",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "masked_boosting",
+    "acquisition": "ucb",
+    "beta": 0.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k1_r1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r0.25",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r0.25",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r0.25",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k4_r0.25",
+    "acquisition": "mixture_ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r0.25",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k2_r1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r1",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k2_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k1_r0.25",
+    "acquisition": "ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k2_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 1.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k4_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k4_r0.25",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 3.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k2_r0.25",
+    "acquisition": "mixture_ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.1",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k4_r0.25",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "gaussian_relative_s0.01",
+    "acquisition": "ucb",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k1_r0.25",
+    "acquisition": "mixture_ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k2_r1",
+    "acquisition": "mixture_ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k8_r0.25",
+    "acquisition": "mixture_ei",
+    "beta": 1.0,
+    "acquisition_delta": 0.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k4_r0.25",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  },
+  {
+    "model_id": "mixture_relative_k1_r1",
+    "acquisition": "mixture_ei_delta",
+    "beta": 1.0,
+    "acquisition_delta": 6.0,
+    "comparisons": 21432,
+    "identity_passed": true
+  }
+]

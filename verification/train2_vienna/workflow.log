@@ -1,0 +1,9 @@
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+train_development : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/run_development.py --families gaussian mixture --output $RUNS/train2_vienna/encore6g_sensors_stage2/development
+train_development_mixture_exact : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/run_development.py --families mixture_exact --output $RUNS/train2_vienna/encore6g_sensors_stage2/development_mixture_exact
+train_development_boosting : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/run_development.py --families boosting --output $RUNS/train2_vienna/encore6g_sensors_stage2/development_boosting
+train_batch : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/run_batch_development.py --output $RUNS/train2_vienna/encore6g_sensors_stage2/development_batch
+freeze_vienna : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/freeze_evaluation.py
+validation_refit_check : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/verify_frozen_validation.py
+evaluate_refitted_vienna : /opt/pyvenv/bin/python -B $RUNS/train2_vienna/encore6g_sensors_stage2/run_evaluation.py --operators B C A --output $RUNS/train2_vienna/encore6g_sensors_stage2/results
+{"release_files": 706, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

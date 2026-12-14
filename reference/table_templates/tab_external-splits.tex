@@ -1,0 +1,17 @@
+\begin{table}[H]
+	\caption{DeepSense partitions in preserved source order. Entries give sequences / rows. All scenario 1 partitions are development data. Scenario 8 training fits prespecified models, calibration fixes thresholds and budgets, and evaluation uses disjoint sequences without selecting the final model.}
+	\label{tab:external-splits}
+	\centering
+	\small
+	\begin{tabular}{lccc}
+		\toprule
+		\multirow{2}{*}{\textbf{Scenario}}
+		& \multicolumn{3}{c}{\textbf{Sequences / rows}}\\
+		\cmidrule(lr){2-4}
+		& \textbf{Training} & \textbf{Calibration} & \textbf{Evaluation}\\
+		\midrule
+		1 & 17 / 1,540 & 6 / 512 & 6 / 370\\
+		8 & 41 / 2,148 & 21 / 988 & 21 / 907\\
+		\bottomrule
+	\end{tabular}
+\end{table}

@@ -1,0 +1,32 @@
+\begin{table}[H]
+	\caption{Every declared external objective for the terminal-critical stopping rule. Rows marked with $\dagger$ are degenerate rank-forced full-scan baselines, not empirical evaluations of early stopping. The 1\% target gives $\kappa=22>21$ and forces 64 queries. At least 99 calibration sequences are required for a nonfallback rank at 1\%. Bold numerical results identify the nominal 3 dB tolerance and 5\% risk setting for both predictors.}
+	\label{tab:external-sensitivity}
+	\centering
+	\small
+	\setlength{\tabcolsep}{4pt}
+	\begin{tabular}{cccccc}
+		\toprule
+		\multirow{3}{*}{$\boldsymbol{\delta}$ \textbf{(dB)}}
+		& \multirow{3}{*}{$\boldsymbol{\alpha}$}
+		& \multicolumn{2}{c}{\textbf{Gaussian}}
+		& \multicolumn{2}{c}{\textbf{GMM4}}\\
+		\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+		& & \multirow{2}{*}{\textbf{Queries}} & \textbf{Violating}
+		& \multirow{2}{*}{\textbf{Queries}} & \textbf{Violating}\\
+		& & & \textbf{sequences} & & \textbf{sequences}\\
+		\midrule
+		\multirow{3}{*}{1} & 1\%$^{\dagger}$ & 64.000 & 0/21 & 64.000 & 0/21 \\
+		& 5\% & 11.486 & 3/21 & 8.297 & 0/21 \\
+		& 10\% & 10.526 & 4/21 & 7.465 & 0/21 \\
+		\midrule
+		\multirow{3}{*}{3} & 1\%$^{\dagger}$ & 64.000 & 0/21 & 64.000 & 0/21 \\
+		& 5\% & \textbf{6.269} & \textbf{0/21} & \textbf{4.881} & \textbf{3/21} \\
+		& 10\% & 6.264 & 0/21 & 4.729 & 5/21 \\
+		\midrule
+		\multirow{3}{*}{6} & 1\%$^{\dagger}$ & 64.000 & 0/21 & 64.000 & 0/21 \\
+		& 5\% & 4.191 & 0/21 & 4.384 & 0/21 \\
+		& 10\% & 4.168 & 0/21 & 4.176 & 1/21 \\
+		\bottomrule
+	\end{tabular}
+	\par\smallskip\begin{minipage}{\linewidth}\footnotesize Failure counts concern sequences. $\dagger$ Rank-forced full scan ($q_\alpha=+\infty$). The primary is GMM4 at 3 dB and 5\%. The remaining nondegenerate objectives are secondary.\end{minipage}
+\end{table}

@@ -1,0 +1,1 @@
+{"name": "prepare_deepsense_metadata", "command": ["/opt/pyvenv/bin/python", "-B", "$RUNS/metadata/encore6g_sensors_stage3/prepare_metadata.py"], "cwd": "$EXTRACTED_RELEASE", "returncode": 0, "elapsed_s": 1.047037918000001, "threads": 1}

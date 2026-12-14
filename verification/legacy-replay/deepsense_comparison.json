@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "stage": 3,
+  "candidate": "$RUNS/legacy-replay/encore6g_sensors_stage3/results/all_metrics.csv",
+  "cohorts": [
+    "1",
+    "8"
+  ],
+  "policies": 378,
+  "numeric_columns": [
+    "n",
+    "mean_queries",
+    "query_fraction",
+    "measurement_saving_fraction",
+    "violation_rate",
+    "violation_count",
+    "mean_regret_db",
+    "p95_regret_db",
+    "p99_regret_db",
+    "max_regret_db",
+    "top1_power_match_fraction",
+    "n_rows",
+    "n_sequences",
+    "row_violation_count",
+    "row_violation_rate",
+    "sequence_failure_count",
+    "sequence_failure_rate",
+    "sequence_balanced_mean_queries",
+    "full_scan_fraction"
+  ],
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 1e-10,
+  "wall_clock_timing_compared": false,
+  "original_results_modified": false
+}

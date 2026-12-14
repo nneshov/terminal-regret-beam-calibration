@@ -1,0 +1,6 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+original_vienna : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/historical/encore6g_sensors_stage2/run_evaluation.py --operators B C A --output $RUNS/legacy-replay/vienna
+compare_vienna : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/historical/encore6g_sensors_article/reproduce.py compare --stage 2 --candidate $RUNS/legacy-replay/vienna --out $RUNS/legacy-replay/vienna_comparison.json
+original_deepsense : /opt/pyvenv/bin/python -B $RUNS/legacy-replay/encore6g_sensors_stage3/run_external.py evaluate --scenarios 8 1
+compare_deepsense : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/historical/encore6g_sensors_article/reproduce.py compare --stage 3 --candidate $RUNS/legacy-replay/encore6g_sensors_stage3/results --out $RUNS/legacy-replay/deepsense_comparison.json
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}

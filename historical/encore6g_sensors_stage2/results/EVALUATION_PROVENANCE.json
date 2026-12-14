@@ -1,0 +1,13 @@
+{
+  "source_seal_sha256": "2cb3a196fe7ab9332628fdbb93883dbf022f2bf46ea3ae23bfbd8e43878a598b",
+  "policy_sha256": "96a583558e4ad29d582efbad358226987b66deee8712b287fcd7884b9d1ccf33",
+  "operators": [
+    "B",
+    "C",
+    "A"
+  ],
+  "parameters_changed_during_evaluation": false,
+  "test_model_fitting": false,
+  "A_is_development": true,
+  "B_C_are_first_model_outcome_evaluation": true
+}

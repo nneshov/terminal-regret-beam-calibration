@@ -1,0 +1,147 @@
+{
+  "tables": {
+    "vienna-eligibility": {
+      "rows": 3,
+      "regenerated_cells": 15,
+      "matches_printed_values": true
+    },
+    "vienna-splits": {
+      "rows": 3,
+      "regenerated_cells": 9,
+      "matches_printed_values": true
+    },
+    "external-splits": {
+      "rows": 2,
+      "regenerated_cells": 6,
+      "matches_printed_values": true
+    },
+    "vienna-primary": {
+      "rows": 9,
+      "regenerated_cells": 36,
+      "matches_printed_values": true
+    },
+    "vienna-distribution": {
+      "rows": 18,
+      "regenerated_cells": 144,
+      "matches_printed_values": true
+    },
+    "external-primary": {
+      "rows": 11,
+      "regenerated_cells": 44,
+      "matches_printed_values": true
+    },
+    "external-distribution": {
+      "rows": 11,
+      "regenerated_cells": 88,
+      "matches_printed_values": true
+    },
+    "gmm-failure-trace": {
+      "rows": 3,
+      "regenerated_cells": 24,
+      "matches_printed_values": true
+    },
+    "sequence-failures": {
+      "rows": 21,
+      "regenerated_cells": 147,
+      "matches_printed_values": true
+    },
+    "runtime-revision": {
+      "rows": 10,
+      "regenerated_cells": 100,
+      "matches_printed_values": true
+    },
+    "external-sensitivity": {
+      "rows": 9,
+      "regenerated_cells": 36,
+      "matches_printed_values": true
+    },
+    "uncapped-sensitivity": {
+      "rows": 6,
+      "regenerated_cells": 18,
+      "matches_printed_values": true
+    }
+  },
+  "figures": {
+    "calibration_unit.pdf": {
+      "size_points": [
+        682.0250244140625,
+        248.6527557373047
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "fa7437177f1da7e8595fb8d8591cffdf6b3c83dd71f0733aa2449920fc5a6849",
+      "reference_sha256": "6748043df6211084eac8ec7c57b1259771feeb0e3857b86a09af3c7539c862ce"
+    },
+    "calibration_workflow.pdf": {
+      "size_points": [
+        368.5140075683594,
+        307.0950012207031
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "b6ccd9c86a9dc0ee2575a52ee2c14d16a8840adf5e568ae9a193178e2e50dad4",
+      "reference_sha256": "a8303dc6c809d43d4ff4dede7f36a06f27bb49f8ea9c7e9427c6bc202cd69066"
+    },
+    "external_cost_reliability.pdf": {
+      "size_points": [
+        657.2366333007812,
+        418.2127380371094
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "30bdf2bc437d87588d9885c408774bc869e4aa734c1f1ab94cfb0a13c3c82ca5",
+      "reference_sha256": "fb7769f988edc1b3f96914a323ac0814e2a543bf872b7d8a0418d47e39d21021"
+    },
+    "fixed_model_objective_sensitivity.pdf": {
+      "size_points": [
+        784.101806640625,
+        216.8300018310547
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "776548f4d327dde919ef242eaae177c0f64bf4992e82d0176f94873c6c5900a6",
+      "reference_sha256": "e1e23e36524e072d8e3600e0f047536bae786968c2efe85af776a84bfa099631"
+    },
+    "heldout_day_risk.pdf": {
+      "size_points": [
+        613.7262573242188,
+        246.0381317138672
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "0b34a3a9743ec2cc14c7627dbe0d199d1b53f05b04718e875f159f07080e9b0c",
+      "reference_sha256": "4c4752320cf0527498b40a5855f73f253b3ce40e675123027bb4126d65728ab0"
+    },
+    "heldout_primary_comparison.pdf": {
+      "size_points": [
+        656.7100219726562,
+        672.6546020507812
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "60ce76b97c1a984cc5cd4d3b32ca9ff183a9c0edcb0d086caca2f09299720506",
+      "reference_sha256": "0c29fabc48d31fe5a8b741cc3e3dc5473a636faf8ed5f40559eee7125c5a324e"
+    },
+    "measurement_policy.pdf": {
+      "size_points": [
+        349.24200439453125,
+        355.5150146484375
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "2c7d55129e809b1dd839b264bf5b978c210af2487e063683a1e5d0c03afc4ad1",
+      "reference_sha256": "3fd5a8d9e6b57e21f330c13fdc678605008807daa5703d01a7c1fd2223b79a0d"
+    },
+    "same_path_calibration.pdf": {
+      "size_points": [
+        709.7352294921875,
+        247.27975463867188
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "b41adc2b454f4168a9adb21db36439616d285ada9452bfbc558837bf2a4924f6",
+      "reference_sha256": "724b9635a9d0a8c019025743d0860548efdf67b11f55d855eff5020e25d6b058"
+    },
+    "synthetic_iid.pdf": {
+      "size_points": [
+        571.53125,
+        246.49600219726562
+      ],
+      "mean_absolute_pixel_difference_0_to_255": 0.0,
+      "pdf_sha256": "8184166e765bc3ae1a8e63930c19f9802f7381d012e6965036627bb3d7f6bd07",
+      "reference_sha256": "93e97954d93fbd7e57d11db8b19f21d4d979939e265df2110e9efec0b8da7170"
+    }
+  }
+}

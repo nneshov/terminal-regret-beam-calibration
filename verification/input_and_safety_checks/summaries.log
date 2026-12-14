@@ -1,0 +1,17 @@
+{"release_files": 692, "historical_sealed_files": 118, "selection_files": 15, "passed": true}
+marginal_summaries : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/audit_frozen_outcomes.py $EXTRACTED_RELEASE/core $RUNS/summaries/marginal
+uncapped_summaries : /opt/pyvenv/bin/python -B $EXTRACTED_RELEASE/audit_uncapped_outcomes.py $EXTRACTED_RELEASE/uncapped64 $RUNS/summaries/uncapped
+Traceback (most recent call last):
+  File "$EXTRACTED_RELEASE/workflow.py", line 320, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 300, in main
+    elif action=='summaries':summaries(out)
+                             ~~~~~~~~~^^^^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 184, in summaries
+    write(out/'RESULT.json',{target:same_frame(out/source,S/target) for source,target in files.items()})
+                                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "$EXTRACTED_RELEASE/workflow.py", line 131, in same_frame
+    assert list(a.columns)==list(b.columns) and a.shape==b.shape,(a.shape,b.shape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ((5103, 9), (5103, 22))
